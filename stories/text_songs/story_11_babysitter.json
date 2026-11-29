@@ -1,0 +1,79 @@
+{
+  "id": "babysitter",
+  "title": "The Babysitter Surge Fee",
+  "hook": "Texts from the neighborhood babysitter who watched my kids for 3 hours and added peak hour surge pricing",
+  "contact_name": " Lexi (Babysitter)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/babysitter_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_babysitter_surge_fee.mp4",
+  "style_prompt": "2000s energetic pop-punk duet, female and female vocals, dramatic argument, driving electric guitars, 130 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Kids were great! Total for 3 hours is $340. Sent a Venmo request, please pay before midnight!",
+      "anchors": [
+        "great",
+        "hours",
+        "three",
+        "forty",
+        "midnight"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait $340?! We agreed on $20 an hour! That should be $60!",
+      "anchors": [
+        "three",
+        "sixty",
+        "agreed",
+        "twenty",
+        "hour"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Base is $20. But Friday 7-10 PM is a peak surge window, plus a $45 hazardous toy cleanup surcharge!",
+      "anchors": [
+        "base",
+        "surge",
+        "hazard",
+        "cleanup",
+        "surcharge"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You put on Disney Plus and heated up frozen nuggets! What hazardous toy cleanup?!",
+      "anchors": [
+        "disney",
+        "nuggets",
+        "frozen",
+        "hazardous",
+        "cleanup"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I stepped on a plastic Lego brick! Also $35 meal delivery fee for microwaving their mac & cheese.",
+      "anchors": [
+        "stepped",
+        "lego",
+        "delivery",
+        "microwaving",
+        "cheese"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Just sent $60. My ring doorbell shows you sleeping on my couch for 2 hours. Never coming back Lexi :)",
+      "anchors": [
+        "sent",
+        "sixty",
+        "doorbell",
+        "sleeping",
+        "couch",
+        "lexi"
+      ]
+    }
+  ],
+  "cover_title": "BABYSITTER SURGE FEE"
+}

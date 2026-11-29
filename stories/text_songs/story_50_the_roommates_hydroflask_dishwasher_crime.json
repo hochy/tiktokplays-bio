@@ -1,0 +1,100 @@
+{
+  "id": "story_50",
+  "title": "The Roommate's Hydroflask Dishwasher Crime",
+  "cover_title": "THE ROOMMATE'S HYDROFLASK DISHWASHER CRIME",
+  "hook": "Texts from the roommate who melted my $60 limited edition Hydroflask in the dishwasher",
+  "contact_name": " Connor (Roommate)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/roommate_hydroflask_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_roommates_hydroflask_dishwasher_crime.mp4",
+  "style_prompt": "energetic 2000s skate-punk, fast driving distorted guitars, male vocals, punchy drums, 148 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Yo did a dishwasher cycle this morning! Emptied the sink for you bro!",
+      "anchors": [
+        "yo",
+        "did",
+        "a",
+        "dishwasher",
+        "cycle"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Connor why is my limited edition gradient Hydroflask sitting on the bottom heating element?!",
+      "anchors": [
+        "connor",
+        "why",
+        "is",
+        "my",
+        "limited"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It was dirty on the counter man. Everything goes in the dishwasher to keep the kitchen clean.",
+      "anchors": [
+        "it",
+        "was",
+        "dirty",
+        "on",
+        "the"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The powder coat is completely scorched and the bottom silicone boot is melted to the rack!",
+      "anchors": [
+        "the",
+        "powder",
+        "coat",
+        "is",
+        "completely"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It's just a water bottle dude, you can buy another one at Target for ten bucks.",
+      "anchors": [
+        "it's",
+        "just",
+        "a",
+        "water",
+        "bottle"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It was a sold-out National Park collab that cost sixty dollars! Send the Venmo now!",
+      "anchors": [
+        "it",
+        "was",
+        "a",
+        "sold-out",
+        "national"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You shouldn't buy fragile luxury cups if you live with roommates. Not paying.",
+      "anchors": [
+        "you",
+        "shouldn't",
+        "buy",
+        "fragile",
+        "luxury"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Cool! Next laundry cycle your vintage thrifted wool sweaters go straight in the heavy dryer on high heat :)",
+      "anchors": [
+        "cool",
+        "next",
+        "laundry",
+        "cycle",
+        "your"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "autostudio-core-cdp",
+  "version": "0.1.0",
+  "description": "Direct Chrome DevTools Protocol (CDP) distribution driver for AutoStudio AI",
+  "main": "dist_cdp/scheduler.js",
+  "scripts": {
+    "schedule": "node dist_cdp/scheduler.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.11.0"
+  }
+}

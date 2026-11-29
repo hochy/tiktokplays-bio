@@ -1,0 +1,78 @@
+{
+  "id": "story_35",
+  "title": "The Driveway EV Cable Bandit",
+  "cover_title": "THE DRIVEWAY EV CABLE BANDIT",
+  "hook": "Texts from my neighbor explaining why charging his Tesla from my porch outlet is free",
+  "contact_name": " Dave (Unit 4B)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/neighbor_ev_charger_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_driveway_ev_cable_bandit.mp4",
+  "style_prompt": "upbeat aggressive 2000s pop-punk, fast energetic driving guitars, male vocals, punchy drums, sarcastic suburban feud, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey bro saw you unplugged the orange cord running across your lawn this morning.",
+      "anchors": [
+        "bro",
+        "unplugged",
+        "orange",
+        "cord",
+        "morning"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Yeah Dave that cord was plugged into my exterior outlet charging your Tesla!",
+      "anchors": [
+        "dave",
+        "cord",
+        "plugged",
+        "exterior",
+        "tesla"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It only pulls like two dollars overnight man we share a driveway it\u2019s community vibes.",
+      "anchors": [
+        "pulls",
+        "dollars",
+        "overnight",
+        "driveway",
+        "community"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "My electric bill jumped sixty bucks last month because you treat my porch like a Supercharger!",
+      "anchors": [
+        "electric",
+        "sixty",
+        "bucks",
+        "porch",
+        "supercharger"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "If my battery dies before my meeting I'm sending you the invoice for the Uber.",
+      "anchors": [
+        "battery",
+        "dies",
+        "meeting",
+        "invoice",
+        "uber"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Send it Dave! I just installed a padlock on the outlet box enjoy the walk :)",
+      "anchors": [
+        "send",
+        "installed",
+        "padlock",
+        "outlet",
+        "enjoy"
+      ]
+    }
+  ]
+}

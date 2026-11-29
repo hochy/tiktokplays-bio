@@ -23,6 +23,8 @@ import subprocess
 from pathlib import Path
 from reddit_card_generator import generate_reddit_card
 
+from background_manager import get_background, get_clean_bg_name
+
 VENV_PYTHON = "/home/jeremy/Documents/antigravity/keen-rutherford/toolkit/venv/bin/python3"
 EDGE_TTS_BIN = "/home/jeremy/Documents/antigravity/keen-rutherford/toolkit/venv/bin/edge-tts"
 BACKGROUND_VIDEO = "/home/jeremy/PhoneShare/minecraft_gameplay.mp4"
@@ -414,7 +416,7 @@ def synthesize_with_elevenlabs(full_text, title_word_count, voice_id, audio_path
     build_ass_subtitles(phrases, ass_path, caption_style=caption_style, time_offset=time_offset)
     return title_end_time
 
-def build_automated_video(story_key="wave_doubling_down", story_data=None, output_filename="reddit_story_production.mp4", voice=None, rate=None, engine=None, caption_style="white_shadow", include_intro=True, force_tts=False, model="eleven_flash_v2_5", bg_offset=0.0):
+def build_automated_video(story_key="wave_doubling_down", story_data=None, output_filename="reddit_story_production.mp4", voice=None, rate=None, engine=None, caption_style="white_shadow", include_intro=True, force_tts=False, model="eleven_flash_v2_5", bg_offset=0.0, bg_video=None, bg_index=None, bg_type=None):
     if story_data:
         story = story_data
     else:
@@ -425,6 +427,14 @@ def build_automated_video(story_key="wave_doubling_down", story_data=None, outpu
     has_eleven = bool(os.environ.get("ELEVENLABS_API_KEY"))
     if engine is None:
         engine = "elevenlabs" if has_eleven else "edge"
+
+    # Resolve background video
+    if bg_video and os.path.exists(bg_video):
+        chosen_bg = str(bg_video)
+    else:
+        preferred = bg_type or (story.get("background") if story else None)
+        chosen_bg = str(get_background("vertical", preferred_type=preferred, seed_index=bg_index))
+    chosen_bg_name = get_clean_bg_name(Path(chosen_bg))
         
     temp_dir = Path("/tmp/video_engine")
     temp_dir.mkdir(parents=True, exist_ok=True)
@@ -450,6 +460,7 @@ def build_automated_video(story_key="wave_doubling_down", story_data=None, outpu
     print(f"📖 Title: {story['title']}")
     print(f"🎙️ Engine: {engine.upper()} (Model: {model})")
     print(f"🎨 Caption Style: {caption_style.upper()}")
+    print(f"🎮 Background: {chosen_bg_name} ({Path(chosen_bg).name})")
     print(f"💥 Cold-Open Branding Stinger: {has_intro}")
     print(f"⏱️ Background Offset: {bg_offset:.2f}s")
     print("=======================================================\n")
@@ -497,7 +508,7 @@ def build_automated_video(story_key="wave_doubling_down", story_data=None, outpu
         )
     else:
         voice = voice or story.get("voice", "en-US-BrianNeural")
-        rate = rate or story.get("rate", "+5%")
+        rate = rate or story.get("rate", "+0%")
         story_txt_path = temp_dir / "story.txt"
         story_txt_path.write_text(full_text, encoding="utf-8")
         tts_cmd = [
@@ -565,7 +576,7 @@ def build_automated_video(story_key="wave_doubling_down", story_data=None, outpu
         )
         cmd_inputs = [
             "-stream_loop", "-1",
-            "-i", BACKGROUND_VIDEO,
+            "-i", chosen_bg,
             "-i", card_path,
             "-i", audio_path,
             "-i", INTRO_BUMPER,
@@ -581,7 +592,7 @@ def build_automated_video(story_key="wave_doubling_down", story_data=None, outpu
         )
         cmd_inputs = [
             "-stream_loop", "-1",
-            "-i", BACKGROUND_VIDEO,
+            "-i", chosen_bg,
             "-i", card_path,
             "-i", audio_path,
         ]

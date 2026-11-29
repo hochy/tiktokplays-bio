@@ -1,0 +1,78 @@
+{
+  "id": "story_42",
+  "title": "The 2-Minute Dog Bark Fine",
+  "cover_title": "THE 2-MINUTE DOG BARK FINE",
+  "hook": "Texts from my upstairs neighbor invoicing me $75 because my dog barked at the mailman",
+  "contact_name": " Karen (Apt 302)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/dog_bark_noise_fee_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_2_minute_dog_bark_fine.mp4",
+  "style_prompt": "energetic female-fronted 2000s pop-punk, fast drum fills, heavy rhythm section, sarcastic attitude, 140 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Slid an invoice under your door. $75 residential acoustic disturbance surcharge due in 24 hours.",
+      "anchors": [
+        "slid",
+        "invoice",
+        "seventy-five",
+        "acoustic",
+        "hours"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Karen are you serious?! My golden retriever barked twice at the FedEx driver at 2 PM on a Tuesday!",
+      "anchors": [
+        "karen",
+        "serious",
+        "retriever",
+        "barked",
+        "fedex"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I was hosting an executive mindfulness sound bath in my living room. Your canine shattered our frequency.",
+      "anchors": [
+        "hosting",
+        "mindfulness",
+        "living",
+        "canine",
+        "frequency"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You blast Irish river dancing at midnight every Thursday and drop bowling balls on your ceiling!",
+      "anchors": [
+        "blast",
+        "irish",
+        "midnight",
+        "bowling",
+        "ceiling"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That is traditional folk expression! Barking is an uncultivated urban nuisance.",
+      "anchors": [
+        "traditional",
+        "folk",
+        "barking",
+        "uncultivated",
+        "nuisance"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I fed your invoice to the dog Karen. Let him know if he owes you a receipt :)",
+      "anchors": [
+        "fed",
+        "invoice",
+        "dog",
+        "karen",
+        "receipt"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "story_55",
+  "title": "The In-Laws' $80 Thanksgiving Plate Fee",
+  "cover_title": "THE IN-LAWS' $80 THANKSGIVING PLATE FEE",
+  "hook": "Texts from the mother-in-law sending an invoice for Thanksgiving dinner before we even arrive",
+  "contact_name": " Brenda (Mother-in-Law)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/thanksgiving_plate_fee_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_in_laws_80_thanksgiving_plate_fee.mp4",
+  "style_prompt": "explosive 2000s girl-rock / pop-punk, fast crashing cymbals, distorted guitars, sassy powerful vocals, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Sending the Zelle link for Thanksgiving dinner! $85 per adult, children under twelve are $40!",
+      "anchors": [
+        "sending",
+        "the",
+        "zelle",
+        "link",
+        "for"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Brenda... you are charging your own children and grandchildren for Thanksgiving dinner?!",
+      "anchors": [
+        "brenda",
+        "you",
+        "are",
+        "charging",
+        "your"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Organic heirloom turkey was $140, plus artisanal sourdough stuffing and gas for heating the oven.",
+      "anchors": [
+        "organic",
+        "heirloom",
+        "turkey",
+        "was",
+        "$140"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "We are literally bringing two homemade pies, three bottles of pinot noir, and fresh cranberry relish!",
+      "anchors": [
+        "we",
+        "are",
+        "literally",
+        "bringing",
+        "two"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Side dishes don't offset the structural overhead of hosting twenty people in my dining room.",
+      "anchors": [
+        "side",
+        "dishes",
+        "don't",
+        "offset",
+        "the"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "We drove six hours through holiday traffic to spend quality time with family!",
+      "anchors": [
+        "we",
+        "drove",
+        "six",
+        "hours",
+        "through"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Family pays their fair share. Please send the $250 total before dinner is carved at five.",
+      "anchors": [
+        "family",
+        "pays",
+        "their",
+        "fair",
+        "share"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Just turned the car around at exit 42. Booking a luxury steakhouse in town, enjoy your turkey balance :)",
+      "anchors": [
+        "just",
+        "turned",
+        "the",
+        "car",
+        "around"
+      ]
+    }
+  ]
+}

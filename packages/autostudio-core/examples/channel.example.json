@@ -1,0 +1,33 @@
+{
+  "id": "tiktok_tiktokplaygames",
+  "handle": "tiktokplaygames",
+  "platform": "tiktok",
+  "expected_account": "tiktokplaygames",
+  "format": "reddit_short",
+  "caption_style": "white_shadow",
+  "tts": {
+    "provider": "edge_tts",
+    "voice": "en-US-BrianNeural",
+    "rate": "+5%",
+    "elevenlabs_voice_id": "pNInz6obpgDQGcFmaJgB"
+  },
+  "branding": {
+    "bumper_path": null,
+    "watermark_text": null,
+    "cta_text": "Follow for part two",
+    "default_hashtags": [
+      "#storytime",
+      "#redditstories"
+    ]
+  },
+  "schedule": {
+    "timezone": "America/Chicago",
+    "default_times": [
+      "09:00",
+      "13:00",
+      "17:00",
+      "21:00"
+    ],
+    "min_duration_seconds": 61
+  }
+}

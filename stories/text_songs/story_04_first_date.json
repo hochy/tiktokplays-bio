@@ -1,0 +1,41 @@
+{
+  "id": "first_date",
+  "title": "The First Date Invoice",
+  "hook": "Texts from the guy who sent a Venmo request after I told him I didn't feel a romantic spark",
+  "contact_name": " Greg (Hinge)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/first_date_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_first_date_invoice.mp4",
+  "style_prompt": "2000s acoustic pop-rock duet, male and female vocals, dramatic contrast, catchy emotional chorus, driving acoustic guitar and drums, 128 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Had a great time at Applebee's last night! Are you free Friday for round two? Thinking mini-golf! :)",
+      "anchors": ["applebee", "friday", "round", "mini-golf"]
+    },
+    {
+      "sender": "me",
+      "text": "Hey Greg, you were sweet but I just didn't feel a romantic spark. Wishing you the best!",
+      "anchors": ["sweet", "romantic", "spark", "wishing"]
+    },
+    {
+      "sender": "them",
+      "text": "A spark?! I don't pay for girls to waste my time. Please settle your $22.49 balance on Venmo now.",
+      "anchors": ["kidding", "waste", "settle", "outstanding", "balance", "venmo"]
+    },
+    {
+      "sender": "me",
+      "text": "$22.49 for what?! I had 3 mozzarella sticks and lukewarm tap water!",
+      "anchors": ["twenty-two", "mozzarella", "sticks", "lukewarm", "water"]
+    },
+    {
+      "sender": "them",
+      "text": "$6.50 for half the spinach dip, $9 for 2 cokes, $4.50 for parking, & $2.49 for gas driving across town.",
+      "anchors": ["spinach", "cokes", "parking", "meter", "burned", "driving"]
+    },
+    {
+      "sender": "me",
+      "text": "Declining your request & posting this on TikTok. Enjoy paying your parking meter Greg :) 👋",
+      "anchors": ["declining", "request", "posting", "tiktok", "blocked", "goodbye"]
+    }
+  ]
+}

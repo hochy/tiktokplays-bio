@@ -1,0 +1,100 @@
+{
+  "id": "story_70",
+  "title": "The Landlord's $750 'Wall Scuff' Move-Out Extortion",
+  "cover_title": "THE LANDLORD'S $750 'WALL SCUFF' MOVE-OUT EXTORTION",
+  "hook": "Texts from the landlord who withheld $750 from my security deposit for two pencil-sized hallway marks",
+  "contact_name": " Richard (Landlord)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/landlord_wall_scuff_extortion_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_landlords_750_wall_scuff_moveout_fine.mp4",
+  "style_prompt": "punchy 2000s skate-punk, aggressive bass, male vocals, loud drums, 150 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Sent your security deposit breakdown. Retained $750 for specialized drywall architectural remediation.",
+      "anchors": [
+        "sent",
+        "your",
+        "security",
+        "deposit",
+        "breakdown"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Richard I spent forty hours deep cleaning that entire unit! What architectural remediation?!",
+      "anchors": [
+        "richard",
+        "i",
+        "spent",
+        "forty",
+        "hours"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "There are two pencil-eraser sized friction scuffs on the hallway wall near the linen closet door.",
+      "anchors": [
+        "there",
+        "are",
+        "two",
+        "pencil-eraser",
+        "sized"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "That is textbook normal wear and tear after living in an apartment for four consecutive years!",
+      "anchors": [
+        "that",
+        "is",
+        "textbook",
+        "normal",
+        "wear"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Our luxury residential leasing standards require completely repainting the entire two-bedroom apartment floor to ceiling.",
+      "anchors": [
+        "our",
+        "luxury",
+        "residential",
+        "leasing",
+        "standards"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "A Magic Eraser sponge and ten seconds of warm water would make those two tiny marks vanish instantly!",
+      "anchors": [
+        "a",
+        "magic",
+        "eraser",
+        "sponge",
+        "and"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Magic Erasers degrade chemical paint gloss sheen. State law permits deduction for restoring pristine move-in condition.",
+      "anchors": [
+        "magic",
+        "erasers",
+        "degrade",
+        "chemical",
+        "paint"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "State tenant statutes mandate triple damages for bad-faith deposit deductions. Small claims court paperwork filed Richard :)",
+      "anchors": [
+        "state",
+        "tenant",
+        "statutes",
+        "mandate",
+        "triple"
+      ]
+    }
+  ]
+}

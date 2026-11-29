@@ -1,0 +1,100 @@
+{
+  "id": "story_51",
+  "title": "The HOA 6 AM Weed Whacker Retaliation",
+  "cover_title": "THE HOA 6 AM WEED WHACKER RETALIATION",
+  "hook": "Texts from the HOA president revving a commercial weed whacker outside my window at dawn",
+  "contact_name": " Brenda (HOA President)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/hoa_weed_whacker_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_hoa_6_am_weed_whacker_retaliation.mp4",
+  "style_prompt": "sarcastic comedic 2000s pop-punk, punchy rhythmic bass, snappy drums, energetic male vocals, 140 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "David, architectural committee notice: Your sidewalk dandelion cluster was eliminated.",
+      "anchors": [
+        "david",
+        "architectural",
+        "committee",
+        "notice:",
+        "your"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Brenda it is 6:05 AM on Monday morning! Why were you revving a two-stroke weed whacker at my window?!",
+      "anchors": [
+        "brenda",
+        "it",
+        "is",
+        "6:05",
+        "am"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Section 12 permits immediate emergency weed remediation if homeowners fail to maintain pristine borders.",
+      "anchors": [
+        "section",
+        "12",
+        "permits",
+        "immediate",
+        "emergency"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "There were three tiny yellow dandelions growing between the concrete slabs! You woke up the entire block!",
+      "anchors": [
+        "there",
+        "were",
+        "three",
+        "tiny",
+        "yellow"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Dandelion seeds airborne spread to my golf-grade Bermuda lawn. That is biological sabotage.",
+      "anchors": [
+        "dandelion",
+        "seeds",
+        "airborne",
+        "spread",
+        "to"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Town noise ordinances strictly prohibit power landscaping equipment before 8:00 AM on weekdays.",
+      "anchors": [
+        "town",
+        "noise",
+        "ordinances",
+        "strictly",
+        "prohibit"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The HOA board holds sovereign regulatory authority over municipal noise suggestions.",
+      "anchors": [
+        "the",
+        "hoa",
+        "board",
+        "holds",
+        "sovereign"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Police cruiser just pulled up your driveway Brenda. Enjoy explaining sovereign authority to Officer Miller :)",
+      "anchors": [
+        "police",
+        "cruiser",
+        "just",
+        "pulled",
+        "up"
+      ]
+    }
+  ]
+}

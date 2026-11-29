@@ -1,0 +1,82 @@
+{
+  "id": "marketplace_laptop",
+  "title": "The FB Marketplace Laptop Swap",
+  "hook": "Texts from the Facebook Marketplace buyer who tried to trade a 2011 iPad with a cracked screen for my M2 MacBook",
+  "contact_name": " Tyler (Marketplace)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/marketplace_laptop_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_fb_marketplace_laptop_swap.mp4",
+  "style_prompt": "2000s fast-paced comedy pop-punk duet, male and male vocals, fast snappy insults, driving guitars, 132 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Saw your M2 MacBook listed for $950. Trade you straight up for my mint condition Apple iPad!",
+      "anchors": [
+        "macbook",
+        "nine-fifty",
+        "trade",
+        "straight",
+        "mint",
+        "ipad"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You sent a photo of a 2011 iPad 2 with completely shattered glass held together by duct tape.",
+      "anchors": [
+        "photo",
+        "shattered",
+        "glass",
+        "duct",
+        "tape"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The screen crack is aesthetic vintage patina! It has vintage iOS 6 and Flappy Bird installed, rare collector item!",
+      "anchors": [
+        "patina",
+        "vintage",
+        "flappy",
+        "collector",
+        "item"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The battery expanded so hard in the sun! It is literally bending the aluminum chassis in half!",
+      "anchors": [
+        "battery",
+        "expanded",
+        "sun",
+        "bending",
+        "aluminum",
+        "chassis"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Fine I will sweeten the deal for you! I will throw in a half-eaten bag of Takis and an expired Jiffy Lube coupon.",
+      "anchors": [
+        "sweeten",
+        "deal",
+        "takis",
+        "expired",
+        "coupon"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I just sold it for $950 cash to a normal human being! Enjoy your vintage explosive bomb Tyler :)",
+      "anchors": [
+        "sold",
+        "cash",
+        "normal",
+        "human",
+        "vintage",
+        "bomb",
+        "tyler"
+      ]
+    }
+  ],
+  "cover_title": "THE FB MARKETPLACE LAPTOP SWAP"
+}

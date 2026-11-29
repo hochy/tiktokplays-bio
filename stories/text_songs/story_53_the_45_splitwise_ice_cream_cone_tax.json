@@ -1,0 +1,100 @@
+{
+  "id": "story_53",
+  "title": "The $45 Splitwise Ice Cream Cone Tax",
+  "cover_title": "THE $45 SPLITWISE ICE CREAM CONE TAX",
+  "hook": "Texts from the friend who charged $45 on Splitwise for 'artisan ice cream curation fees'",
+  "contact_name": " Chloe (Splitwise Fiend)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/splitwise_ice_cream_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_45_splitwise_ice_cream_cone_tax.mp4",
+  "style_prompt": "bratty 2000s female-fronted pop-punk, fast energetic guitars, sassy vocals, 144 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Added the ice cream run to Splitwise! Your portion came out to $46.50!",
+      "anchors": [
+        "added",
+        "the",
+        "ice",
+        "cream",
+        "run"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Chloe I got one single scoop of mint chocolate chip in a sugar cone! The board said $5.50!",
+      "anchors": [
+        "chloe",
+        "i",
+        "got",
+        "one",
+        "single"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I drove my Audi three miles, found metered street parking, and waited twenty minutes in line.",
+      "anchors": [
+        "i",
+        "drove",
+        "my",
+        "audi",
+        "three"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You billed me forty dollars in labor and mileage for an ice cream cone?!",
+      "anchors": [
+        "you",
+        "billed",
+        "me",
+        "forty",
+        "dollars"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My personal hourly billing rate as a junior consultant is $120. I discounted it for friends!",
+      "anchors": [
+        "my",
+        "personal",
+        "hourly",
+        "billing",
+        "rate"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I walked into the shop on my own two feet and paid with my own Apple Pay at the register!",
+      "anchors": [
+        "i",
+        "walked",
+        "into",
+        "the",
+        "shop"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I curated the spot Chloe. You wouldn't have known about organic lavender mint without my aesthetic guidance.",
+      "anchors": [
+        "i",
+        "curated",
+        "the",
+        "spot",
+        "chloe"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Splitwise expense deleted. Next time I'll guide my aesthetic straight to the grocery store freezer :)",
+      "anchors": [
+        "splitwise",
+        "expense",
+        "deleted",
+        "next",
+        "time"
+      ]
+    }
+  ]
+}

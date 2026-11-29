@@ -1,0 +1,78 @@
+{
+  "id": "story_45",
+  "title": "The Towel Bench Press Reservation",
+  "cover_title": "THE TOWEL BENCH PRESS RESERVATION",
+  "hook": "Texts with the gym guy who reserved 3 benches for 45 minutes with a sweaty towel",
+  "contact_name": " Gym Bro (Bench Warden)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/gym_bench_reservation_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_towel_bench_press_reservation.mp4",
+  "style_prompt": "heavy energetic 2000s pop-punk / post-hardcore, chunky guitars, intense breakdown hook, 138 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Bro why did you move my neon shaker cup and gym bag off the incline bench?!",
+      "anchors": [
+        "move",
+        "neon",
+        "shaker",
+        "incline",
+        "bench"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Because you've been pacing around talking on FaceTime in the lobby for forty minutes!",
+      "anchors": [
+        "pacing",
+        "around",
+        "facetime",
+        "lobby",
+        "forty"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I am running a triple giant drop set across all three benches you broke gym etiquette bro.",
+      "anchors": [
+        "running",
+        "triple",
+        "drop",
+        "benches",
+        "etiquette"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "There are forty people waiting in line at 6 PM! You can't claim real estate with a moist sweat towel!",
+      "anchors": [
+        "forty",
+        "waiting",
+        "estate",
+        "moist",
+        "towel"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I have two more sets of four reps. Don't touch my dumbbells or we got beef.",
+      "anchors": [
+        "sets",
+        "reps",
+        "touch",
+        "dumbbells",
+        "beef"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Front desk just revoked your guest pass bro! Hit your drop set in the parking lot :)",
+      "anchors": [
+        "front",
+        "desk",
+        "revoked",
+        "drop",
+        "parking"
+      ]
+    }
+  ]
+}

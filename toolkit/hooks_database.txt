@@ -1,0 +1,310 @@
+# TikTok Hooks Ideas — Knowledge Base
+
+**Source:** @sockdem0n's "hooks" TikTok collection · **Compiled:** October 2026
+**Coverage:** 48 items rendered (collection header said 49 on 2026-11-01, up from 48 on 2026-10-31; 1 item never rendered and is unidentified). 36 videos: hooks captured from the first ~20 seconds of audio — 35 with a usable spoken hook, 1 with no usable spoken hook (h22, noted below; h15 was recovered on the 2026-11-01 retry). 12 photo posts summarized from their captions (2 were hashtag-only; several captions were truncated in the collection grid, noted where that limits the entry). No full transcripts were saved for this collection — the deliverable is hooks, so only opening lines are quoted.
+
+> How to use this: each entry gives the opening hook line, the hook type, and a short summary of what the video teaches. Source links are included so you can rewatch anything.
+
+---
+
+## Videos
+
+### h01 — Framework promise + controversial framing
+
+**Hook:** "If you're selling a product to women, use this four step framework to get more sales."
+**What it teaches:** A four-step ad structure to run on every ad — stir envy, remove blame, present the solution, then remove blame again — with the creator anticipating backlash for saying it.
+- Source: https://www.tiktok.com/@ericdoesecom/video/7680659957171244318
+
+### h03 — How-to promise / insider technique
+
+**Hook:** "Here's how to use text hooks on your videos to boost your chances of virality."
+**What it teaches:** Popular creators use on-screen text hooks in subtle ways; three styles are explained through the buyer psychology behind why they hold attention.
+- Source: https://www.tiktok.com/@jasen_frederique/video/7702179501274369310
+
+### h04 — Live demonstration
+
+**Hook:** "I'm going to batch film a product in front of you right now."
+**What it teaches:** Batch filming in practice — five videos per product, filmed start to finish in one session, including lower-effort "filler" videos — so viewers can see the real time cost.
+- Source: https://www.tiktok.com/@create.amber.marie/video/7702186555133283597
+
+### h06 — How-to + casual proof story
+
+**Hook:** "Here's how to launch Facebook ads with Claude."
+**What it teaches:** Launching a batch of Facebook ads from Claude without opening Ads Manager, told through a casual story about doing it while walking the dog.
+- Source: https://www.tiktok.com/@drmattshiver/video/7701494030047251743
+
+### h07 — Contrarian reframe
+
+**Hook:** "Stop posting content and start building a common enemy."
+**What it teaches:** Audiences don't want more content; they want culture, community, and a movement. Give them a shared enemy to band against and a hero to root for.
+- Source: https://www.tiktok.com/@jaredroarss/video/7694397765023042829
+
+### h08 — Myth-bust
+
+**Hook:** "The influencers are lying to you."
+**What it teaches:** Edit videos with Claude or ChatGPT by installing the HyperFrames plugin and filming in a way that helps the AI make good decisions — no need to buy other creators' skill files, which the creator says are bait for comments.
+- Source: https://www.tiktok.com/@bridotai/video/7701679351661743391
+
+### h09 — Paradox story cold open
+
+**Hook:** "Turns out the reason that Crumbl died is also the reason it blew up in the first place."
+**What it teaches:** Crumbl grew with almost no paid ads by borrowing the fanbases of popular reviewers; the same strategy later broke down — and the playbook can be reverse-engineered for your own content.
+- Source: https://www.tiktok.com/@angusthenontechnical/video/7700696906397207821
+
+### h10 — Proof + technique reveal
+
+**Hook:** "Five million views... with the use of two simple psychological tricks."
+**What it teaches:** Anticipation and suspense — viewers keep watching to see an expected moment resolve — demonstrated with a product clip.
+- Source: https://www.tiktok.com/@thecreatorquest_/video/7691464089314266382
+
+### h11 — Authority shortcut listicle
+
+**Hook:** "If you're just starting to post, following these three people will put you ahead of 90% of new creators."
+**What it teaches:** Study the people who explain how the algorithm actually judges reels — watch time, likes, and sends — starting with Instagram's head, plus whether to delete and repost content that flops.
+- Source: https://www.tiktok.com/@hil.zuck/video/7698796953638948110
+
+### h12 — Psychology framework
+
+**Hook:** "Here's how to make people disgustingly obsessed with your content using a psychology theory from 1943."
+**What it teaches:** Maslow's hierarchy of needs as a content tool — map what you post to the human needs that actually motivate people.
+- Source: https://www.tiktok.com/@lana.k.social/video/7696540419114503446
+
+### h14 — How-to listicle
+
+**Hook:** "Here are my little editing hacks that I use on every single video."
+**What it teaches:** Talking-head editing for retention — an on-screen hook the instant the video starts, readable captions, intentional pop-ups, and headroom framing.
+- Source: https://www.tiktok.com/@wellsaidsyd/video/7695838721085656333
+
+### h15 — Rhythmic chant hook (recovered on 2026-11-01 retry)
+
+**Hook:** "Bad hook, good hook, fire hook" — repeated as a chant over the opening seconds.
+**What it teaches:** The hook is the ranking itself: the video grades hooks as bad, good, or "fire," presumably with on-screen examples for each tier. The original 2026-10-31 capture transcribed as unintelligible syllables; the retry resolved it as this repeated chant. Caption is hashtag-only.
+- Source: https://www.tiktok.com/@kienobimedia/video/7695041345169181982
+
+### h16 — Insider method / AI angle
+
+**Hook:** "AI engineers can now predict the success of a piece of content."
+**What it teaches:** The high-volume hook method — post many pieces daily, keep the hooks that perform, reuse them until they stop working — and how to automate the same loop by having AI scrape your past hooks.
+- Source: https://www.tiktok.com/@angusthenontechnical/video/7690623097480678669
+
+### h17 — Free-value how-to
+
+**Hook:** "I get a free backlink from ChatGPT, and here's how you can do the same."
+**What it teaches:** Using ChatGPT's app/sites flow to create a related page that earns a high-authority backlink and funnels interested users to your site; the creator urges viewers to save it.
+- Source: https://www.tiktok.com/@jasondavisseo/video/7668838518625537293
+
+### h18 — Rapid-fire listicle
+
+**Hook:** "Clone, Split Screen, Green Screen, Voice Over, Listicle, Ranking, Reaction, Screen Share, Yap, Talking Head."
+**What it teaches:** Ten repeatable formats that keep going viral, each with a reason viewers stay — comparison, relatability, or instant judgment.
+- Source: https://www.tiktok.com/@kienobimedia/video/7691297290601942303
+
+### h19 — Results-backed listicle (caption-driven)
+
+**Hook:** From the caption — "7 hook ideas that you need to try," framed by client results in the millions of views. (The spoken open captured was a short reaction clip, not the hook.)
+**What it teaches:** Seven hook ideas, presented with no gatekeeping and backed by client results.
+- Source: https://www.tiktok.com/@readysetgrowit/video/7690817816831790367
+
+### h22 — No spoken hook captured (visual/text-hook demo)
+
+**Hook:** Not captured from audio — no speech in the first 20 seconds (music/B-roll only).
+**Caption:** On days you don't want to talk on camera, grab B-roll, pair it with trending audio, trim to about 6 seconds, and add a text-hook overlay.
+- Source: https://www.tiktok.com/@shannonmckinstrie/video/7683213243048840478
+
+### h23 — Controversial-take listicle
+
+**Hook:** "There's a list of controversial style hooks that you can steal for your next video."
+**What it teaches:** Openers like "I know I'm gonna get hate for this" and "unpopular opinion" work because viewers stay to hear the opinion that might get the creator in trouble.
+- Source: https://www.tiktok.com/@7fig_mentality/video/7676141724216921375
+
+### h24 — Proof-backed listicle
+
+**Hook:** "Once again, someone has gained 30,000 followers from a hook I've shared."
+**What it teaches:** Faceless-friendly growth ideas — B-roll, carousels — for days you don't want to talk on camera, including the "not to be dramatic" hook format.
+- Source: https://www.tiktok.com/@shannonmckinstrie/video/7681798062200638751
+
+### h25 — Rant + authority
+
+**Hook:** "I'm sick and tired of people making content around marketing who actually don't know what they're talking about."
+**What it teaches:** A 14-year behavior-marketing veteran's plain-English breakdown of marketing, from a multi-six-figure consultancy.
+- Source: https://www.tiktok.com/@daniellelowy/video/7678190437005380877
+
+### h26 — Reframe / contrarian teaching
+
+**Hook:** "You don't pick a target market. You pick a problem, and that problem will reveal the target market to you."
+**What it teaches:** Every piece of content needs a job — resolving the core uncertainties that stop people buying — built around one core belief repeated until the audience adopts it.
+- Source: https://www.tiktok.com/@daniellelowy/video/7680683622046715149
+
+### h27 — Fill-in-the-blank template listicle
+
+**Hook:** "These are five viral hooks you can use in your next videos."
+**What it teaches:** Plug-and-play templates — "The real problem isn't ___, it's ___", "I was entirely wrong about ___", "What I wish more people knew about ___", "This changed everything about how I ___", "Three things I wish I knew when I started ___".
+- Source: https://www.tiktok.com/@gracierosesmm/video/7677282707222695181
+
+### h28 — Frustration + mastery claim
+
+**Hook:** "Nobody is listening to me when I'm saying this, and it's driving me insane."
+**What it teaches:** Text hooks are the most important part of a video, not decoration slapped on at the end — learn to write them properly and the next video outperforms the last hundred.
+- Source: https://www.tiktok.com/@lana.k.social/video/7687696933288332566
+
+### h29 — Confession listicle
+
+**Hook:** "Here's a list of confession style hooks that you're gonna use for your next video."
+**What it teaches:** Confession hooks work because they feel real rather than instructional — like being let in on something. Openers include "Can I admit something?", which makes viewers wonder what was almost kept from them.
+- Source: https://www.tiktok.com/@7fig_mentality/video/7674691226993446174
+
+### h31 — How-to + authority
+
+**Hook:** "Here is how you stop sounding like you're reading from a script."
+**What it teaches:** An actor (ads for Honda, Google, Best Buy) on delivery — your first instinct for how to read something isn't always the right one; experimenting with tonality makes delivery sound natural.
+- Source: https://www.tiktok.com/@camerasmartcreator/video/7673631543369272606
+
+### h32 — Visual hook / demonstration
+
+**Hook:** "This is a visual hook."
+**What it teaches:** The video demonstrates visual hooks rather than explaining them in words — spoken audio is minimal, the hook itself is what you see.
+- Source: https://www.tiktok.com/@caitlinxcontent/video/7685465690538577183
+
+### h34 — Bold-claim listicle
+
+**Hook:** "There's a list of bold claim hooks that you can use in your next video."
+**What it teaches:** Openers that trigger nosiness or social pressure — "a hill I'm willing to die on", "I was today years old when I realized...", "If we were best friends, I would tell you right to your face."
+- Source: https://www.tiktok.com/@7fig_mentality/video/7675808980119244046
+
+### h35 — Direct instruction / myth-bust
+
+**Hook:** "You gotta be using keywords in your content in 2026."
+**What it teaches:** Keywords aren't text you flash and swipe away — they're what the content is about. Do the keyword groundwork first instead of decorating with on-screen text.
+- Source: https://www.tiktok.com/@lana.k.social/video/7666163659076373782
+
+### h36 — Aspirational formula
+
+**Hook:** "Use this hook format today if you want to become a top 1% creator by creating top 1% hooks."
+**What it teaches:** Hooks are the marketing for the video itself — one simple format anyone can apply from their very first post.
+- Source: https://www.tiktok.com/@dougsdigitalincome/video/7666386169483103502
+
+### h37 — Knowledge-gap / technique
+
+**Hook:** "If you're a creator and you do not understand hook stacking, then you need to watch this video."
+**What it teaches:** Hook stacking is what separates creators with 50–60 second watch time from creators with high skip rates.
+- Source: https://www.tiktok.com/@briarcochran/video/7667253855800823054
+
+### h38 — Rapid-fire phrase listicle
+
+**Hook:** "10 hooks that always work."
+**What it teaches:** A string of short openers — "Nobody mentions this", "I wish I knew this earlier", "Pause for a second", "Everyone noticed this pattern", "Here's a real truth", "Let me save you some time", "This is gonna surprise you", "You need this now", "You're not gonna agree with this", "I just figured this out".
+- Source: https://www.tiktok.com/@nedwagner/video/7668729565392538894
+
+### h43 — How-to + AI
+
+**Hook:** "Did you know you can now run your entire video editing process inside of Claude?"
+**What it teaches:** Use a Claude skill to pull a popular creator's top videos with trends and formats instead of spending hours studying editing.
+- Source: https://www.tiktok.com/@taylor_build/video/7665804257546767647
+
+### h44 — Results story
+
+**Hook:** "I grew from zero followers to 20,000 in two months."
+**What it teaches:** No-BS beginner advice — stop treating every video like it has to change your life; over-editing a single video is the trap.
+- Source: https://www.tiktok.com/@ingoodgracess/video/7666220801045138701
+
+### h45 — Pattern interrupt
+
+**Hook:** "If you start your videos like this, they stop because their brain is trying to figure out what's happening."
+**What it teaches:** Open with something unfamiliar — an odd angle, a real-life feel — so the brain pauses to make sense of it instead of scrolling past.
+- Source: https://www.tiktok.com/@ugc.withrach/video/7655804844292230430
+
+### h46 — Proven-formula listicle
+
+**Hook:** "Let me give you five proven hook formulas that have generated millions of views online."
+**What it teaches:** Five stealable formulas, favorite saved for last — e.g., "I just heard someone say..." builds instant curiosity about what was said and whether it's true.
+- Source: https://www.tiktok.com/@gracierosesmm/video/7681008715310402830
+
+### h48 — Borrowed-authority name-drop (new 2026-11-01)
+
+**Hook:** "I had a conversation with a mega influencer… with MrBeast a few weeks ago, and we were talking about the future of media and content."
+**What it teaches:** Open with a famous name to borrow credibility, then pivot to the topic — here, the future of media and content (the opening moves into a UK-versus-US creator soccer game). Note the mismatch: the caption is product-review hashtags (#mozi wash review), so the spoken open and the caption don't obviously match — the save may be for the name-drop technique rather than the product.
+- Source: https://www.tiktok.com/@moremozi_offical/video/7702060161015237902
+
+---
+
+## Photo posts (caption summaries)
+
+### h02 — Hashtag-only, no hook text captured
+
+Caption is just "#trends #fyp #contentcreators" — no hook ideas in text.
+- Source: https://www.tiktok.com/@trender_ai_app/photo/7698268501538114846
+
+### h05 — Audience callout + reframe (authors)
+
+**Hook idea:** "Authors, give these hooks a try!" — because "buy my book" can't be the whole content strategy. Good bookish content makes the right reader stop and feel "this sounds like it was written for me." (Caption truncated in the grid.)
+- Source: https://www.tiktok.com/@theauthorimprint/photo/7683914030720781599
+
+### h13 — Framework / checklist (storytelling)
+
+**Hook idea:** Plan a whole story in eight steps — Dan Harmon's story circle, shown through The Wizard of Oz — and find the hole in your story before you write.
+- Source: https://www.tiktok.com/@senswriter/photo/7696280215038840095
+
+### h20 — Hashtag-only, no hook text captured
+
+Caption is just "#hooks #trends #fyp" — no hook ideas in text.
+- Source: https://www.tiktok.com/@trender_ai_app/photo/7690420992467897630
+
+### h21 — Pain-point listicle (post ideas)
+
+**Hook idea:** "If you don't know what to post, here are a bunch of ideas and prompts you can use and adapt to your account." Names the exact pain, then offers a pile of adaptable ideas.
+- Source: https://www.tiktok.com/@lana.k.social/photo/7689396016537193750
+
+### h30 — Niche audience callout (TikTok Shop affiliates)
+
+Minimal caption — the hook angle is the audience callout itself: content made specifically for TikTok Shop affiliates.
+- Source: https://www.tiktok.com/@melcreatorwriting/photo/7667667648687148302
+
+### h33 — Reframe + numbered list
+
+**Hook idea:** "Good content starts with a good hook. 20 ideas to never run out of content again." Reframes the problem (not ideas, the hook) and promises a numbered list.
+- Source: https://www.tiktok.com/@trender_ai_app/photo/7687400883230870814
+
+### h39 — Outcome-first reframe
+
+**Hook idea:** The hook that earns a save isn't the one that earns a comment or a follow — think about the outcome first, then write the hook second. (Caption truncated in the grid.)
+- Source: https://www.tiktok.com/@sociallyshi/photo/7665374270079421726
+
+### h40 — Urgency + listicle
+
+**Hook idea:** "You have 3 seconds before someone scrolls past your post. Maybe less." Most creators don't lack ideas — they lack a hook that makes people stop. 25 short, steal-worthy hooks. (Caption truncated in the grid.)
+- Source: https://www.tiktok.com/@trender_ai_app/photo/7683701798338645279
+
+### h41 — Vivid pain scene + big list
+
+**Hook idea:** "Save this before you open Canva and stare at a blank caption box again." 100 post ideas, every niche, built around curiosity, tension, and stopping the scroll. (Caption truncated in the grid.)
+- Source: https://www.tiktok.com/@trender_ai_app/photo/7685175326305013022
+
+### h42 — Show-don't-tell framing
+
+**Hook idea:** "Paint the picture" — a short hook phrase for TikTok Shop affiliates; the lesson is showing rather than telling.
+- Source: https://www.tiktok.com/@melcreatorwriting/photo/7671506591664966942
+
+### h47 — Outcome-first reframe
+
+**Hook idea:** "Different goals need different hooks." More views? More saves? More people sticking around? The words you lead with change what someone does next.
+- Source: https://www.tiktok.com/@sociallyshi/photo/7672779049499905311
+
+---
+
+## Recurring patterns across the collection
+
+**1. The stealable listicle dominates.** The most repeated formula is a numbered collection framed as "steal these" — h19 (7 ideas), h23 (controversial), h24 (proof-backed), h27 (fill-in-the-blank templates), h29 (confession), h34 (bold claims), h38 (10 phrases), h46 (5 formulas), plus photo posts h33 (20 ideas), h40 (25 hooks), h41 (100 ideas). The pitch is always the same: immediately usable, no theory required.
+
+**2. Text hooks are the underrated lever.** Several videos argue the written line matters as much as the spoken open — on-screen text hooks (h03), an on-screen hook the instant the video starts (h14), text hooks as the most important part of the video (h28), and keywords as the substance of the content rather than decoration (h35).
+
+**3. Contrarian, confession, and myth-bust opens.** Challenge something, admit something, or call out a lie to earn curiosity: "stop posting content" (h07), "the influencers are lying to you" (h08), controversial takes (h23), the marketing rant (h25), confession hooks (h29), "you're doing it wrong" on keywords (h35).
+
+**4. Proof in the first seconds.** A result number buys attention for the lesson that follows: 5 million views (h10), clients in the millions (h19), 30,000 followers (h24), zero to 20,000 in two months (h44), formulas behind millions of views (h46).
+
+**5. Visual and pattern-interrupt hooks.** Some hooks work before a word is processed — an unfamiliar angle the brain must resolve (h45), a purely visual hook (h32), B-roll plus trending audio plus a text overlay (h22), and editing that keeps the eye busy (h14). When the viewer can't immediately categorize what they're seeing, they pause instead of scrolling.
+
+**6. Borrowed authority and the graded chant.** Two newer additions stretch the playbook: name-dropping a famous creator to borrow credibility for the topic that follows (h48, MrBeast), and ranking hooks out loud — "bad hook, good hook, fire hook" — so the hook itself is a promise of judgment (h15).
+
+---
+
+*Items not fully captured: h22 (no usable spoken hook — see entry and failures.log; retry on 2026-11-01 confirmed music/B-roll only). h15 was recovered on the 2026-11-01 retry. The 49th item in the collection header never rendered and is unidentified.*

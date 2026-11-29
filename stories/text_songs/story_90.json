@@ -1,0 +1,43 @@
+{
+  "id": "story_90",
+  "title": "The Secret Santa $2 Re-Gifted Mug Audit",
+  "day": 5,
+  "hour": "19",
+  "min": "00",
+  "style": "catchy upbeat pop punk, bouncy rhythm, male vocals, fast drums, 148 BPM, immediate vocals no intro",
+  "hook_sub": "When The Office Manager Investigates Your Secret Santa Gift Price",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "HR compliance flagged the coffee mug you gifted to Brenda in the department Secret Santa exchange."
+    },
+    {
+      "sender": "me",
+      "text": "Gary it was a brand new ceramic mug with a witty cat illustration wrapped in holiday cellophane?!"
+    },
+    {
+      "sender": "them",
+      "text": "Brenda discovered a ninety-nine-cent clearance sticker underneath the cardboard base price label."
+    },
+    {
+      "sender": "me",
+      "text": "The price limit was strictly set at twenty dollars maximum! There was no mandatory minimum spend!"
+    },
+    {
+      "sender": "them",
+      "text": "Gifting clearance inventory violates the spirit of generous holiday team synergy and goodwill."
+    },
+    {
+      "sender": "me",
+      "text": "Brenda gifted me a promotional branded mousepad from an insurance conference she attended in 2021!"
+    },
+    {
+      "sender": "them",
+      "text": "Executive promotional items carry corporate brand equity. A ninety-nine cent cat mug does not."
+    },
+    {
+      "sender": "me",
+      "text": "I took the mug back and gave Brenda an empty cardboard box. Merry Christmas Gary :)"
+    }
+  ]
+}

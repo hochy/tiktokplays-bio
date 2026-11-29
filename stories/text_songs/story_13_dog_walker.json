@@ -1,0 +1,85 @@
+{
+  "id": "dog_walker",
+  "title": "The Dog Walker Hazard Charge",
+  "hook": "Texts from the dog walker who charged me a $75 distraction penalty because my golden retriever sniffed a french fry",
+  "contact_name": " Amber (Rover)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/dog_walker_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_dog_walker_hazard_charge.mp4",
+  "style_prompt": "bouncy 2000s skate-punk duet, male and female vocals, comedic outrage, upbeat drums and energetic bass, 132 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Walk completed! Total for 30 minutes is $115. Sent a Venmo request, please settle today!",
+      "anchors": [
+        "walk",
+        "thirty",
+        "total",
+        "fifteen",
+        "venmo",
+        "settle"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait $115?! Are you out of your mind?! The Rover app quoted $25 for a 30-minute neighborhood walk!",
+      "anchors": [
+        "mind",
+        "twenty-five",
+        "thirty",
+        "minute",
+        "quoted",
+        "walk"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Base walk is $25. But Barnaby exhibited acute food focus and inspected a discarded McDonald's bag on the street.",
+      "anchors": [
+        "base",
+        "barnaby",
+        "acute",
+        "focus",
+        "mcdonald",
+        "street"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "He is a golden retriever! That's what dogs do! He sniffed an empty french fry box on the sidewalk!",
+      "anchors": [
+        "retriever",
+        "dogs",
+        "sniffed",
+        "empty",
+        "french",
+        "sidewalk"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Curbside sodium residue poses respiratory risk! Added a $75 hazardous canine distraction fee for safety.",
+      "anchors": [
+        "sodium",
+        "respiratory",
+        "hazard",
+        "distraction",
+        "safety",
+        "seventy-five"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I just sent you $25. Your profile says dog whisperer, not toxic food safety auditor. Canceled Rover Amber :)",
+      "anchors": [
+        "sent",
+        "twenty-five",
+        "whisperer",
+        "toxic",
+        "auditor",
+        "canceled",
+        "amber"
+      ]
+    }
+  ],
+  "cover_title": "DOG WALKER HAZARD CHARGE"
+}

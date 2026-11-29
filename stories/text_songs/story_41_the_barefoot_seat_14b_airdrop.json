@@ -1,0 +1,78 @@
+{
+  "id": "story_41",
+  "title": "The Barefoot Seat 14B Airdrop",
+  "cover_title": "THE BAREFOOT SEAT 14B AIRDROP",
+  "hook": "Texts with the passenger who put bare feet on my airplane armrest",
+  "contact_name": " Seat 14B (Flight 442)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/airdrop_plane_feet_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_barefoot_seat_14b_airdrop.mp4",
+  "style_prompt": "punchy 2000s pop-punk, high-speed acoustic into explosive drums, sarcastic vocals, 145 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "Did you just accept an AirDrop of a high-res photo of your bare toes on my armrest?",
+      "anchors": [
+        "accept",
+        "airdrop",
+        "photo",
+        "bare",
+        "armrest"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Who is this?! Why are you taking candid photographs of my feet on a commercial flight?!",
+      "anchors": [
+        "taking",
+        "photographs",
+        "feet",
+        "commercial",
+        "flight"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I am seat 13B directly in front of you! Your bare heel is touching my left elbow!",
+      "anchors": [
+        "seat",
+        "front",
+        "bare",
+        "touching",
+        "elbow"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My ankles swell up at high altitudes bro you don't own the shared armrest space.",
+      "anchors": [
+        "ankles",
+        "altitudes",
+        "shared",
+        "armrest",
+        "space"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Put your socks back on before I accidentally spill this boiling black coffee backward.",
+      "anchors": [
+        "socks",
+        "accidentally",
+        "spill",
+        "coffee",
+        "backward"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Fine they are back in my sneakers! You didn't have to AirDrop the whole cabin!",
+      "anchors": [
+        "fine",
+        "sneakers",
+        "airdrop",
+        "whole",
+        "cabin"
+      ]
+    }
+  ]
+}

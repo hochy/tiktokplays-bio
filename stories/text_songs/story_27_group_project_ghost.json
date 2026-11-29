@@ -1,0 +1,78 @@
+{
+  "id": "story_27",
+  "title": "The Group Project Ghost",
+  "cover_title": "THE GROUP PROJECT GHOST",
+  "hook": "Texts from the college group partner who disappeared for four weeks and asked for his name on the final presentation",
+  "contact_name": " Kyle (Bio 201)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/group_project_ghost_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_group_project_ghost.mp4",
+  "style_prompt": "catchy 2000s Warped Tour pop-punk duet, male and male vocals, righteous fury, dynamic guitar riffs, 136 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Yo presentation is tomorrow at 8 AM! What slide am I reading? Just put my name on the title deck!",
+      "anchors": [
+        "presentation",
+        "tomorrow",
+        "eight",
+        "slide",
+        "title"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Kyle, you ignored seventeen group texts, missed five lab meetings, and went to Cabo for spring break.",
+      "anchors": [
+        "seventeen",
+        "texts",
+        "missed",
+        "cabo",
+        "spring"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My family emergency was mental health decompression in Mexico! We are a team, you gotta hold it down!",
+      "anchors": [
+        "emergency",
+        "mental",
+        "mexico",
+        "team",
+        "hold"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The professor literally asked if you dropped out. We submitted the 40-page deck three days ago.",
+      "anchors": [
+        "professor",
+        "dropped",
+        "forty",
+        "deck",
+        "submitted"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Dude if you leave my name off I fail the semester and lose my frat house standing! Don't be toxic!",
+      "anchors": [
+        "fail",
+        "semester",
+        "frat",
+        "standing",
+        "toxic"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Already submitted slide 1 with 'Solo Research by Me'. Good luck repeating Bio 201 Kyle :)",
+      "anchors": [
+        "submitted",
+        "solo",
+        "research",
+        "repeating",
+        "kyle"
+      ]
+    }
+  ]
+}

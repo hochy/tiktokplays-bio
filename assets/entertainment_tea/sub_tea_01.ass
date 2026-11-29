@@ -1,0 +1,77 @@
+[Script Info]
+Title: Pedro Pascal's Unstoppable Year in Hollywood
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TeaViral,Liberation Sans,68,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,580,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.17,TeaViral,,0,0,0,,IF IT FEELS
+Dialogue: 0,0:00:01.17,0:00:02.24,TeaViral,,0,0,0,,LIKE PEDRO PASCAL
+Dialogue: 0,0:00:02.24,0:00:03.30,TeaViral,,0,0,0,,IS STARRING IN
+Dialogue: 0,0:00:03.30,0:00:04.37,TeaViral,,0,0,0,,LITERALLY EVERY SINGLE
+Dialogue: 0,0:00:04.37,0:00:05.44,TeaViral,,0,0,0,,PROJECT RELEASING IN
+Dialogue: 0,0:00:05.44,0:00:06.51,TeaViral,,0,0,0,,HOLLYWOOD RIGHT NOW,
+Dialogue: 0,0:00:06.51,0:00:07.58,TeaViral,,0,0,0,,YOU ARE DEFINITELY
+Dialogue: 0,0:00:07.58,0:00:08.64,TeaViral,,0,0,0,,NOT CRAZY.
+Dialogue: 0,0:00:08.59,0:00:09.80,TeaViral,,0,0,0,,WITHIN THE SPAN
+Dialogue: 0,0:00:09.80,0:00:11.01,TeaViral,,0,0,0,,OF JUST TWELVE
+Dialogue: 0,0:00:11.01,0:00:12.22,TeaViral,,0,0,0,,MONTHS, PEDRO WENT
+Dialogue: 0,0:00:12.22,0:00:13.43,TeaViral,,0,0,0,,FROM BELOVED INTERNET
+Dialogue: 0,0:00:13.43,0:00:14.64,TeaViral,,0,0,0,,DADDY TO THE
+Dialogue: 0,0:00:14.64,0:00:15.85,TeaViral,,0,0,0,,UNDISPUTED BOX OFFICE
+Dialogue: 0,0:00:15.85,0:00:17.06,TeaViral,,0,0,0,,TITAN OF 2026.
+Dialogue: 0,0:00:17.06,0:00:18.18,TeaViral,,0,0,0,,HE WRAPPED FILMING
+Dialogue: 0,0:00:18.18,0:00:19.30,TeaViral,,0,0,0,,AS REED RICHARDS
+Dialogue: 0,0:00:19.30,0:00:20.42,TeaViral,,0,0,0,,IN MARVEL'S FANTASTIC
+Dialogue: 0,0:00:20.42,0:00:21.53,TeaViral,,0,0,0,,FOUR: FIRST STEPS,
+Dialogue: 0,0:00:21.53,0:00:22.65,TeaViral,,0,0,0,,RETURNED TO VANCOUVER
+Dialogue: 0,0:00:22.65,0:00:23.77,TeaViral,,0,0,0,,TO SHOOT SEASON
+Dialogue: 0,0:00:23.77,0:00:24.88,TeaViral,,0,0,0,,TWO OF THE
+Dialogue: 0,0:00:24.88,0:00:26.00,TeaViral,,0,0,0,,LAST OF US,
+Dialogue: 0,0:00:26.00,0:00:27.12,TeaViral,,0,0,0,,STARRED IN RIDLEY
+Dialogue: 0,0:00:27.12,0:00:28.24,TeaViral,,0,0,0,,SCOTT'S MASSIVE CINEMATIC
+Dialogue: 0,0:00:28.24,0:00:29.35,TeaViral,,0,0,0,,EPIC GLADIATOR II,
+Dialogue: 0,0:00:29.35,0:00:30.47,TeaViral,,0,0,0,,AND IS ALREADY
+Dialogue: 0,0:00:30.47,0:00:31.59,TeaViral,,0,0,0,,SLATED FOR STAR
+Dialogue: 0,0:00:31.59,0:00:32.71,TeaViral,,0,0,0,,WARS: THE MANDALORIAN
+Dialogue: 0,0:00:32.71,0:00:33.82,TeaViral,,0,0,0,,AND GROGU ON
+Dialogue: 0,0:00:33.82,0:00:34.94,TeaViral,,0,0,0,,THE BIG SCREEN.
+Dialogue: 0,0:00:34.94,0:00:36.09,TeaViral,,0,0,0,,INDUSTRY INSIDERS REVEALED
+Dialogue: 0,0:00:36.09,0:00:37.25,TeaViral,,0,0,0,,THAT DURING ONE
+Dialogue: 0,0:00:37.25,0:00:38.40,TeaViral,,0,0,0,,SINGLE WEEK, THREE
+Dialogue: 0,0:00:38.40,0:00:39.56,TeaViral,,0,0,0,,MAJOR HOLLYWOOD STUDIOS
+Dialogue: 0,0:00:39.56,0:00:40.71,TeaViral,,0,0,0,,WERE IN AN
+Dialogue: 0,0:00:40.71,0:00:41.87,TeaViral,,0,0,0,,AGGRESSIVE BIDDING WAR
+Dialogue: 0,0:00:41.87,0:00:43.02,TeaViral,,0,0,0,,JUST TO SECURE
+Dialogue: 0,0:00:43.02,0:00:44.18,TeaViral,,0,0,0,,PEDRO'S FILMING SCHEDULE.
+Dialogue: 0,0:00:44.18,0:00:45.25,TeaViral,,0,0,0,,DIRECTORS LOVE HIM
+Dialogue: 0,0:00:45.25,0:00:46.32,TeaViral,,0,0,0,,BECAUSE HE BRINGS
+Dialogue: 0,0:00:46.32,0:00:47.40,TeaViral,,0,0,0,,INSTANT BILLION-DOLLAR GOODWILL
+Dialogue: 0,0:00:47.40,0:00:48.47,TeaViral,,0,0,0,,TO ANY FRANCHISE,
+Dialogue: 0,0:00:48.47,0:00:49.55,TeaViral,,0,0,0,,AND FANS SHOW
+Dialogue: 0,0:00:49.55,0:00:50.62,TeaViral,,0,0,0,,UP TO THEATERS
+Dialogue: 0,0:00:50.62,0:00:51.69,TeaViral,,0,0,0,,OPENING WEEKEND WITHOUT
+Dialogue: 0,0:00:51.69,0:00:52.77,TeaViral,,0,0,0,,HESITATION.
+Dialogue: 0,0:00:52.77,0:00:53.90,TeaViral,,0,0,0,,AT AGE 49,
+Dialogue: 0,0:00:53.90,0:00:55.03,TeaViral,,0,0,0,,PEDRO PASCAL IS
+Dialogue: 0,0:00:55.03,0:00:56.16,TeaViral,,0,0,0,,PROVING THAT HOLLYWOOD'S
+Dialogue: 0,0:00:56.16,0:00:57.29,TeaViral,,0,0,0,,BIGGEST LEADING MEN
+Dialogue: 0,0:00:57.29,0:00:58.42,TeaViral,,0,0,0,,DON'T PEAK IN
+Dialogue: 0,0:00:58.42,0:00:59.55,TeaViral,,0,0,0,,THEIR TWENTIES.
+Dialogue: 0,0:00:59.55,0:01:00.62,TeaViral,,0,0,0,,WHAT IS YOUR
+Dialogue: 0,0:01:00.62,0:01:01.68,TeaViral,,0,0,0,,FAVORITE PEDRO PASCAL
+Dialogue: 0,0:01:01.68,0:01:02.75,TeaViral,,0,0,0,,ROLE SO FAR:
+Dialogue: 0,0:01:02.75,0:01:03.82,TeaViral,,0,0,0,,JOEL MILLER, MARCUS
+Dialogue: 0,0:01:03.82,0:01:04.88,TeaViral,,0,0,0,,ACACIUS, OR DIN
+Dialogue: 0,0:01:04.88,0:01:05.95,TeaViral,,0,0,0,,DJARIN?
+Dialogue: 0,0:01:05.95,0:01:06.68,TeaViral,,0,0,0,,DROP YOUR THOUGHTS
+Dialogue: 0,0:01:06.68,0:01:07.42,TeaViral,,0,0,0,,IN THE COMMENTS
+Dialogue: 0,0:01:07.42,0:01:08.16,TeaViral,,0,0,0,,BELOW.

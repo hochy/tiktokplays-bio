@@ -1,0 +1,42 @@
+[Script Info]
+Title: Angle 1 Fistfight Journal Captions
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: DefaultTikTok,Liberation Sans,68,&H00FFFFFF,&H00000000,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,40,40,620,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.48,DefaultTikTok,,0,0,0,,ONE DAY YOU
+Dialogue: 0,0:00:00.51,0:00:00.96,DefaultTikTok,,0,0,0,,ARE GONNA WAKE
+Dialogue: 0,0:00:01.01,0:00:01.65,DefaultTikTok,,0,0,0,,UP AND REALIZE
+Dialogue: 0,0:00:01.67,0:00:02.26,DefaultTikTok,,0,0,0,,YOU SPENT HALF
+Dialogue: 0,0:00:02.30,0:00:02.84,DefaultTikTok,,0,0,0,,YOUR CAREER IN
+Dialogue: 0,0:00:02.91,0:00:04.05,DefaultTikTok,,0,0,0,,ONE-HOUR MEETINGS THAT
+Dialogue: 0,0:00:04.08,0:00:04.52,DefaultTikTok,,0,0,0,,SHOULD HAVE BEEN
+Dialogue: 0,0:00:04.57,0:00:05.80,DefaultTikTok,,0,0,0,,THIRTY-SECOND EMAILS.
+Dialogue: 0,0:00:06.50,0:00:06.93,DefaultTikTok,,0,0,0,,THAT IS WHEN
+Dialogue: 0,0:00:06.97,0:00:07.54,DefaultTikTok,,0,0,0,,YOU JUST SLIDE
+Dialogue: 0,0:00:07.57,0:00:08.09,DefaultTikTok,,0,0,0,,THIS ONTO THE
+Dialogue: 0,0:00:08.13,0:00:08.96,DefaultTikTok,,0,0,0,,CONFERENCE TABLE.
+Dialogue: 0,0:00:09.14,0:00:09.74,DefaultTikTok,,0,0,0,,THIS IS THE
+Dialogue: 0,0:00:09.91,0:00:10.62,DefaultTikTok,,0,0,0,,THIS MEETING COULD
+Dialogue: 0,0:00:10.65,0:00:10.93,DefaultTikTok,,0,0,0,,HAVE BEEN A
+Dialogue: 0,0:00:11.01,0:00:12.11,DefaultTikTok,,0,0,0,,FISTFIGHT VEGAN LEATHER
+Dialogue: 0,0:00:12.16,0:00:12.60,DefaultTikTok,,0,0,0,,JOURNAL.
+Dialogue: 0,0:00:12.84,0:00:13.94,DefaultTikTok,,0,0,0,,LASER-ENGRAVED WITH BOLD
+Dialogue: 0,0:00:13.99,0:00:14.37,DefaultTikTok,,0,0,0,,LETTERING,
+Dialogue: 0,0:00:14.42,0:00:15.51,DefaultTikTok,,0,0,0,,DURABLE LINED PAGES,
+Dialogue: 0,0:00:15.53,0:00:16.05,DefaultTikTok,,0,0,0,,AND PACKED IN
+Dialogue: 0,0:00:16.08,0:00:16.60,DefaultTikTok,,0,0,0,,A SLEEK GIFT
+Dialogue: 0,0:00:16.65,0:00:17.07,DefaultTikTok,,0,0,0,,BOX.
+Dialogue: 0,0:00:17.28,0:00:17.94,DefaultTikTok,,0,0,0,,TAP THE ORANGE
+Dialogue: 0,0:00:17.96,0:00:18.69,DefaultTikTok,,0,0,0,,CART BELOW BEFORE
+Dialogue: 0,0:00:18.73,0:00:19.42,DefaultTikTok,,0,0,0,,YOUR NEXT STATUS
+Dialogue: 0,0:00:19.48,0:00:20.16,DefaultTikTok,,0,0,0,,CALL!

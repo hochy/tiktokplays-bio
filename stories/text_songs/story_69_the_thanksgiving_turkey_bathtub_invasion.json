@@ -1,0 +1,100 @@
+{
+  "id": "story_69",
+  "title": "The Thanksgiving Turkey Bathtub Invasion",
+  "cover_title": "THE THANKSGIVING TURKEY BATHTUB INVASION",
+  "hook": "Texts from the mother-in-law who thawed a 24-pound frozen Butterball turkey in our master bathroom jacuzzi tub",
+  "contact_name": " Donna (Mother-in-Law)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/turkey_bathtub_thaw_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_thanksgiving_turkey_bathtub_invasion.mp4",
+  "style_prompt": "energetic 2000s pop-punk, driving rhythms, male vocals, punchy drums, sarcastic tone, 146 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Turned on the jets in your master bathroom whirlpool tub! The birds are floating nicely!",
+      "anchors": [
+        "turned",
+        "on",
+        "the",
+        "jets",
+        "in"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Donna why is a twenty-four-pound frozen raw poultry carcass bobbing in our master jacuzzi tub?!",
+      "anchors": [
+        "donna",
+        "why",
+        "is",
+        "a",
+        "twenty-four-pound"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Your kitchen double sink was filled with dirty mixing bowls. Hydrotherapy jets accelerate ice crystallization melting!",
+      "anchors": [
+        "your",
+        "kitchen",
+        "double",
+        "sink",
+        "was"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You put raw unbagged poultry in our heated soaking tub where we bathe our newborn daughter?!",
+      "anchors": [
+        "you",
+        "put",
+        "raw",
+        "unbagged",
+        "poultry"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I sprinkled two cups of kosher sea salt and fresh rosemary in the water. It acts as an automated brining cycle.",
+      "anchors": [
+        "i",
+        "sprinkled",
+        "two",
+        "cups",
+        "of"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Salmonella bacteria is currently circulating through thirty-six internal plumbing suction pipes!",
+      "anchors": [
+        "salmonella",
+        "bacteria",
+        "is",
+        "currently",
+        "circulating"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You young people are hysterical about microscopic germs. Our family has thawed holiday meat in bathtubs for decades.",
+      "anchors": [
+        "you",
+        "young",
+        "people",
+        "are",
+        "hysterical"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "That bird is going straight into the outdoor garbage bin and we are ordering Chinese takeout for Thanksgiving Donna :)",
+      "anchors": [
+        "that",
+        "bird",
+        "is",
+        "going",
+        "straight"
+      ]
+    }
+  ]
+}

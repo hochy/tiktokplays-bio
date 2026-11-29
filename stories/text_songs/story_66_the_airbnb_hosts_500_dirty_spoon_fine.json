@@ -1,0 +1,100 @@
+{
+  "id": "story_66",
+  "title": "The Airbnb Host's $500 'Dirty Spoon' Cleaning Fine",
+  "cover_title": "THE AIRBNB HOST'S $500 'DIRTY SPOON' CLEANING FINE",
+  "hook": "Texts from the vacation rental host who kept our $500 deposit because of a teaspoon in the drying rack",
+  "contact_name": " Kimberly (Superhost)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/airbnb_dirty_spoon_fine_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_airbnb_hosts_500_dirty_spoon_fine.mp4",
+  "style_prompt": "upbeat female-fronted 2000s pop-punk, driving distorted guitars, sarcastic delivery, 144 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Checkout audit complete. I deducted your entire $500 security deposit for gross sanitation neglect.",
+      "anchors": [
+        "checkout",
+        "audit",
+        "complete",
+        "i",
+        "deducted"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Kimberly we stripped the linens, bleached the countertops, and took our trash to the municipal dump!",
+      "anchors": [
+        "kimberly",
+        "we",
+        "stripped",
+        "the",
+        "linens"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My cleaning technician found a stainless steel teaspoon resting horizontally on the chrome dish drying mat.",
+      "anchors": [
+        "my",
+        "cleaning",
+        "technician",
+        "found",
+        "a"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It was washed with boiling soapy water and placed there to air dry before our nine AM flight!",
+      "anchors": [
+        "it",
+        "was",
+        "washed",
+        "with",
+        "boiling"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Rule eighteen of the guest welcome binder clearly states 'All cutlery must be towel-dried and placed in drawers'.",
+      "anchors": [
+        "rule",
+        "eighteen",
+        "of",
+        "the",
+        "guest"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You charged us a $350 mandatory professional departure cleaning fee on our credit card!",
+      "anchors": [
+        "you",
+        "charged",
+        "us",
+        "a",
+        "$350"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The cleaning fee covers ambient dust removal. Violating utensil storage protocols requires specialized sanitization.",
+      "anchors": [
+        "the",
+        "cleaning",
+        "fee",
+        "covers",
+        "ambient"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I took timestamped walkthrough 4K video of every single cabinet. Airbnb Trust and Safety already refunded our deposit Kimberly :)",
+      "anchors": [
+        "i",
+        "took",
+        "timestamped",
+        "walkthrough",
+        "4k"
+      ]
+    }
+  ]
+}

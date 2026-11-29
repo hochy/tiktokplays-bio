@@ -1,0 +1,100 @@
+{
+  "id": "story_56",
+  "title": "The Coworker's 78-Degree Space Heater War",
+  "cover_title": "THE COWORKER'S 78-DEGREE SPACE HEATER WAR",
+  "hook": "Texts from the cube neighbor running two industrial space heaters and turning the office into a sauna",
+  "contact_name": " Gary (Cube Neighbor)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/space_heater_war_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_coworkers_78_degree_space_heater_war.mp4",
+  "style_prompt": "bouncy comedic 2000s pop-punk, fast driving beat, punchy guitars, snarky male vocals, 145 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey man did you unplug the heavy black extension cord under my cube desk?",
+      "anchors": [
+        "hey",
+        "man",
+        "did",
+        "you",
+        "unplug"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Gary you have two 1,500-watt ceramic space heaters blasting directly into our shared pod!",
+      "anchors": [
+        "gary",
+        "you",
+        "have",
+        "two",
+        "1,500-watt"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I have poor circulation in my extremities! My knuckles get stiff when it's under seventy-four degrees!",
+      "anchors": [
+        "i",
+        "have",
+        "poor",
+        "circulation",
+        "in"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The thermometer at my monitor reads 84 degrees! I am sweating through my dress shirt!",
+      "anchors": [
+        "the",
+        "thermometer",
+        "at",
+        "my",
+        "monitor"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Take off your cardigan then! Personal thermal comfort is protected under wellness guidelines!",
+      "anchors": [
+        "take",
+        "off",
+        "your",
+        "cardigan",
+        "then"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I am down to a short-sleeve undershirt and drinking ice water from a thermal pitcher!",
+      "anchors": [
+        "i",
+        "am",
+        "down",
+        "to",
+        "a"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Plug them back in or I'm reporting workstation sabotage to facilities management.",
+      "anchors": [
+        "plug",
+        "them",
+        "back",
+        "in",
+        "or"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Facilities director is already walking over with an infrared heat scanner Gary. Unplug them yourself :)",
+      "anchors": [
+        "facilities",
+        "director",
+        "is",
+        "already",
+        "walking"
+      ]
+    }
+  ]
+}

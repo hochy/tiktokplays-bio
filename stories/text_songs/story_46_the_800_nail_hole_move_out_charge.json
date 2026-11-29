@@ -1,0 +1,78 @@
+{
+  "id": "story_46",
+  "title": "The $800 Nail Hole Move-Out Charge",
+  "cover_title": "THE $800 NAIL HOLE MOVE-OUT CHARGE",
+  "hook": "Texts from my landlord charging $800 to fix two tiny picture nail holes on move-out",
+  "contact_name": " Landlord Greg",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/landlord_paint_charge_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_800_nail_hole_move_out_charge.mp4",
+  "style_prompt": "punchy driving 2000s pop-punk, anthem guitars, raspy anthemic vocals, huge catchy hook, 144 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Finished your move-out inspection. Withholding $800 from your security deposit for wall repairs.",
+      "anchors": [
+        "finished",
+        "inspection",
+        "withholding",
+        "eight",
+        "deposit"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Eight hundred dollars?! The apartment was professionally cleaned and spotless!",
+      "anchors": [
+        "eight",
+        "dollars",
+        "apartment",
+        "cleaned",
+        "spotless"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You hung two framed posters in the bedroom. That caused structural sheetrock perforation.",
+      "anchors": [
+        "framed",
+        "bedroom",
+        "structural",
+        "sheetrock",
+        "perforation"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Greg those are tiny pinhole picture nails! That is textbook normal wear and tear under state law!",
+      "anchors": [
+        "greg",
+        "tiny",
+        "picture",
+        "normal",
+        "state"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Contractor had to repaint the entire living room to match the eggshell tint. Labor isn't free.",
+      "anchors": [
+        "contractor",
+        "repaint",
+        "living",
+        "tint",
+        "labor"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "State law awards triple damages for bad-faith deposit deductions Greg! See you in court :)",
+      "anchors": [
+        "triple",
+        "damages",
+        "faith",
+        "deductions",
+        "court"
+      ]
+    }
+  ]
+}

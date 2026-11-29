@@ -1,0 +1,57 @@
+[Script Info]
+Title: TikTok Compliant Captions
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: DefaultTikTok,Liberation Sans,68,&H00FFFFFF,&H00000000,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,7,4,2,40,40,620,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.02,DefaultTikTok,,0,0,0,,NEXT TIME SOMEONE
+Dialogue: 0,0:00:01.02,0:00:01.94,DefaultTikTok,,0,0,0,,SCHEDULES A ONE-HOUR
+Dialogue: 0,0:00:01.94,0:00:02.86,DefaultTikTok,,0,0,0,,MEETING THAT SHOULD
+Dialogue: 0,0:00:02.86,0:00:03.79,DefaultTikTok,,0,0,0,,HAVE BEEN A
+Dialogue: 0,0:00:03.79,0:00:04.71,DefaultTikTok,,0,0,0,,THIRTY-SECOND EMAIL, DO
+Dialogue: 0,0:00:04.71,0:00:05.63,DefaultTikTok,,0,0,0,,NOT SAY A
+Dialogue: 0,0:00:05.63,0:00:06.55,DefaultTikTok,,0,0,0,,WORD.
+Dialogue: 0,0:00:06.50,0:00:07.51,DefaultTikTok,,0,0,0,,JUST SLIDE THIS
+Dialogue: 0,0:00:07.51,0:00:08.52,DefaultTikTok,,0,0,0,,ONTO THE CONFERENCE
+Dialogue: 0,0:00:08.52,0:00:09.53,DefaultTikTok,,0,0,0,,TABLE.
+Dialogue: 0,0:00:09.53,0:00:10.46,DefaultTikTok,,0,0,0,,THIS IS THE
+Dialogue: 0,0:00:10.46,0:00:11.40,DefaultTikTok,,0,0,0,,'THIS MEETING COULD
+Dialogue: 0,0:00:11.40,0:00:12.34,DefaultTikTok,,0,0,0,,HAVE BEEN A
+Dialogue: 0,0:00:12.34,0:00:13.29,DefaultTikTok,,0,0,0,,FISTFIGHT' VEGAN LEATHER
+Dialogue: 0,0:00:13.29,0:00:14.22,DefaultTikTok,,0,0,0,,JOURNAL.
+Dialogue: 0,0:00:14.22,0:00:15.24,DefaultTikTok,,0,0,0,,IT IS LASER-ENGRAVED
+Dialogue: 0,0:00:15.24,0:00:16.26,DefaultTikTok,,0,0,0,,WITH BOLD HIGH-CONTRAST
+Dialogue: 0,0:00:16.26,0:00:17.27,DefaultTikTok,,0,0,0,,LETTERING, AND YOU
+Dialogue: 0,0:00:17.27,0:00:18.29,DefaultTikTok,,0,0,0,,CAN EVEN PERSONALIZE
+Dialogue: 0,0:00:18.29,0:00:19.30,DefaultTikTok,,0,0,0,,IT WITH YOUR
+Dialogue: 0,0:00:19.30,0:00:20.32,DefaultTikTok,,0,0,0,,COWORKER'S NAME AT
+Dialogue: 0,0:00:20.32,0:00:21.34,DefaultTikTok,,0,0,0,,THE BOTTOM.
+Dialogue: 0,0:00:21.34,0:00:22.28,DefaultTikTok,,0,0,0,,INSIDE, YOU GET
+Dialogue: 0,0:00:22.28,0:00:23.21,DefaultTikTok,,0,0,0,,ONE HUNDRED AND
+Dialogue: 0,0:00:23.21,0:00:24.15,DefaultTikTok,,0,0,0,,TWELVE LINED PAGES
+Dialogue: 0,0:00:24.15,0:00:25.09,DefaultTikTok,,0,0,0,,WITH A SATIN
+Dialogue: 0,0:00:25.09,0:00:26.03,DefaultTikTok,,0,0,0,,RIBBON BOOKMARK, ALL
+Dialogue: 0,0:00:26.03,0:00:26.97,DefaultTikTok,,0,0,0,,IN A COMPACT
+Dialogue: 0,0:00:26.97,0:00:27.91,DefaultTikTok,,0,0,0,,SIZE THAT FITS
+Dialogue: 0,0:00:27.91,0:00:28.85,DefaultTikTok,,0,0,0,,RIGHT IN YOUR
+Dialogue: 0,0:00:28.85,0:00:29.79,DefaultTikTok,,0,0,0,,WORK BAG.
+Dialogue: 0,0:00:29.79,0:00:30.84,DefaultTikTok,,0,0,0,,IT EVEN ARRIVES
+Dialogue: 0,0:00:30.84,0:00:31.89,DefaultTikTok,,0,0,0,,PACKAGED IN A
+Dialogue: 0,0:00:31.89,0:00:32.94,DefaultTikTok,,0,0,0,,SLEEK BLACK GIFT
+Dialogue: 0,0:00:32.94,0:00:33.99,DefaultTikTok,,0,0,0,,BOX, MAKING IT
+Dialogue: 0,0:00:33.99,0:00:35.04,DefaultTikTok,,0,0,0,,THE ULTIMATE COWORKER
+Dialogue: 0,0:00:35.04,0:00:36.09,DefaultTikTok,,0,0,0,,GAG GIFT.
+Dialogue: 0,0:00:36.09,0:00:37.10,DefaultTikTok,,0,0,0,,TAP THE ORANGE
+Dialogue: 0,0:00:37.10,0:00:38.11,DefaultTikTok,,0,0,0,,CART BELOW TO
+Dialogue: 0,0:00:38.11,0:00:39.12,DefaultTikTok,,0,0,0,,PICK YOUR LEATHER
+Dialogue: 0,0:00:39.12,0:00:40.13,DefaultTikTok,,0,0,0,,STYLE BEFORE YOUR
+Dialogue: 0,0:00:40.13,0:00:41.14,DefaultTikTok,,0,0,0,,NEXT STATUS CALL.

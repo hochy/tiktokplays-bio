@@ -1,0 +1,100 @@
+{
+  "id": "story_60",
+  "title": "The Landlord's $400 Refrigerator Bulb Deduct",
+  "cover_title": "THE LANDLORD'S $400 REFRIGERATOR BULB DEDUCT",
+  "hook": "Texts from the landlord who docked $400 from my deposit to change a lightbulb inside the fridge",
+  "contact_name": " Arthur (Landlord)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/landlord_fridge_bulb_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_landlords_400_refrigerator_bulb_deduct.mp4",
+  "style_prompt": "sarcastic comedic 2000s pop-punk, punchy rhythmic bass, snappy drums, energetic male vocals, 140 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Deposit return itemization sent. Balance returned is $1,100 after maintenance deductions.",
+      "anchors": [
+        "deposit",
+        "return",
+        "itemization",
+        "sent",
+        "balance"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Arthur our deposit was $1,500! What did you deduct four hundred dollars for?!",
+      "anchors": [
+        "arthur",
+        "our",
+        "deposit",
+        "was",
+        "$1,500"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The interior appliance illumination bulb in the Whirlpool refrigerator was burnt out upon move-out inspection.",
+      "anchors": [
+        "the",
+        "interior",
+        "appliance",
+        "illumination",
+        "bulb"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "A refrigerator lightbulb costs $4.99 at Ace Hardware! Why on earth did that cost $400?!",
+      "anchors": [
+        "a",
+        "refrigerator",
+        "lightbulb",
+        "costs",
+        "$4.99"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Specialized appliance electrician service call ($250), plus after-hours trip fee ($100), plus certified Whirlpool OEM appliance bulb ($50).",
+      "anchors": [
+        "specialized",
+        "appliance",
+        "electrician",
+        "service",
+        "call"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You hired a licensed electrician to screw in a lightbulb with his bare hand?!",
+      "anchors": [
+        "you",
+        "hired",
+        "a",
+        "licensed",
+        "electrician"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Tenant contracts mandate professional certified repairs for all electrical fixtures.",
+      "anchors": [
+        "tenant",
+        "contracts",
+        "mandate",
+        "professional",
+        "certified"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I saved our move-in inspection video Arthur. The fridge light was already burnt out when we moved in two years ago. Small claims paperwork filed :)",
+      "anchors": [
+        "i",
+        "saved",
+        "our",
+        "move-in",
+        "inspection"
+      ]
+    }
+  ]
+}

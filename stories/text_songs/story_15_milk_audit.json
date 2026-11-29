@@ -1,0 +1,78 @@
+{
+  "id": "milk_audit",
+  "title": "The Roommate Milk Audit",
+  "hook": "Texts from my roommate who installed a camera in our fridge and sent this itemized invoice at 6 AM",
+  "contact_name": " Derek (Roommate)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/milk_audit_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_roommate_milk_audit.mp4",
+  "style_prompt": "snarky 2000s garage rock duet, male and male vocals, hilarious petty roommate feud, fuzzy guitar riffs, 130 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Noticed a micro-depletion in my almond milk carton. Sent a Venmo for $4.87 please settle today.",
+      "anchors": [
+        "micro",
+        "depletion",
+        "almond",
+        "carton",
+        "venmo"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Four dollars and eighty-seven cents?! I splashed literally two teaspoons into my black coffee!",
+      "anchors": [
+        "four",
+        "eighty-seven",
+        "splashed",
+        "teaspoons",
+        "coffee"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "A whole half-gallon costs $5.29. Unsanctioned pouring compromises carton vacuum seal and shelf life!",
+      "anchors": [
+        "gallon",
+        "twenty-nine",
+        "vacuum",
+        "seal",
+        "shelf"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You have been eating my peanut butter with a spoon for two weeks straight without asking once!",
+      "anchors": [
+        "peanut",
+        "butter",
+        "spoon",
+        "weeks",
+        "asking"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Peanut butter was in shared pantry territory! The fridge door shelf is my designated sovereign zone.",
+      "anchors": [
+        "pantry",
+        "territory",
+        "door",
+        "shelf",
+        "sovereign"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Putting a padlock on the pantry and withholding my half of the Wi-Fi bill. Enjoy your sovereign zone Derek :)",
+      "anchors": [
+        "padlock",
+        "withholding",
+        "wifi",
+        "sovereign",
+        "derek"
+      ]
+    }
+  ],
+  "cover_title": "THE ROOMMATE MILK AUDIT"
+}

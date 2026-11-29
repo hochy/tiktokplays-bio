@@ -1,0 +1,78 @@
+{
+  "id": "story_30",
+  "title": "The Wedding Cash Bar Surprise",
+  "cover_title": "THE WEDDING CASH BAR SURPRISE",
+  "hook": "Texts from my cousin after traveling to her destination wedding and discovering a $14-per-beer cash bar",
+  "contact_name": " Vanessa (Bridezilla)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/wedding_cash_bar_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_wedding_cash_bar_surprise.mp4",
+  "style_prompt": "theatrical 2000s pop-punk / emo duet, female and female vocals, dramatic reception meltdown, heavy power chords, 135 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "Vanessa, the bartender at your reception just charged me $18 for a plastic cup of warm Chardonnay?!",
+      "anchors": [
+        "bartender",
+        "reception",
+        "eighteen",
+        "plastic",
+        "chardonnay"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Our venue minimum exceeded our aesthetic floral budget! We wanted guests to invest in our union!",
+      "anchors": [
+        "minimum",
+        "floral",
+        "budget",
+        "invest",
+        "union"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "We paid $1,400 for flights and hotels to Mexico! You said 'all-inclusive luxury celebration' on the invite!",
+      "anchors": [
+        "fourteen",
+        "hundred",
+        "mexico",
+        "inclusive",
+        "invite"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The DJ and sunset views are all-inclusive! Alcohol is a personal lifestyle choice!",
+      "anchors": [
+        "sunset",
+        "views",
+        "inclusive",
+        "alcohol",
+        "choice"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "There is literally an ATM in the bridal tent with a $9 convenience surcharge!",
+      "anchors": [
+        "bridal",
+        "tent",
+        "atm",
+        "nine",
+        "surcharge"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That ATM pays for our honeymoon excursions! Stop spreading negative energy on my special night!",
+      "anchors": [
+        "honeymoon",
+        "excursions",
+        "negative",
+        "energy",
+        "special"
+      ]
+    }
+  ]
+}

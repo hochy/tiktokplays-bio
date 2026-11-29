@@ -1,0 +1,72 @@
+[Script Info]
+Title: Young Snow vs Young Haymitch: The Genesis of Rebellion
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokViral,Liberation Sans,66,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,620,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.19,TikTokViral,,0,0,0,,FORTY YEARS BEFORE
+Dialogue: 0,0:00:01.19,0:00:02.28,TikTokViral,,0,0,0,,THE MOCKINGJAY ROSE,
+Dialogue: 0,0:00:02.28,0:00:03.37,TikTokViral,,0,0,0,,TWO YOUNG MEN
+Dialogue: 0,0:00:03.37,0:00:04.46,TikTokViral,,0,0,0,,SHAPED THE DESTINY
+Dialogue: 0,0:00:04.46,0:00:05.55,TikTokViral,,0,0,0,,OF PANEM.
+Dialogue: 0,0:00:05.50,0:00:06.48,TikTokViral,,0,0,0,,AND NEITHER OF
+Dialogue: 0,0:00:06.48,0:00:07.46,TikTokViral,,0,0,0,,THEM WAS KATNISS
+Dialogue: 0,0:00:07.46,0:00:08.44,TikTokViral,,0,0,0,,EVERDEEN.
+Dialogue: 0,0:00:08.44,0:00:09.56,TikTokViral,,0,0,0,,AT AGE EIGHTEEN,
+Dialogue: 0,0:00:09.56,0:00:10.68,TikTokViral,,0,0,0,,CORIOLANUS SNOW WAS
+Dialogue: 0,0:00:10.68,0:00:11.80,TikTokViral,,0,0,0,,AN IMPOVERISHED CAPITOL
+Dialogue: 0,0:00:11.80,0:00:12.92,TikTokViral,,0,0,0,,STUDENT FIGHTING TO
+Dialogue: 0,0:00:12.92,0:00:14.04,TikTokViral,,0,0,0,,RESTORE HIS FAMILY'S
+Dialogue: 0,0:00:14.04,0:00:15.16,TikTokViral,,0,0,0,,NAME.
+Dialogue: 0,0:00:15.16,0:00:16.26,TikTokViral,,0,0,0,,IN THE 10TH
+Dialogue: 0,0:00:16.26,0:00:17.36,TikTokViral,,0,0,0,,HUNGER GAMES, HE
+Dialogue: 0,0:00:17.36,0:00:18.47,TikTokViral,,0,0,0,,LEARNED THAT CONTROL
+Dialogue: 0,0:00:18.47,0:00:19.57,TikTokViral,,0,0,0,,IS MAINTAINED THROUGH
+Dialogue: 0,0:00:19.57,0:00:20.67,TikTokViral,,0,0,0,,RUTHLESSNESS, POISON, AND
+Dialogue: 0,0:00:20.67,0:00:21.78,TikTokViral,,0,0,0,,SPECTACLE.
+Dialogue: 0,0:00:21.78,0:00:23.02,TikTokViral,,0,0,0,,HIS MANTRA BECAME
+Dialogue: 0,0:00:23.02,0:00:24.25,TikTokViral,,0,0,0,,LAW: SNOW LANDS
+Dialogue: 0,0:00:24.25,0:00:25.49,TikTokViral,,0,0,0,,ON TOP.
+Dialogue: 0,0:00:25.49,0:00:26.57,TikTokViral,,0,0,0,,FORTY YEARS LATER,
+Dialogue: 0,0:00:26.57,0:00:27.64,TikTokViral,,0,0,0,,SIXTEEN-YEAR-OLD HAYMITCH ABERNATHY
+Dialogue: 0,0:00:27.64,0:00:28.71,TikTokViral,,0,0,0,,WAS DRAGGED OUT
+Dialogue: 0,0:00:28.71,0:00:29.78,TikTokViral,,0,0,0,,OF THE COAL
+Dialogue: 0,0:00:29.78,0:00:30.86,TikTokViral,,0,0,0,,MINES OF DISTRICT
+Dialogue: 0,0:00:30.86,0:00:31.93,TikTokViral,,0,0,0,,12 INTO THE
+Dialogue: 0,0:00:31.93,0:00:33.00,TikTokViral,,0,0,0,,SECOND QUARTER QUELL.
+Dialogue: 0,0:00:33.00,0:00:34.13,TikTokViral,,0,0,0,,FACING DOUBLE THE
+Dialogue: 0,0:00:34.13,0:00:35.25,TikTokViral,,0,0,0,,TRIBUTES AND AN
+Dialogue: 0,0:00:35.25,0:00:36.37,TikTokViral,,0,0,0,,ARENA DESIGNED TO
+Dialogue: 0,0:00:36.37,0:00:37.49,TikTokViral,,0,0,0,,EXECUTE HIM, HAYMITCH
+Dialogue: 0,0:00:37.49,0:00:38.61,TikTokViral,,0,0,0,,REFUSED TO PLAY
+Dialogue: 0,0:00:38.61,0:00:39.73,TikTokViral,,0,0,0,,BY SNOW'S RULES.
+Dialogue: 0,0:00:39.73,0:00:41.06,TikTokViral,,0,0,0,,HE WEAPONIZED THE
+Dialogue: 0,0:00:41.06,0:00:42.40,TikTokViral,,0,0,0,,CAPITOL'S OWN FORCEFIELD
+Dialogue: 0,0:00:42.40,0:00:43.73,TikTokViral,,0,0,0,,TO CLAIM VICTORY.
+Dialogue: 0,0:00:43.73,0:00:45.09,TikTokViral,,0,0,0,,SNOW WAS THE
+Dialogue: 0,0:00:45.09,0:00:46.45,TikTokViral,,0,0,0,,ARCHITECT OF FEAR.
+Dialogue: 0,0:00:46.45,0:00:47.45,TikTokViral,,0,0,0,,HAYMITCH WAS THE
+Dialogue: 0,0:00:47.45,0:00:48.45,TikTokViral,,0,0,0,,LIVING PROOF THAT
+Dialogue: 0,0:00:48.45,0:00:49.45,TikTokViral,,0,0,0,,THE CAPITOL'S ARMOR
+Dialogue: 0,0:00:49.45,0:00:50.44,TikTokViral,,0,0,0,,HAS CRACKS.
+Dialogue: 0,0:00:50.44,0:00:51.39,TikTokViral,,0,0,0,,WHEN SUNRISE ON
+Dialogue: 0,0:00:51.39,0:00:52.34,TikTokViral,,0,0,0,,THE REAPING HITS
+Dialogue: 0,0:00:52.34,0:00:53.29,TikTokViral,,0,0,0,,THE BIG SCREEN,
+Dialogue: 0,0:00:53.29,0:00:54.24,TikTokViral,,0,0,0,,WE FINALLY SEE
+Dialogue: 0,0:00:54.24,0:00:55.19,TikTokViral,,0,0,0,,THESE TWO TITANS
+Dialogue: 0,0:00:55.19,0:00:56.14,TikTokViral,,0,0,0,,COLLIDE.
+Dialogue: 0,0:00:56.14,0:00:57.02,TikTokViral,,0,0,0,,WHO ARE YOU
+Dialogue: 0,0:00:57.02,0:00:57.90,TikTokViral,,0,0,0,,ROOTING FOR: THE
+Dialogue: 0,0:00:57.90,0:00:58.78,TikTokViral,,0,0,0,,TYRANT WHO BUILT
+Dialogue: 0,0:00:58.78,0:00:59.66,TikTokViral,,0,0,0,,THE SYSTEM, OR
+Dialogue: 0,0:00:59.66,0:01:00.54,TikTokViral,,0,0,0,,THE VICTOR WHO
+Dialogue: 0,0:01:00.54,0:01:01.42,TikTokViral,,0,0,0,,EXPOSED IT?

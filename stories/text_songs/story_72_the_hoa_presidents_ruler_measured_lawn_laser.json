@@ -1,0 +1,100 @@
+{
+  "id": "story_72",
+  "title": "The HOA President's Ruler-Measured Lawn Laser",
+  "cover_title": "THE HOA PRESIDENT'S RULER-MEASURED LAWN LASER",
+  "hook": "Texts from the HOA president who used a digital laser level to fine me for grass blades 0.2 inches over the limit",
+  "contact_name": " Brenda (HOA Pres)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/hoa_ruler_laser_fine_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_hoa_presidents_ruler_measured_lawn_laser.mp4",
+  "style_prompt": "upbeat female-fronted 2000s pop-punk, punchy drum beats, energetic clean guitars, sarcastic delivery, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Formal notice: you have been assessed a $150 penalty for excessive turf blade height on your front lawn.",
+      "anchors": [
+        "formal",
+        "notice",
+        "you",
+        "have",
+        "been"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Brenda our professional landscaper mowed and edged our entire lawn yesterday afternoon at four PM!",
+      "anchors": [
+        "brenda",
+        "our",
+        "professional",
+        "landscaper",
+        "mowed"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I conducted a digital ultrasonic laser survey at seven AM. Fourteen blades near your sprinkler head measured 3.2 inches.",
+      "anchors": [
+        "i",
+        "conducted",
+        "a",
+        "digital",
+        "ultrasonic"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Our neighborhood covenants state three inches maximum! You are fining me over two-tenths of an inch of Kentucky bluegrass?!",
+      "anchors": [
+        "our",
+        "neighborhood",
+        "covenants",
+        "state",
+        "three"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Rules are objective mathematical standards. Letting turf exceed height limits depresses collective subdivision property values.",
+      "anchors": [
+        "rules",
+        "are",
+        "objective",
+        "mathematical",
+        "standards"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You were crawling on your hands and knees in my front garden bed with an industrial metal ruler at seven in the morning?!",
+      "anchors": [
+        "you",
+        "were",
+        "crawling",
+        "on",
+        "your"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Enforcing aesthetic standards requires rigorous dedication. Re-mow by noon or the fine doubles to $300.",
+      "anchors": [
+        "enforcing",
+        "aesthetic",
+        "standards",
+        "requires",
+        "rigorous"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "My security camera caught you trampling our newly planted hydrangeas. Sending the video to the HOA board today Brenda :)",
+      "anchors": [
+        "my",
+        "security",
+        "camera",
+        "caught",
+        "you"
+      ]
+    }
+  ]
+}

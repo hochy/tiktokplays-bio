@@ -1,0 +1,100 @@
+{
+  "id": "story_62",
+  "title": "The Wedding Guest 'I Brought 3 Uninvited Cousins' Text",
+  "cover_title": "THE WEDDING GUEST 'I BROUGHT 3 UNINVITED COUSINS' TEXT",
+  "hook": "Texts from the wedding guest who brought three uninvited relatives and expected prime filet mignon",
+  "contact_name": " Justin (College Acquaintance)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/wedding_uninvited_cousins_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_wedding_guest_3_uninvited_cousins_text.mp4",
+  "style_prompt": "dramatic 2000s female-fronted pop-punk, high-energy bouncy guitars, sassy bratty delivery, anthemic chorus, 138 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey bro we just got to the venue! Table 4 only has one seat with my name on it?",
+      "anchors": [
+        "hey",
+        "bro",
+        "we",
+        "just",
+        "got"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Justin your invitation was for one person! Who is 'we'?!",
+      "anchors": [
+        "justin",
+        "your",
+        "invitation",
+        "was",
+        "for"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My cousins Kyle and Brett were in town for the weekend, plus my new girl Brittany! We're rolling four deep!",
+      "anchors": [
+        "my",
+        "cousins",
+        "kyle",
+        "and",
+        "brett"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Plated dinner is $175 a head and catering finalized headcounts three weeks ago! There are zero extra seats!",
+      "anchors": [
+        "plated",
+        "dinner",
+        "is",
+        "$175",
+        "a"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Just tell the waitstaff to pull three chairs from the bar and fire three more filet mignons. It's a celebration!",
+      "anchors": [
+        "just",
+        "tell",
+        "the",
+        "waitstaff",
+        "to"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I am not paying six hundred dollars for three strangers to eat steak at my wedding reception!",
+      "anchors": [
+        "i",
+        "am",
+        "not",
+        "paying",
+        "six"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Bro don't be embarrassing in front of my date. You have an open bar, just make it happen.",
+      "anchors": [
+        "bro",
+        "don't",
+        "be",
+        "embarrassing",
+        "in"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Venue security is escorting all four of you to the valet right now Justin. Enjoy Taco Bell on the highway :)",
+      "anchors": [
+        "venue",
+        "security",
+        "is",
+        "escorting",
+        "all"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "story_33",
+  "title": "The Uber 20-Mile Detour",
+  "cover_title": "THE UBER 20-MILE DETOUR",
+  "hook": "Texts to my Uber driver after he drove 14 miles in the opposite direction on the highway to run up the fare",
+  "contact_name": " Sergei (Uber)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/uber_detour_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_uber_20_mile_detour.mp4",
+  "style_prompt": "upbeat 2000s pop-punk duet, male and male vocals, hilarious travel dispute, bouncy bassline, punchy electric guitars, 133 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "Hey Sergei, my airport flight boards in 35 minutes. Why did you take the interstate loop heading into Wisconsin?!",
+      "anchors": [
+        "sergei",
+        "airport",
+        "thirty-five",
+        "interstate",
+        "wisconsin"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Heavy construction on main route! AI algorithm dynamic reroute for optimal velocity!",
+      "anchors": [
+        "construction",
+        "algorithm",
+        "dynamic",
+        "reroute",
+        "velocity"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "We passed the same dairy barn three times! The highway was completely clear!",
+      "anchors": [
+        "dairy",
+        "barn",
+        "three",
+        "highway",
+        "clear"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My GPS detects invisible satellite micro-congestion. Fare adjustment is standard premium routing.",
+      "anchors": [
+        "detects",
+        "invisible",
+        "satellite",
+        "congestion",
+        "premium"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I'm looking at Google Maps right now. You added $68 and 35 minutes to a 5-mile ride!",
+      "anchors": [
+        "maps",
+        "sixty-eight",
+        "thirty-five",
+        "five",
+        "detour"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Please rate 5 stars and 20% tip for professional navigational foresight.",
+      "anchors": [
+        "five",
+        "stars",
+        "twenty",
+        "tip",
+        "foresight"
+      ]
+    }
+  ]
+}

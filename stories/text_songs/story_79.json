@@ -1,0 +1,43 @@
+{
+  "id": "story_79",
+  "title": "The Landlord's $450 Snow Shovel Sidewalk Penalty",
+  "day": 30,
+  "hour": "12",
+  "min": "00",
+  "style": "aggressive 2000s pop punk, gritty guitars, driving drums, snarky male vocals, 148 BPM, immediate vocals no intro",
+  "hook_sub": "When The Landlord Fines You For Snow Falling During Working Hours",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Assessed a $450 fine to your tenant portal for un-cleared snow on front sidewalk."
+    },
+    {
+      "sender": "me",
+      "text": "It has been snowing for twenty minutes and I am literally sitting at my office desk downtown!"
+    },
+    {
+      "sender": "them",
+      "text": "Municipal ordinance mandates pedestrian walkways remain clear of frozen precipitation at all times."
+    },
+    {
+      "sender": "me",
+      "text": "City code gives residents twenty-four hours after the blizzard stops falling to shovel walkways!"
+    },
+    {
+      "sender": "them",
+      "text": "Our lease addendum paragraph 4B supersedes municipal grace periods. Snow must be shoveled dynamically."
+    },
+    {
+      "sender": "me",
+      "text": "You want me to hire a psychic to shovel snowflakes before they hit the concrete sidewalk?!"
+    },
+    {
+      "sender": "them",
+      "text": "Pay the four-fifty or late penalties accrue at fifty dollars per hour until cleared."
+    },
+    {
+      "sender": "me",
+      "text": "City tenant advocacy board just flagged your illegal fee. Enjoy the mandatory housing audit :)"
+    }
+  ]
+}

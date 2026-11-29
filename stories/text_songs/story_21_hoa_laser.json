@@ -1,0 +1,78 @@
+{
+  "id": "story_21",
+  "title": "The HOA Lawn Laser Inspection",
+  "cover_title": "THE HOA LAWN LASER INSPECTION",
+  "hook": "Texts from our HOA president who measured my front yard grass with a digital laser and fined me $120 for 0.2 inches",
+  "contact_name": " Brenda (HOA Board)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/hoa_laser_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_hoa_lawn_laser_inspection.mp4",
+  "style_prompt": "fast 2000s skate-punk duet, female and male vocals, petty neighborhood dispute, driving power chords, snappy drums, 136 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Notice of Infraction: Your Kentucky Bluegrass measured at 3.2 inches. Community maximum is 3.0 inches. $120 citation issued.",
+      "anchors": [
+        "notice",
+        "bluegrass",
+        "inches",
+        "maximum",
+        "citation"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You crawled onto my lawn on your hands and knees at 7 AM with a digital micrometer?!",
+      "anchors": [
+        "crawled",
+        "lawn",
+        "knees",
+        "morning",
+        "micrometer"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It is an optical laser surveyor. Your excess 0.2 inches compromises suburban property valuations.",
+      "anchors": [
+        "optical",
+        "laser",
+        "excess",
+        "property",
+        "valuations"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It rained yesterday! I was literally starting the lawnmower right now!",
+      "anchors": [
+        "rained",
+        "yesterday",
+        "starting",
+        "mower",
+        "right"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Too late. Added a $45 administrative fee for hazardous yard confrontation. Pay by 5 PM.",
+      "anchors": [
+        "forty-five",
+        "administrative",
+        "hazard",
+        "confrontation",
+        "five"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I just mowed 'BRENDA GET A LIFE' into the grass. Enjoy the satellite view Brenda :)",
+      "anchors": [
+        "mowed",
+        "brenda",
+        "life",
+        "satellite",
+        "view"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "fantasy_football",
+  "title": "The Fantasy Football Commissioner",
+  "hook": "Texts from our fantasy football commissioner after I won 1st place and he refused to transfer the $1,200 prize pool",
+  "contact_name": " Chad (Commissioner)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/fantasy_football_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_fantasy_football_commissioner.mp4",
+  "style_prompt": "aggressive 2000s emo pop-rock duet, male and male vocals, heated confrontational dialogue, heavy guitars, 134 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "Championship game is over! Won by 28 points! Send over that $1,200 LeagueSafe payout bro!",
+      "anchors": [
+        "championship",
+        "twenty-eight",
+        "twelve",
+        "leaguesafe",
+        "payout"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Actually there was an unwritten commissioner waiver rule. The championship trophy is nullified!",
+      "anchors": [
+        "unwritten",
+        "commissioner",
+        "waiver",
+        "nullified",
+        "trophy"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Nullified?! I went 12-2! The only person who complained about waivers is YOU because you came in 9th!",
+      "anchors": [
+        "twelve",
+        "complained",
+        "waivers",
+        "ninth",
+        "loser"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "As commissioner I absorbed significant administrative league stress. I am taking a 75% management fee.",
+      "anchors": [
+        "absorbed",
+        "administrative",
+        "management",
+        "stress",
+        "seventy-five"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "A $900 management fee for setting up a free ESPN app?! Are you smoking crack Chad?!",
+      "anchors": [
+        "nine",
+        "management",
+        "setting",
+        "crack",
+        "chad"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I can give you $80 and a signed Kirk Cousins jersey from 2018. Take it or get banned from the league.",
+      "anchors": [
+        "eighty",
+        "signed",
+        "jersey",
+        "cousins",
+        "banned"
+      ]
+    }
+  ],
+  "cover_title": "COMMISSIONER SCAM"
+}

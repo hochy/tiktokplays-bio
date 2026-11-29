@@ -1,0 +1,78 @@
+{
+  "id": "story_25",
+  "title": "The Airbnb Thermostat Lockdown",
+  "cover_title": "THE AIRBNB THERMOSTAT LOCKDOWN",
+  "hook": "Texts from the Airbnb host who put a padlocked metal cage over the thermostat set to 82 degrees",
+  "contact_name": " Gary (Superhost)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/airbnb_thermostat_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_airbnb_thermostat_lockdown.mp4",
+  "style_prompt": "angsty 2000s emo-punk duet, male and male vocals, sarcastic outrage, pulsing bass, fast drums, 130 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "Hey Gary, the metal lockbox over the AC is set to 82 degrees in Miami. Can you unlock the code?",
+      "anchors": [
+        "gary",
+        "lockbox",
+        "eighty-two",
+        "miami",
+        "code"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Our eco-conscious green villa policy restricts cooling below 80. Keeps the compressor healthy.",
+      "anchors": [
+        "eco",
+        "villa",
+        "cooling",
+        "eighty",
+        "compressor"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "We are sweating through our bedsheets! There are four fans blowing humid heat in circles!",
+      "anchors": [
+        "sweating",
+        "bedsheets",
+        "fans",
+        "humid",
+        "circles"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Opening windows promotes natural Atlantic airflow. Tampering with lockbox violates house rules.",
+      "anchors": [
+        "windows",
+        "airflow",
+        "tampering",
+        "lockbox",
+        "rules"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I put an ice pack from the freezer directly on the thermostat sensor. AC is blasting 64 now Gary.",
+      "anchors": [
+        "pack",
+        "freezer",
+        "sensor",
+        "sixty-four",
+        "blasting"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "REMOVING THE ICE PACK IMMEDIATELY! That is thermal manipulation and breach of contract!",
+      "anchors": [
+        "removing",
+        "thermal",
+        "manipulation",
+        "breach",
+        "contract"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "story_83",
+  "title": "The $65 Group Dinner Separate Check Split Standoff",
+  "day": 2,
+  "hour": "12",
+  "min": "00",
+  "style": "catchy upbeat 2000s pop punk, bright clean guitars, female vocals, punchy drums, 142 BPM, immediate vocals no intro",
+  "hook_sub": "When Someone Tries To Split A $600 Dinner Evenly",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey total bill was $640 for eight people so everyone owes eighty dollars! Sent you a Venmo request."
+    },
+    {
+      "sender": "me",
+      "text": "Chloe I had a garden salad and a club soda! My total was fourteen dollars?!"
+    },
+    {
+      "sender": "them",
+      "text": "We always split group birthday dinners evenly to keep the payment math simple and friendly!"
+    },
+    {
+      "sender": "me",
+      "text": "You and your boyfriend ordered two Wagyu ribeyes, three craft cocktails, and the molten lava cake!"
+    },
+    {
+      "sender": "them",
+      "text": "Celebrating friends is about shared communal connection, not petty spreadsheet line-item accounting."
+    },
+    {
+      "sender": "me",
+      "text": "Communal connection does not mean subsidizing sixty-dollar steak dinners for two people!"
+    },
+    {
+      "sender": "them",
+      "text": "If you decline that request you are creating toxic social friction within the entire friend circle."
+    },
+    {
+      "sender": "me",
+      "text": "Sent the server twenty dollars directly for my salad plus tip. Enjoy your eighty dollar ribeye :)"
+    }
+  ]
+}

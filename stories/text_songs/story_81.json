@@ -1,0 +1,43 @@
+{
+  "id": "story_81",
+  "title": "The HOA 8:01 PM Christmas Light Curfew Fine",
+  "day": 1,
+  "hour": "12",
+  "min": "00",
+  "style": "energetic skate punk, driving rhythm guitar, snarky male vocals, punchy drums, 154 BPM, immediate vocals no intro",
+  "hook_sub": "When The HOA President Fines You For Christmas Lights At 8:01 PM",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Violation citation issued for holiday light illuminations active past 8:00 PM curfew."
+    },
+    {
+      "sender": "me",
+      "text": "Brenda it is December 1st and my digital timer switched off at exactly 8:01 PM!"
+    },
+    {
+      "sender": "them",
+      "text": "One minute of unpermitted lumen pollution degrades nighttime neighborhood ambient luxury standards."
+    },
+    {
+      "sender": "me",
+      "text": "They are warm white LED twinkle lights on two small boxwood shrubs in my private flowerbed!"
+    },
+    {
+      "sender": "them",
+      "text": "Two hundred dollar citation payable by Friday or a lien will be filed against property deed."
+    },
+    {
+      "sender": "me",
+      "text": "Brenda you have a fifteen-foot inflatable mechanized Grinch playing techno music in your front yard right now!"
+    },
+    {
+      "sender": "them",
+      "text": "The executive committee granted architectural variance for artistic lawn prestige installations."
+    },
+    {
+      "sender": "me",
+      "text": "City zoning inspector just notified your Grinch violates noise decibel limits. Timer set for 8:00 :)"
+    }
+  ]
+}

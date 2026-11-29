@@ -1,0 +1,100 @@
+{
+  "id": "story_57",
+  "title": "The Babysitter's $25 DoorDash Delivery Audit",
+  "cover_title": "THE BABYSITTER'S $25 DOORDASH DELIVERY AUDIT",
+  "hook": "Texts from the parents who docked babysitting pay because I ordered my own Chipotle for dinner",
+  "contact_name": " Mrs. Sterling (Parent)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/babysitter_doordash_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_babysitters_25_doordash_delivery_audit.mp4",
+  "style_prompt": "upbeat female-fronted 2000s pop-punk, punchy drum beats, energetic clean guitars, sarcastic delivery, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Venmo sent for Saturday night babysitting! $75 after delivery fee adjustments.",
+      "anchors": [
+        "venmo",
+        "sent",
+        "for",
+        "saturday",
+        "night"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Mrs. Sterling we agreed on twenty dollars an hour for five hours! That was supposed to be $100!",
+      "anchors": [
+        "mrs",
+        "sterling",
+        "we",
+        "agreed",
+        "on"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Ring camera caught a DoorDash driver dropping off a burrito bowl on our front porch at 7 PM.",
+      "anchors": [
+        "ring",
+        "camera",
+        "caught",
+        "a",
+        "doordash"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I paid for that Chipotle with my own debit card on my own phone! You left zero dinner for me!",
+      "anchors": [
+        "i",
+        "paid",
+        "for",
+        "that",
+        "chipotle"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Ordering hot food deliveries creates porch foot traffic and exposes our home to courier liability.",
+      "anchors": [
+        "ordering",
+        "hot",
+        "food",
+        "deliveries",
+        "creates"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I walked outside, picked up the bag in three seconds, and the kids were eating macaroni at the table!",
+      "anchors": [
+        "i",
+        "walked",
+        "outside",
+        "picked",
+        "up"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Our household rule forbids non-resident deliveries after sunset. The $25 covers gate security impact.",
+      "anchors": [
+        "our",
+        "household",
+        "rule",
+        "forbids",
+        "non-resident"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Enjoy finding a new sitter for your anniversary weekend next Saturday. You're blocked :)",
+      "anchors": [
+        "enjoy",
+        "finding",
+        "a",
+        "new",
+        "sitter"
+      ]
+    }
+  ]
+}

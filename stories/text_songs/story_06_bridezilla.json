@@ -1,0 +1,41 @@
+{
+  "id": "bridezilla",
+  "title": "The Bridezilla Tasting Fee",
+  "hook": "Texts from the bride who invoiced her bridesmaid $180 after kicking her out of the wedding party",
+  "contact_name": " Chloe (Bridezilla)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/bridezilla_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_bridezilla_tasting_fee.mp4",
+  "style_prompt": "dramatic 2000s Broadway pop-rock duet, two female vocals, theatrical emotional argument, driving piano and electric guitars, 130 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey babe! To protect my wedding aesthetic I have to step you down as bridesmaid. Please settle your $180 tab!",
+      "anchors": ["photos", "bridesmaid", "aesthetic", "special", "settle", "eighty"]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, kicked out AND a $180 bill?! We've been best friends for 10 years, what is this for?!",
+      "anchors": ["kicked", "friends", "middle", "school", "possibly"]
+    },
+    {
+      "sender": "them",
+      "text": "Your hair has warm undertones that clash with my eucalyptus palette. Don't make my day about you!",
+      "anchors": ["undertones", "clash", "eucalyptus", "palette", "selfish"]
+    },
+    {
+      "sender": "me",
+      "text": "You kicked me out over my HAIR COLOR?! And what could I possibly owe you $180 for?!",
+      "anchors": ["party", "natural", "color", "invoice"]
+    },
+    {
+      "sender": "them",
+      "text": "$45 cake samples, $60 bachelorette champagne, & $75 for bridesmaid group chat admin fee.",
+      "anchors": ["bakery", "cake", "tasting", "champagne", "seventy-five"]
+    },
+    {
+      "sender": "me",
+      "text": "Admin fee for texts?! Returning the $500 dress & booking a luxury spa instead. Enjoy eucalyptus Chloe :)",
+      "anchors": ["returning", "dress", "booking", "luxury", "peace"]
+    }
+  ]
+}

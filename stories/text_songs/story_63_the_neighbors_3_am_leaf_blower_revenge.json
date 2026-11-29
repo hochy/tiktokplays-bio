@@ -1,0 +1,100 @@
+{
+  "id": "story_63",
+  "title": "The Neighbor's 3 AM Leaf Blower Revenge",
+  "cover_title": "THE NEIGHBOR'S 3 AM LEAF BLOWER REVENGE",
+  "hook": "Texts from the neighbor who fired up a commercial leaf blower at 3 AM because I parked near his curb",
+  "contact_name": " Gary (Next Door)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/leaf_blower_revenge_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_neighbors_3_am_leaf_blower_revenge.mp4",
+  "style_prompt": "fast 2000s skate-punk, aggressive driving guitars, male vocals, punchy drums, 150 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hope you're enjoying the sweet sound of two-stroke gas power outside your bedroom window!",
+      "anchors": [
+        "hope",
+        "you're",
+        "enjoying",
+        "the",
+        "sweet"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Gary it is literally 3:15 in the morning! Why are you blowing dry leaves in pitch black darkness?!",
+      "anchors": [
+        "gary",
+        "it",
+        "is",
+        "literally",
+        "3:15"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Your Honda Civic was parked four inches in front of my mailbox. Mail carriers need unobstructed curb approach.",
+      "anchors": [
+        "your",
+        "honda",
+        "civic",
+        "was",
+        "parked"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The postal service does not deliver mail at three in the morning Gary! Turn that leaf blower off!",
+      "anchors": [
+        "the",
+        "postal",
+        "service",
+        "does",
+        "not"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Municipal quiet hours end when yard maintenance begins. I have sixty pounds of damp oak leaves to mulch.",
+      "anchors": [
+        "municipal",
+        "quiet",
+        "hours",
+        "end",
+        "when"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You are blowing the exact same pile back and forth across my asphalt driveway!",
+      "anchors": [
+        "you",
+        "are",
+        "blowing",
+        "the",
+        "exact"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Wind currents are unpredictable. Move your car to the public street or this leaf blower stays on full throttle.",
+      "anchors": [
+        "wind",
+        "currents",
+        "are",
+        "unpredictable",
+        "move"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Police dispatch just arrived at your curb Gary. Have fun explaining your 3 AM lawn landscaping to the patrol officer :)",
+      "anchors": [
+        "police",
+        "dispatch",
+        "just",
+        "arrived",
+        "at"
+      ]
+    }
+  ]
+}

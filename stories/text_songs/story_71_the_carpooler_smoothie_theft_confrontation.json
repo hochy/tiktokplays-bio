@@ -1,0 +1,100 @@
+{
+  "id": "story_71",
+  "title": "The Carpooler Smoothie Theft Confrontation",
+  "cover_title": "THE CARPOOLER SMOOTHIE THEFT CONFRONTATION",
+  "hook": "Texts from the coworker who drank my $14 organic green smoothie out of my car's center cup holder",
+  "contact_name": " Marcus (Carpool)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/carpool_smoothie_theft_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_carpooler_smoothie_theft_confrontation.mp4",
+  "style_prompt": "upbeat 2000s pop-punk, energetic clean guitars, snarky male vocals, punchy drums, 144 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Thanks for the morning detox smoothie bro! That spirulina pineapple ginger blend hit the spot!",
+      "anchors": [
+        "thanks",
+        "for",
+        "the",
+        "morning",
+        "detox"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Marcus did you literally drink the thirty-ounce insulated tumbler sitting in my driver center console?!",
+      "anchors": [
+        "marcus",
+        "did",
+        "you",
+        "literally",
+        "drink"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You left it in the cup holder right next to the passenger seat. I thought it was a complimentary carpool refreshment.",
+      "anchors": [
+        "you",
+        "left",
+        "it",
+        "in",
+        "the"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Complimentary refreshment?! Who leaves a fourteen-dollar organic smoothie with a personal straw for someone else?!",
+      "anchors": [
+        "complimentary",
+        "refreshment",
+        "who",
+        "leaves",
+        "a"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "If you offer morning ride-share hospitality you should expect passengers to enjoy available refreshments.",
+      "anchors": [
+        "if",
+        "you",
+        "offer",
+        "morning",
+        "ride-share"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You haven't chipped in a single penny for gas or tolls in three months Marcus! Send fifteen dollars on Cash App!",
+      "anchors": [
+        "you",
+        "haven't",
+        "chipped",
+        "in",
+        "a"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Charging a close work colleague for shared blended fruit juice shows serious corporate boundary issues.",
+      "anchors": [
+        "charging",
+        "a",
+        "close",
+        "work",
+        "colleague"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Enjoy finding your own sixty-minute bus route in sub-zero snow tomorrow morning Marcus :)",
+      "anchors": [
+        "enjoy",
+        "finding",
+        "your",
+        "own",
+        "sixty-minute"
+      ]
+    }
+  ]
+}

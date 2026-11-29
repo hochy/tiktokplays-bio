@@ -1,0 +1,41 @@
+{
+  "id": "carpool",
+  "title": "The 42-Cent Carpooler",
+  "hook": "Texts from the coworker I drove 25 miles to work every day for six months who sent this when I asked for gas money",
+  "contact_name": " Jason (Carpool)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/carpooler_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_42_cent_carpooler.mp4",
+  "style_prompt": "driving 2000s hard-rock emo pop-punk duet, male and female vocals, sharp comedic argument, crunchy electric guitars and punchy drums, 132 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "Hey Jason, gas spiked again. Can you chip in $30 for this month's commute? I drive 50 miles daily.",
+      "anchors": ["spiked", "thirty", "commute", "fifty", "miles"]
+    },
+    {
+      "sender": "them",
+      "text": "Chip in $30?! You were already driving anyway so my seat was completely free!",
+      "anchors": ["kidding", "already", "office", "passenger", "free"]
+    },
+    {
+      "sender": "me",
+      "text": "Your seat was not free! I idle at your curb in rush hour and blast the heated seats for you!",
+      "anchors": ["curb", "rush", "traffic", "heated", "seats", "cold"]
+    },
+    {
+      "sender": "them",
+      "text": "My physics math shows adding my weight only burned 42 cents of extra fuel per week!",
+      "anchors": ["physics", "calculation", "civic", "incremental"]
+    },
+    {
+      "sender": "them",
+      "text": "I can Venmo you $1.68 for the month. Don't nickel-and-dime a valued coworker.",
+      "anchors": ["gladly", "sixty-eight", "nickel", "coworker"]
+    },
+    {
+      "sender": "me",
+      "text": "Keep your $1.68. Tomorrow's forecast is 35° and pouring rain. Enjoy the 2-hour bus ride Jason :) ☔",
+      "anchors": ["tomorrow", "forecast", "pouring", "bus", "jason", "smiley", "umbrella"]
+    }
+  ]
+}

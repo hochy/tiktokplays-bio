@@ -1,0 +1,100 @@
+{
+  "id": "story_59",
+  "title": "The Gym Bro's 50-Minute Bench Press Towel Shield",
+  "cover_title": "THE GYM BRO'S 50-MINUTE BENCH PRESS TOWEL SHIELD",
+  "hook": "Texts from the gym bro who threw his towel on the bench press and texted for 45 minutes",
+  "contact_name": " Chad (Gym Squatter)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/gym_bench_towel_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_gym_bros_50_minute_bench_press_towel_shield.mp4",
+  "style_prompt": "fast aggressive pop-punk, distorted power chords, driving bass, anthemic group vocals, 150 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Bro did you just move my shaker cup and red towel off the flat barbell bench?!",
+      "anchors": [
+        "bro",
+        "did",
+        "you",
+        "just",
+        "move"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Yeah man you walked away 35 minutes ago to talk to the front desk girl and scroll TikTok!",
+      "anchors": [
+        "yeah",
+        "man",
+        "you",
+        "walked",
+        "away"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I was resting between heavy working sets! Towel on the bench means the station is occupied!",
+      "anchors": [
+        "i",
+        "was",
+        "resting",
+        "between",
+        "heavy"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "There are four people waiting in line to bench press during 6 PM peak rush hour!",
+      "anchors": [
+        "there",
+        "are",
+        "four",
+        "people",
+        "waiting"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My muscle hypertrophy protocol requires eight-minute rest intervals for maximum central nervous recovery!",
+      "anchors": [
+        "my",
+        "muscle",
+        "hypertrophy",
+        "protocol",
+        "requires"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your central nervous system has been watching Instagram reels by the water fountain!",
+      "anchors": [
+        "your",
+        "central",
+        "nervous",
+        "system",
+        "has"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Put my towel back or we're settling this in the parking lot bro.",
+      "anchors": [
+        "put",
+        "my",
+        "towel",
+        "back",
+        "or"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The gym manager just revoked your key fob at the front desk for aggressive conduct Chad. Bye :)",
+      "anchors": [
+        "the",
+        "gym",
+        "manager",
+        "just",
+        "revoked"
+      ]
+    }
+  ]
+}

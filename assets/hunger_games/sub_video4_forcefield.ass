@@ -1,0 +1,67 @@
+[Script Info]
+Title: The Forcefield Flaw That Humiliated President Snow
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokViral,Liberation Sans,66,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,620,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.28,TikTokViral,,0,0,0,,THE BIGGEST SECRET
+Dialogue: 0,0:00:01.28,0:00:02.45,TikTokViral,,0,0,0,,IN HUNGER GAMES
+Dialogue: 0,0:00:02.45,0:00:03.63,TikTokViral,,0,0,0,,HISTORY WASN'T THAT
+Dialogue: 0,0:00:03.63,0:00:04.80,TikTokViral,,0,0,0,,HAYMITCH ABERNATHY WON
+Dialogue: 0,0:00:04.80,0:00:05.97,TikTokViral,,0,0,0,,THE 50TH GAMES.
+Dialogue: 0,0:00:05.92,0:00:06.93,TikTokViral,,0,0,0,,IT WAS HOW
+Dialogue: 0,0:00:06.93,0:00:07.93,TikTokViral,,0,0,0,,HE EXPOSED THE
+Dialogue: 0,0:00:07.93,0:00:08.93,TikTokViral,,0,0,0,,CAPITOL'S FATAL ENGINEERING
+Dialogue: 0,0:00:08.93,0:00:09.93,TikTokViral,,0,0,0,,FLAW ON LIVE
+Dialogue: 0,0:00:09.93,0:00:10.94,TikTokViral,,0,0,0,,TELEVISION.
+Dialogue: 0,0:00:10.94,0:00:12.01,TikTokViral,,0,0,0,,IN THE SECOND
+Dialogue: 0,0:00:12.01,0:00:13.09,TikTokViral,,0,0,0,,QUARTER QUELL, THE
+Dialogue: 0,0:00:13.09,0:00:14.17,TikTokViral,,0,0,0,,GAMEMAKERS BUILT AN
+Dialogue: 0,0:00:14.17,0:00:15.24,TikTokViral,,0,0,0,,ARENA BORDERED BY
+Dialogue: 0,0:00:15.24,0:00:16.32,TikTokViral,,0,0,0,,AN INVISIBLE ELECTROMAGNETIC
+Dialogue: 0,0:00:16.32,0:00:17.40,TikTokViral,,0,0,0,,FORCEFIELD HIGH IN
+Dialogue: 0,0:00:17.40,0:00:18.47,TikTokViral,,0,0,0,,THE MOUNTAINS.
+Dialogue: 0,0:00:18.47,0:00:19.50,TikTokViral,,0,0,0,,WHEN HAYMITCH DISCOVERED
+Dialogue: 0,0:00:19.50,0:00:20.53,TikTokViral,,0,0,0,,A SMALL PEBBLE
+Dialogue: 0,0:00:20.53,0:00:21.56,TikTokViral,,0,0,0,,BOUNCED OFF THIN
+Dialogue: 0,0:00:21.56,0:00:22.59,TikTokViral,,0,0,0,,AIR, HE REALIZED
+Dialogue: 0,0:00:22.59,0:00:23.62,TikTokViral,,0,0,0,,THE ARENA WASN'T
+Dialogue: 0,0:00:23.62,0:00:24.65,TikTokViral,,0,0,0,,INFINITE.
+Dialogue: 0,0:00:24.65,0:00:25.83,TikTokViral,,0,0,0,,IN HIS FINAL
+Dialogue: 0,0:00:25.83,0:00:27.01,TikTokViral,,0,0,0,,BATTLE AGAINST SILKA,
+Dialogue: 0,0:00:27.01,0:00:28.18,TikTokViral,,0,0,0,,THE DISTRICT 1
+Dialogue: 0,0:00:28.18,0:00:29.36,TikTokViral,,0,0,0,,CAREER TRIBUTE, HAYMITCH
+Dialogue: 0,0:00:29.36,0:00:30.54,TikTokViral,,0,0,0,,LET HER THROW
+Dialogue: 0,0:00:30.54,0:00:31.72,TikTokViral,,0,0,0,,HER DEADLY BATTLEAXE.
+Dialogue: 0,0:00:31.72,0:00:32.77,TikTokViral,,0,0,0,,INSTEAD OF BLOCKING
+Dialogue: 0,0:00:32.77,0:00:33.82,TikTokViral,,0,0,0,,IT, HE STEPPED
+Dialogue: 0,0:00:33.82,0:00:34.87,TikTokViral,,0,0,0,,ASIDE.
+Dialogue: 0,0:00:34.87,0:00:36.06,TikTokViral,,0,0,0,,THE AXE STRUCK
+Dialogue: 0,0:00:36.06,0:00:37.26,TikTokViral,,0,0,0,,THE FORCEFIELD AT
+Dialogue: 0,0:00:37.26,0:00:38.46,TikTokViral,,0,0,0,,FULL VELOCITY, REVERSED
+Dialogue: 0,0:00:38.46,0:00:39.66,TikTokViral,,0,0,0,,TRAJECTORY, AND ELIMINATED
+Dialogue: 0,0:00:39.66,0:00:40.85,TikTokViral,,0,0,0,,SILKA.
+Dialogue: 0,0:00:40.85,0:00:42.37,TikTokViral,,0,0,0,,THE CAPITOL CUT
+Dialogue: 0,0:00:42.37,0:00:43.88,TikTokViral,,0,0,0,,THE BROADCAST IMMEDIATELY.
+Dialogue: 0,0:00:43.88,0:00:45.17,TikTokViral,,0,0,0,,WHY?
+Dialogue: 0,0:00:45.17,0:00:46.18,TikTokViral,,0,0,0,,BECAUSE HAYMITCH PROVED
+Dialogue: 0,0:00:46.18,0:00:47.19,TikTokViral,,0,0,0,,TO ALL TWELVE
+Dialogue: 0,0:00:47.19,0:00:48.20,TikTokViral,,0,0,0,,DISTRICTS THAT THE
+Dialogue: 0,0:00:48.20,0:00:49.21,TikTokViral,,0,0,0,,CAPITOL'S INVINCIBLE BARRIERS
+Dialogue: 0,0:00:49.21,0:00:50.22,TikTokViral,,0,0,0,,COULD BE USED
+Dialogue: 0,0:00:50.22,0:00:51.23,TikTokViral,,0,0,0,,AGAINST THEM.
+Dialogue: 0,0:00:51.23,0:00:52.27,TikTokViral,,0,0,0,,SUZANNE COLLINS SHOWS
+Dialogue: 0,0:00:52.27,0:00:53.31,TikTokViral,,0,0,0,,US IN SUNRISE
+Dialogue: 0,0:00:53.31,0:00:54.36,TikTokViral,,0,0,0,,ON THE REAPING
+Dialogue: 0,0:00:54.36,0:00:55.40,TikTokViral,,0,0,0,,WHY THIS SINGLE
+Dialogue: 0,0:00:55.40,0:00:56.44,TikTokViral,,0,0,0,,MOMENT STARTED THE
+Dialogue: 0,0:00:56.44,0:00:57.49,TikTokViral,,0,0,0,,COUNTDOWN TO REBELLION.

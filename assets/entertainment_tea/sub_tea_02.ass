@@ -1,0 +1,74 @@
+[Script Info]
+Title: The Glicked Showdown: Wicked vs Gladiator II
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TeaViral,Liberation Sans,68,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,580,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.46,TeaViral,,0,0,0,,FORGET BARBENHEIMER, BECAUSE
+Dialogue: 0,0:00:01.46,0:00:02.82,TeaViral,,0,0,0,,THE YEAR-END BOX
+Dialogue: 0,0:00:02.82,0:00:04.18,TeaViral,,0,0,0,,OFFICE JUST GOT
+Dialogue: 0,0:00:04.18,0:00:05.54,TeaViral,,0,0,0,,COMPLETELY HIJACKED BY
+Dialogue: 0,0:00:05.54,0:00:06.90,TeaViral,,0,0,0,,THE MOST UNHINGED
+Dialogue: 0,0:00:06.90,0:00:08.27,TeaViral,,0,0,0,,DOUBLE FEATURE IN
+Dialogue: 0,0:00:08.27,0:00:09.63,TeaViral,,0,0,0,,CINEMATIC HISTORY: GLICKED.
+Dialogue: 0,0:00:09.58,0:00:10.91,TeaViral,,0,0,0,,ON ONE SIDE,
+Dialogue: 0,0:00:10.91,0:00:12.25,TeaViral,,0,0,0,,YOU HAVE UNIVERSAL'S
+Dialogue: 0,0:00:12.25,0:00:13.58,TeaViral,,0,0,0,,DAZZLING GREEN MUSICAL
+Dialogue: 0,0:00:13.58,0:00:14.92,TeaViral,,0,0,0,,WICKED, STARRING ARIANA
+Dialogue: 0,0:00:14.92,0:00:16.26,TeaViral,,0,0,0,,GRANDE AND CYNTHIA
+Dialogue: 0,0:00:16.26,0:00:17.59,TeaViral,,0,0,0,,ERIVO, BACKED BY
+Dialogue: 0,0:00:17.59,0:00:18.93,TeaViral,,0,0,0,,A MASSIVE TWO-HUNDRED-MILLION-DOLLAR
+Dialogue: 0,0:00:18.93,0:00:20.27,TeaViral,,0,0,0,,MARKETING BLITZ THAT
+Dialogue: 0,0:00:20.27,0:00:21.60,TeaViral,,0,0,0,,TURNED EVERY STORE
+Dialogue: 0,0:00:21.60,0:00:22.94,TeaViral,,0,0,0,,PINK AND GREEN.
+Dialogue: 0,0:00:22.94,0:00:24.27,TeaViral,,0,0,0,,ON THE OTHER
+Dialogue: 0,0:00:24.27,0:00:25.61,TeaViral,,0,0,0,,SIDE, PARAMOUNT UNLEASHED
+Dialogue: 0,0:00:25.61,0:00:26.94,TeaViral,,0,0,0,,RIDLEY SCOTT'S BLOOD-SOAKED
+Dialogue: 0,0:00:26.94,0:00:28.28,TeaViral,,0,0,0,,COLOSSEUM EPIC GLADIATOR
+Dialogue: 0,0:00:28.28,0:00:29.61,TeaViral,,0,0,0,,II, STARRING PAUL
+Dialogue: 0,0:00:29.61,0:00:30.95,TeaViral,,0,0,0,,MESCAL AND PEDRO
+Dialogue: 0,0:00:30.95,0:00:32.28,TeaViral,,0,0,0,,PASCAL BATTLING RHINOS
+Dialogue: 0,0:00:32.28,0:00:33.62,TeaViral,,0,0,0,,AND SHARKS IN
+Dialogue: 0,0:00:33.62,0:00:34.95,TeaViral,,0,0,0,,A FLOODED ANCIENT
+Dialogue: 0,0:00:34.95,0:00:36.29,TeaViral,,0,0,0,,ARENA.
+Dialogue: 0,0:00:36.29,0:00:37.35,TeaViral,,0,0,0,,INSTEAD OF TEARING
+Dialogue: 0,0:00:37.35,0:00:38.41,TeaViral,,0,0,0,,EACH OTHER DOWN
+Dialogue: 0,0:00:38.41,0:00:39.47,TeaViral,,0,0,0,,AT THE BOX
+Dialogue: 0,0:00:39.47,0:00:40.53,TeaViral,,0,0,0,,OFFICE, THEATER CHAINS
+Dialogue: 0,0:00:40.53,0:00:41.59,TeaViral,,0,0,0,,ACROSS THE COUNTRY
+Dialogue: 0,0:00:41.59,0:00:42.65,TeaViral,,0,0,0,,REPORTED TENS OF
+Dialogue: 0,0:00:42.65,0:00:43.72,TeaViral,,0,0,0,,THOUSANDS OF MOVIEGOERS
+Dialogue: 0,0:00:43.72,0:00:44.78,TeaViral,,0,0,0,,BOOKING BACK-TO-BACK DOUBLE
+Dialogue: 0,0:00:44.78,0:00:45.84,TeaViral,,0,0,0,,FEATURE TICKETS.
+Dialogue: 0,0:00:45.84,0:00:46.96,TeaViral,,0,0,0,,FANS LITERALLY SHOWED
+Dialogue: 0,0:00:46.96,0:00:48.08,TeaViral,,0,0,0,,UP IN GLITTERING
+Dialogue: 0,0:00:48.08,0:00:49.20,TeaViral,,0,0,0,,PINK BALLGOWNS TO
+Dialogue: 0,0:00:49.20,0:00:50.32,TeaViral,,0,0,0,,WATCH ROMAN GLADIATORS
+Dialogue: 0,0:00:50.32,0:00:51.44,TeaViral,,0,0,0,,GET DECAPITATED, CREATING
+Dialogue: 0,0:00:51.44,0:00:52.56,TeaViral,,0,0,0,,THE BIGGEST MOVIE
+Dialogue: 0,0:00:52.56,0:00:53.68,TeaViral,,0,0,0,,THEATER CULTURAL PHENOMENON
+Dialogue: 0,0:00:53.68,0:00:54.80,TeaViral,,0,0,0,,SINCE OPPENHEIMER AND
+Dialogue: 0,0:00:54.80,0:00:55.92,TeaViral,,0,0,0,,BARBIE.
+Dialogue: 0,0:00:55.92,0:00:57.03,TeaViral,,0,0,0,,BOTH FILMS PROVED
+Dialogue: 0,0:00:57.03,0:00:58.14,TeaViral,,0,0,0,,THAT AUDIENCES WILL
+Dialogue: 0,0:00:58.14,0:00:59.25,TeaViral,,0,0,0,,STILL PACK MOVIE
+Dialogue: 0,0:00:59.25,0:01:00.35,TeaViral,,0,0,0,,THEATERS WHEN HOLLYWOOD
+Dialogue: 0,0:01:00.35,0:01:01.46,TeaViral,,0,0,0,,GIVES THEM REAL
+Dialogue: 0,0:01:01.46,0:01:02.57,TeaViral,,0,0,0,,CINEMATIC SPECTACLES INSTEAD
+Dialogue: 0,0:01:02.57,0:01:03.68,TeaViral,,0,0,0,,OF GENERIC STREAMING
+Dialogue: 0,0:01:03.68,0:01:04.78,TeaViral,,0,0,0,,RELEASES.
+Dialogue: 0,0:01:04.78,0:01:05.57,TeaViral,,0,0,0,,BE HONEST: DID
+Dialogue: 0,0:01:05.57,0:01:06.35,TeaViral,,0,0,0,,YOU DO THE
+Dialogue: 0,0:01:06.35,0:01:07.14,TeaViral,,0,0,0,,GLICKED DOUBLE FEATURE,
+Dialogue: 0,0:01:07.14,0:01:07.92,TeaViral,,0,0,0,,AND WHICH MOVIE
+Dialogue: 0,0:01:07.92,0:01:08.71,TeaViral,,0,0,0,,DID YOU LIKE
+Dialogue: 0,0:01:08.71,0:01:09.49,TeaViral,,0,0,0,,MORE?

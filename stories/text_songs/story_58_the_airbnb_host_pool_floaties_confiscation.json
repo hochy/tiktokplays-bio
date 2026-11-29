@@ -1,0 +1,100 @@
+{
+  "id": "story_58",
+  "title": "The Airbnb Host Pool Floaties Confiscation",
+  "cover_title": "THE AIRBNB HOST POOL FLOATIES CONFISCATION",
+  "hook": "Texts from the Airbnb host who charged $150 for an 'unauthorized inflatable flamingo'",
+  "contact_name": " Derek (Airbnb Host)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/airbnb_pool_floaties_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_airbnb_host_pool_floaties_confiscation.mp4",
+  "style_prompt": "energetic 2000s skate-punk, fast driving distorted guitars, male vocals, punchy drums, 148 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Notice of property damage assessment: $150 billed through the Airbnb resolution center.",
+      "anchors": [
+        "notice",
+        "of",
+        "property",
+        "damage",
+        "assessment:"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Derek what damage? We cleaned the kitchen, stripped all beds, and ran the dishwasher!",
+      "anchors": [
+        "derek",
+        "what",
+        "damage",
+        "we",
+        "cleaned"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My backyard security camera recorded an unauthorized pink inflatable flamingo floating in the heated pool.",
+      "anchors": [
+        "my",
+        "backyard",
+        "security",
+        "camera",
+        "recorded"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "A blow-up flamingo pool toy we bought at Walgreens for twelve dollars?!",
+      "anchors": [
+        "a",
+        "blow-up",
+        "flamingo",
+        "pool",
+        "toy"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Inflatables disrupt the pool skimmer weir door and deposit microplastic particles into the pump filtration grid.",
+      "anchors": [
+        "inflatables",
+        "disrupt",
+        "the",
+        "pool",
+        "skimmer"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It was floating in the shallow end for two hours while my kids splashed! We packed it in our trunk!",
+      "anchors": [
+        "it",
+        "was",
+        "floating",
+        "in",
+        "the"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pool equipment remediation requires an emergency chlorine backwash. Pay or get banned.",
+      "anchors": [
+        "pool",
+        "equipment",
+        "remediation",
+        "requires",
+        "an"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I took photos of your filthy pool filter before we even checked in Derek. Support already refunded my entire cleaning fee :)",
+      "anchors": [
+        "i",
+        "took",
+        "photos",
+        "of",
+        "your"
+      ]
+    }
+  ]
+}

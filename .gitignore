@@ -36,3 +36,14 @@ tiktok_data/
 Thumbs.db
 .idea/
 .vscode/
+
+# Ephemeral runtime screenshots and debug images
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.log
+scratch/
+toolkit/*.png
+underlying_form_state.png
+all_scheduled_final.png

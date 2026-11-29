@@ -1,0 +1,77 @@
+{
+  "id": "airbnb",
+  "title": "The Airbnb Cleaning Fee",
+  "hook": "Texts from the Airbnb host who charged a $350 cleaning fee and then fined me $150 because I didn't mow the lawn",
+  "contact_name": " Richard (Superhost)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/airbnb_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_airbnb_cleaning_fee.mp4",
+  "style_prompt": "dramatic 2000s Broadway pop-punk duet, male and female vocals, theatrical argument, punchy electric guitar and acoustic piano, 130 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Charged your card an extra $150 penalty. Rule 8: guests must mow front yard & wipe patio gate.",
+      "anchors": [
+        "retreat",
+        "penalty",
+        "section",
+        "front",
+        "patio"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Mow the lawn?! I paid a $350 cleaning fee! I washed all sheets, stripped beds, & scrubbed tiles!",
+      "anchors": [
+        "front",
+        "mind",
+        "cleaning",
+        "stripped",
+        "scrubbed"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Cleaning fee covers admin sanitization! Yard maintenance is tenant duty. Don't be difficult!",
+      "anchors": [
+        "administrative",
+        "inspection",
+        "landscape",
+        "responsibility",
+        "difficult"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Fined me $150 for half-inch grass?! There wasn't even a lawnmower! Trim crabgrass with scissors?!",
+      "anchors": [
+        "half",
+        "lawnmower",
+        "property",
+        "scissors"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Left 3 water drops in stainless sink requiring chemical spot treatment! Pay now or 1 star.",
+      "anchors": [
+        "droplets",
+        "stainless",
+        "treatment",
+        "immediately",
+        "review"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Enjoy 1 star review & credit card chargeback! Reported to Airbnb safety. Trim your own lawn :) \ud83d\udc4b",
+      "anchors": [
+        "charge",
+        "reporting",
+        "safety",
+        "trimming",
+        "goodbye"
+      ]
+    }
+  ],
+  "cover_title": "THE AIRBNB CLEANING FEE"
+}

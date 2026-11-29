@@ -1,0 +1,43 @@
+{
+  "id": "story_84",
+  "title": "The Airbnb Host's $300 Hot Tub Chemical Fine",
+  "day": 2,
+  "hour": "19",
+  "min": "00",
+  "style": "aggressive modern pop-punk, crunchy rhythm guitars, driving drums, male vocals, 150 BPM, immediate vocals no intro",
+  "hook_sub": "When An Airbnb Host Fines You For Rainwater In The Spa",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Submitted a $300 damage claim through platform for chemical contamination of spa water."
+    },
+    {
+      "sender": "me",
+      "text": "We stayed for two nights and never even removed the thermal cover from the outdoor hot tub?!"
+    },
+    {
+      "sender": "them",
+      "text": "Sensor probes detected an unapproved drop in water pH level between Friday night and Sunday morning."
+    },
+    {
+      "sender": "me",
+      "text": "It rained three inches of torrential sleet and water seeped around the edge of your deck cover!"
+    },
+    {
+      "sender": "them",
+      "text": "Guests are contractually obligated to maintain chemical alkalinity balance regardless of outdoor weather."
+    },
+    {
+      "sender": "me",
+      "text": "You expected us to stand outside in a freezing rainstorm with litmus paper testing your pool chemistry?!"
+    },
+    {
+      "sender": "them",
+      "text": "Three hundred dollars covers commercial water drainage and pharmaceutical grade bromination treatment."
+    },
+    {
+      "sender": "me",
+      "text": "Sent the platform our timestamped video showing the cover locked. Claim denied in ten minutes :)"
+    }
+  ]
+}

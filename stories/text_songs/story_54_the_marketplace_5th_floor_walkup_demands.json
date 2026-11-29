@@ -1,0 +1,100 @@
+{
+  "id": "story_54",
+  "title": "The Marketplace 5th Floor Walkup Demands",
+  "cover_title": "THE MARKETPLACE 5TH FLOOR WALKUP DEMANDS",
+  "hook": "Texts from the Facebook Marketplace buyer who demanded I carry a free dresser up 5 flights of stairs",
+  "contact_name": " Buyer (Facebook Marketplace)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/marketplace_walkup_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_marketplace_5th_floor_walkup_demands.mp4",
+  "style_prompt": "snarky fast skate-punk, aggressive rhythmic guitars, punchy drums, male vocals, 146 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey I'm at the address you gave. Where is the free solid oak dresser?",
+      "anchors": [
+        "hey",
+        "i'm",
+        "at",
+        "the",
+        "address"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It's on my front porch like the listing said! Free curb pickup!",
+      "anchors": [
+        "it's",
+        "on",
+        "my",
+        "front",
+        "porch"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I don't have a truck. Put it in your trunk and drive it to my apartment on 4th Street.",
+      "anchors": [
+        "i",
+        "don't",
+        "have",
+        "a",
+        "truck"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It was listed as pick-up only! I'm not a free moving company!",
+      "anchors": [
+        "it",
+        "was",
+        "listed",
+        "as",
+        "pick-up"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I already promised my daughter the dresser. If you don't bring it you're ruining her room.",
+      "anchors": [
+        "i",
+        "already",
+        "promised",
+        "my",
+        "daughter"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Rent a van from Home Depot for twenty bucks!",
+      "anchors": [
+        "rent",
+        "a",
+        "van",
+        "from",
+        "home"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I live on the 5th floor with no elevator. You also need to carry it up the spiral stairs for me.",
+      "anchors": [
+        "i",
+        "live",
+        "on",
+        "the",
+        "5th"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Neighbor just loaded it into his pickup truck ten seconds ago. Have a wonderful day :)",
+      "anchors": [
+        "neighbor",
+        "just",
+        "loaded",
+        "it",
+        "into"
+      ]
+    }
+  ]
+}

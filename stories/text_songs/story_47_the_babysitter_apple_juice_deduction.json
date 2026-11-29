@@ -1,0 +1,78 @@
+{
+  "id": "story_47",
+  "title": "The Babysitter Apple Juice Deduction",
+  "cover_title": "THE BABYSITTER APPLE JUICE DEDUCTION",
+  "hook": "Texts from the mom who docked my babysitting pay for drinking a single juice box",
+  "contact_name": " Mrs. Higgins (Parent)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/babysitter_snack_deduction_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_babysitter_apple_juice_deduction.mp4",
+  "style_prompt": "upbeat female-fronted 2000s pop-punk, punchy drum beats, energetic clean guitars, sarcastic delivery, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Sent your Venmo for babysitting Friday night! Total came out to $102 after inventory deductions.",
+      "anchors": [
+        "sent",
+        "venmo",
+        "babysitting",
+        "total",
+        "deductions"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Mrs. Higgins we agreed on twenty dollars an hour for six hours! That should be $120!",
+      "anchors": [
+        "higgins",
+        "agreed",
+        "twenty",
+        "six",
+        "hundred"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Checked the pantry camera. You drank an organic Mott's apple juice and had two string cheeses.",
+      "anchors": [
+        "checked",
+        "camera",
+        "drank",
+        "juice",
+        "cheeses"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You told me when you left: Please help yourself to anything in the fridge!",
+      "anchors": [
+        "told",
+        "left",
+        "please",
+        "anything",
+        "fridge"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I meant tap water and saltines. Organic snacks are reserved exclusively for the children.",
+      "anchors": [
+        "water",
+        "saltines",
+        "organic",
+        "reserved",
+        "children"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Consider that eighteen-dollar juice box your cancellation fee for date night next week :)",
+      "anchors": [
+        "eighteen",
+        "juice",
+        "cancellation",
+        "date",
+        "week"
+      ]
+    }
+  ]
+}

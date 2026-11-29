@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoStudio AI — Video MVP</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0d12;
+      --panel: #141822;
+      --border: #252b3b;
+      --text: #eef1f7;
+      --muted: #9aa3b5;
+      --accent: #ff4d4d;
+      --accent-hover: #ff3333;
+      --ok: #2ecc71;
+      --warn: #f1c40f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+      letter-spacing: -0.02em;
+    }
+    header span {
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+    main {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+      gap: 1.5rem;
+    }
+    @media (max-width: 860px) {
+      main { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.25rem;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+    }
+    @media (max-width: 560px) {
+      .row { grid-template-columns: 1fr; }
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+      margin-bottom: 0.9rem;
+    }
+    label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    input, select, textarea {
+      width: 100%;
+      background: #0d1017;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      padding: 0.65rem 0.75rem;
+      font: inherit;
+      font-size: 0.95rem;
+    }
+    textarea { min-height: 150px; resize: vertical; }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      border: 0;
+      border-radius: 9px;
+      padding: 0.75rem 1.15rem;
+      font: inherit;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      min-height: 44px;
+    }
+    .btn-primary {
+      width: 100%;
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover:not(:disabled) { background: var(--accent-hover); }
+    .btn-primary:disabled { opacity: 0.55; cursor: not-allowed; }
+    .btn-secondary {
+      background: #1f2536;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .meta-bar {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: -0.4rem;
+      margin-bottom: 0.9rem;
+    }
+    .status-box {
+      padding: 0.85rem 1rem;
+      border-radius: 10px;
+      background: #0d1017;
+      border: 1px solid var(--border);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .badge-ok { background: rgba(46, 204, 113, 0.16); color: var(--ok); }
+    .badge-warn { background: rgba(241, 196, 15, 0.16); color: var(--warn); }
+    video {
+      width: 100%;
+      max-height: 520px;
+      border-radius: 10px;
+      background: #000;
+      display: none;
+      margin-bottom: 0.9rem;
+    }
+    .actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AutoStudio AI — Video MVP</h1>
+    <span>Script → Voiceover → Captions → Ready-to-Post MP4</span>
+  </header>
+
+  <main>
+    <section class="card">
+      <form id="renderForm">
+        <div class="field">
+          <label for="templateSelect">Starter Template</label>
+          <select id="templateSelect">
+            <option value="">Custom Script</option>
+          </select>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="formatSelect">Video Format</label>
+            <select id="formatSelect" name="format"></select>
+          </div>
+          <div class="field">
+            <label for="bgSelect">Background Video</label>
+            <select id="bgSelect" name="background"></select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="voiceSelect">AI Voice</label>
+            <select id="voiceSelect" name="voice"></select>
+          </div>
+          <div class="field">
+            <label for="styleSelect">Caption Style</label>
+            <select id="styleSelect" name="caption_style"></select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="subredditInput">Subreddit / Tag</label>
+            <input id="subredditInput" name="subreddit" value="r/tifu" />
+          </div>
+          <div class="field">
+            <label for="authorInput">Author Handle</label>
+            <input id="authorInput" name="author" value="u/Storyteller" />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="titleInput">Hook / Post Title</label>
+          <input id="titleInput" name="title" required placeholder="Enter your hook or story title..." />
+        </div>
+
+        <div class="field">
+          <label for="bodyInput">Story Script</label>
+          <textarea id="bodyInput" name="body" required placeholder="Paste or write your story here..."></textarea>
+        </div>
+
+        <div class="meta-bar">
+          <span id="wordCount">0 words</span>
+          <span id="estDuration">Est. ~0s (61s+ qualifies for Creator Rewards)</span>
+        </div>
+
+        <button id="submitBtn" class="btn btn-primary" type="submit">Generate Video</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <div id="statusBox" class="status-box" aria-live="polite">
+        Fill out your script and click <strong>Generate Video</strong>.
+      </div>
+
+      <video id="previewVideo" controls playsinline preload="metadata"></video>
+
+      <div id="resultMeta" class="actions" style="display:none;">
+        <a id="downloadLink" class="btn btn-primary" href="#" download>Download MP4</a>
+        <span id="crpBadge" class="badge"></span>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("renderForm");
+    const templateSelect = document.getElementById("templateSelect");
+    const formatSelect = document.getElementById("formatSelect");
+    const bgSelect = document.getElementById("bgSelect");
+    const voiceSelect = document.getElementById("voiceSelect");
+    const styleSelect = document.getElementById("styleSelect");
+    const titleInput = document.getElementById("titleInput");
+    const bodyInput = document.getElementById("bodyInput");
+    const subredditInput = document.getElementById("subredditInput");
+    const authorInput = document.getElementById("authorInput");
+    const wordCountEl = document.getElementById("wordCount");
+    const estDurationEl = document.getElementById("estDuration");
+    const submitBtn = document.getElementById("submitBtn");
+    const statusBox = document.getElementById("statusBox");
+    const previewVideo = document.getElementById("previewVideo");
+    const resultMeta = document.getElementById("resultMeta");
+    const downloadLink = document.getElementById("downloadLink");
+    const crpBadge = document.getElementById("crpBadge");
+
+    let optionsData = null;
+
+    function updateWordCount() {
+      const text = `${titleInput.value} ${bodyInput.value}`.trim();
+      const words = text ? text.split(/\s+/).length : 0;
+      const estSec = Math.round(words / 2.6);
+      wordCountEl.textContent = `${words} words`;
+      estDurationEl.textContent = `Est. ~${estSec}s (61s+ qualifies for Creator Rewards)`;
+    }
+
+    function populateBackgrounds() {
+      if (!optionsData) return;
+      const orient = formatSelect.value === "longform" ? "horizontal" : "vertical";
+      const list = optionsData.backgrounds[orient] || [];
+      bgSelect.innerHTML = "";
+      if (list.length === 0) {
+        bgSelect.add(new Option("Auto Dark Gradient (Fallback)", ""));
+      } else {
+        list.forEach((b) => bgSelect.add(new Option(b.label, b.id)));
+      }
+    }
+
+    async function loadOptions() {
+      const res = await fetch("/api/options");
+      optionsData = await res.json();
+
+      optionsData.templates.forEach((t) => templateSelect.add(new Option(t.label, t.id)));
+      optionsData.formats.forEach((f) => formatSelect.add(new Option(f.label, f.id)));
+      optionsData.voices.forEach((v) => voiceSelect.add(new Option(v.label, v.id)));
+      optionsData.caption_styles.forEach((s) => styleSelect.add(new Option(s.label, s.id)));
+      populateBackgrounds();
+
+      if (optionsData.templates.length > 0) {
+        templateSelect.value = optionsData.templates[0].id;
+        applyTemplate(optionsData.templates[0].id);
+      }
+    }
+
+    function applyTemplate(id) {
+      if (!optionsData) return;
+      const tpl = optionsData.templates.find((t) => t.id === id);
+      if (!tpl) return;
+      subredditInput.value = tpl.subreddit;
+      authorInput.value = tpl.author;
+      titleInput.value = tpl.title;
+      bodyInput.value = tpl.body;
+      updateWordCount();
+    }
+
+    templateSelect.addEventListener("change", () => applyTemplate(templateSelect.value));
+    formatSelect.addEventListener("change", populateBackgrounds);
+    titleInput.addEventListener("input", updateWordCount);
+    bodyInput.addEventListener("input", updateWordCount);
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      submitBtn.disabled = true;
+      resultMeta.style.display = "none";
+      previewVideo.style.display = "none";
+      statusBox.textContent = "Submitting render job...";
+
+      const payload = Object.fromEntries(new FormData(form).entries());
+      try {
+        const res = await fetch("/api/render", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.error || "Failed to start render");
+
+        await pollJob(data.job_id);
+      } catch (err) {
+        statusBox.textContent = `Error: ${err.message}`;
+        submitBtn.disabled = false;
+      }
+    });
+
+    async function pollJob(jobId) {
+      while (true) {
+        const res = await fetch(`/api/jobs/${jobId}`);
+        const job = await res.json();
+        statusBox.textContent = `${job.status.toUpperCase()}: ${job.message}`;
+
+        if (job.status === "completed") {
+          previewVideo.src = job.video_url;
+          previewVideo.style.display = "block";
+          downloadLink.href = `${job.video_url}?download=1`;
+          crpBadge.textContent = job.crp_passed
+            ? `CRP Qualified (${job.duration_seconds}s)`
+            : `Short Clip (${job.duration_seconds}s)`;
+          crpBadge.className = `badge ${job.crp_passed ? "badge-ok" : "badge-warn"}`;
+          resultMeta.style.display = "flex";
+          submitBtn.disabled = false;
+          return;
+        }
+        if (job.status === "failed") {
+          submitBtn.disabled = false;
+          return;
+        }
+        await new Promise((r) => setTimeout(r, 1200));
+      }
+    }
+
+    loadOptions();
+  </script>
+</body>
+</html>

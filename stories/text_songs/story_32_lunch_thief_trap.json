@@ -1,0 +1,78 @@
+{
+  "id": "story_32",
+  "title": "The Office Lunch Thief Trap",
+  "cover_title": "THE OFFICE LUNCH THIEF TRAP",
+  "hook": "Texts from my coworker after he ate my labeled chipotle bowl from the breakroom fridge and discovered ghost pepper sauce",
+  "contact_name": " Greg (Sales)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/lunch_thief_trap_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_office_lunch_thief_trap.mp4",
+  "style_prompt": "blistering 2000s pop-punk / hardcore punk duet, male and male vocals, hilarious workplace confrontation, thrashing guitars, 138 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Did you put chemical warfare in that burrito bowl?! My mouth is blistering and I'm crying in bathroom stall 2!",
+      "anchors": [
+        "chemical",
+        "warfare",
+        "burrito",
+        "blistering",
+        "stall"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Greg... was that YOUR lunch with 'JEREMY - DO NOT TOUCH' written in giant black Sharpie across the lid?!",
+      "anchors": [
+        "greg",
+        "jeremy",
+        "touch",
+        "sharpie",
+        "lid"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I was having a hypoglycemic blood sugar dip! You can't booby trap communal corporate sustenance!",
+      "anchors": [
+        "sugar",
+        "dip",
+        "trap",
+        "communal",
+        "sustenance"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It's my homemade Carolina Reaper salsa! I eat it every single Thursday!",
+      "anchors": [
+        "homemade",
+        "carolina",
+        "reaper",
+        "salsa",
+        "thursday"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I am reporting you to HR for aggravated reckless seasoning and biological workplace endangerment!",
+      "anchors": [
+        "reporting",
+        "seasoning",
+        "biological",
+        "endangerment",
+        "stall"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Drink some breakroom oat milk Greg. Next time don't steal my carnitas :)",
+      "anchors": [
+        "drink",
+        "breakroom",
+        "milk",
+        "steal",
+        "carnitas"
+      ]
+    }
+  ]
+}

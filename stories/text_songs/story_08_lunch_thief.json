@@ -1,0 +1,41 @@
+{
+  "id": "lunch_thief",
+  "title": "The Office Fridge Lunch Bandit",
+  "hook": "Texts in the company Slack from the coworker who ate my labeled sushi and said 'sharing is caring'",
+  "contact_name": " Todd (Marketing)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/lunch_bandit_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_office_fridge_lunch_bandit.mp4",
+  "style_prompt": "upbeat 2000s funk-pop rock duet, male and female vocals, snappy conversational banter, energetic slap bass and bright electric guitars, 128 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Shoutout to whoever left the spicy tuna roll in the breakroom fridge! Great energy boost!",
+      "anchors": ["shout", "spicy", "tuna", "break", "fridge", "energy", "boost"]
+    },
+    {
+      "sender": "me",
+      "text": "Todd are you insane?! My name was on the box in permanent Sharpie! That was a $34 platter!",
+      "anchors": ["mind", "sharpie", "specialty", "sashimi", "platter"]
+    },
+    {
+      "sender": "them",
+      "text": "No name on the soy sauce packet! In marketing, sharing fosters cross-functional synergy!",
+      "anchors": ["sauce", "agile", "marketing", "cross-functional", "synergy"]
+    },
+    {
+      "sender": "me",
+      "text": "Pulled breakroom CCTV with security. You unzipped my insulated bag at 10:45 AM!",
+      "anchors": ["cctv", "footage", "security", "unzip", "insulated"]
+    },
+    {
+      "sender": "them",
+      "text": "Don't be toxic! I can reimburse you with an unopened granola bar & half a Diet Dr Pepper.",
+      "anchors": ["toxic", "reimburse", "granola", "pepper"]
+    },
+    {
+      "sender": "me",
+      "text": "HR docked $34 from your paycheck & put a written reprimand on your file. Enjoy synergy Todd :)",
+      "anchors": ["paycheck", "reprimand", "file", "goodbye"]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "story_44",
+  "title": "The $40 Carpool Crumb Surcharge",
+  "cover_title": "THE $40 CARPOOL CRUMB SURCHARGE",
+  "hook": "Texts from my coworker charging a $40 'micro-crumb detailing fee' after a 10-minute carpool",
+  "contact_name": " Greg (Carpool)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/carpool_snack_fee_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_40_carpool_crumb_surcharge.mp4",
+  "style_prompt": "fast sarcastic skate-punk, driving riffs, punchy bass, energetic male vocals, 146 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Sent you a $40 Zelle request for yesterday's ride home from the office.",
+      "anchors": [
+        "sent",
+        "forty",
+        "zelle",
+        "yesterday",
+        "office"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Greg we live two miles away! You offered to drop me off because it was pouring rain!",
+      "anchors": [
+        "greg",
+        "miles",
+        "offered",
+        "pouring",
+        "rain"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You ate a granola bar in my passenger seat. I found three sesame seeds on the floor mat.",
+      "anchors": [
+        "granola",
+        "passenger",
+        "found",
+        "seeds",
+        "floor"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Three sesame seeds?! You drive a 2006 Honda Civic with peeling clear coat and a missing hubcap!",
+      "anchors": [
+        "seeds",
+        "drive",
+        "civic",
+        "peeling",
+        "hubcap"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Interior detailing preserves vehicle equity bro. Pay the fee or find another ride.",
+      "anchors": [
+        "interior",
+        "detailing",
+        "equity",
+        "fee",
+        "ride"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I'll walk in the thunderstorm before stepping foot in your rolling biohazard Greg :)",
+      "anchors": [
+        "walk",
+        "thunderstorm",
+        "stepping",
+        "rolling",
+        "greg"
+      ]
+    }
+  ]
+}

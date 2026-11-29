@@ -1,0 +1,24 @@
+version: '1.0'
+paths:
+  output_dir: ./output
+  cache_dir: ./.autostudio_cache
+  vertical_backgrounds_dir: /path/to/backgrounds/vertical
+  horizontal_backgrounds_dir: /path/to/backgrounds/horizontal
+  fallback_vertical_bg: null
+  fallback_horizontal_bg: null
+ffmpeg:
+  ffmpeg_path: null
+  ffprobe_path: null
+  bin_dir: null
+  video_preset: medium
+  crf: 20
+  fps: 60
+chrome:
+  cdp_url: http://127.0.0.1:9222
+  selectors_url: null
+  selectors_path: null
+tts:
+  provider: edge_tts
+  voice: en-US-BrianNeural
+  rate: +5%
+  elevenlabs_voice_id: pNInz6obpgDQGcFmaJgB

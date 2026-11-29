@@ -1,0 +1,78 @@
+{
+  "id": "story_28",
+  "title": "The Marketplace Cash-in-Hand",
+  "cover_title": "THE MARKETPLACE CASH-IN-HAND",
+  "hook": "Texts from the guy who showed up to buy my $600 iPhone with $85 and a bag of collectible hockey cards",
+  "contact_name": " Tyler (FB Buyer)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/marketplace_lowballer_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_marketplace_cash_in_hand.mp4",
+  "style_prompt": "fast comedic pop-punk duet, male and male vocals, ridiculous bargaining, energetic guitars, 134 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "I'm in your driveway! Got cash in hand for the iPhone 15 Pro!",
+      "anchors": [
+        "driveway",
+        "cash",
+        "hand",
+        "iphone",
+        "pro"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Great! Price we agreed on is $600 cash. Coming down now.",
+      "anchors": [
+        "great",
+        "agreed",
+        "six",
+        "hundred",
+        "coming"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Sweet! I got $85 in twenties, plus a mint condition 1994 Wayne Gretzky trading card worth $550 easily!",
+      "anchors": [
+        "eighty-five",
+        "mint",
+        "gretzky",
+        "trading",
+        "five"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Are you insane?! We confirmed $600 CASH five minutes ago!",
+      "anchors": [
+        "insane",
+        "confirmed",
+        "cash",
+        "five",
+        "minutes"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Cash in hand means I'm here right now! Gretzky is appreciating faster than Apple stock bro!",
+      "anchors": [
+        "hand",
+        "here",
+        "gretzky",
+        "appreciating",
+        "apple"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "My driveway camera is watching you count your loose pennies. Back out before I call the tow truck Tyler :)",
+      "anchors": [
+        "camera",
+        "watching",
+        "pennies",
+        "truck",
+        "tyler"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "story_23",
+  "title": "The Mechanic Air Filter Scam",
+  "cover_title": "THE MECHANIC AIR FILTER SCAM",
+  "hook": "Texts from the auto shop mechanic who brought out a dirty cabin air filter from a completely different car",
+  "contact_name": " Rick (Lube & Tune)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/air_filter_scam_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_mechanic_air_filter_scam.mp4",
+  "style_prompt": "grungy 2000s pop-punk rock duet, male and male vocals, heated garage argument, heavy distorted guitars, 134 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey man, doing your oil change. Your cabin air filter is black with toxic mold. Need $140 to replace it immediately.",
+      "anchors": [
+        "oil",
+        "change",
+        "toxic",
+        "mold",
+        "hundred"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Bro my car is an electric Nissan Leaf with 1,200 miles on it. I bought it last Tuesday.",
+      "anchors": [
+        "electric",
+        "leaf",
+        "twelve",
+        "bought",
+        "tuesday"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Yeah well the atmospheric humidity in our zip code degrades synthetic intake pleats rapidly.",
+      "anchors": [
+        "humidity",
+        "zip",
+        "synthetic",
+        "intake",
+        "rapidly"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I took a photo of that exact same leaf-covered filter on your counter when I walked in!",
+      "anchors": [
+        "photo",
+        "filter",
+        "counter",
+        "walked",
+        "busted"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That was an educational demonstration unit! Plus I already unclipped your glovebox, so $60 labor fee applies.",
+      "anchors": [
+        "educational",
+        "demonstration",
+        "glovebox",
+        "sixty",
+        "labor"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I'm looking through your shop window watching you play Candy Crush. Lower my car Rick :)",
+      "anchors": [
+        "looking",
+        "window",
+        "candy",
+        "crush",
+        "lower"
+      ]
+    }
+  ]
+}

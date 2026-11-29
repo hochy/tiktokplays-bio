@@ -1,0 +1,100 @@
+{
+  "id": "story_73",
+  "title": "The Black Friday Line Place-Holder Scam",
+  "cover_title": "THE BLACK FRIDAY LINE PLACE-HOLDER SCAM",
+  "hook": "Texts from the friend who asked me to hold his spot in a 14-hour line then showed up with eight relatives",
+  "contact_name": " Jason (Line Scout)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/black_friday_line_scam_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_black_friday_line_placeholder_scam.mp4",
+  "style_prompt": "driving 2000s skate-punk, heavy dynamic drums, male vocals, loud guitars, 150 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey pulling into the Best Buy parking lot now! We're ready to slide into the front row with you!",
+      "anchors": [
+        "hey",
+        "pulling",
+        "into",
+        "the",
+        "best"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Jason I have been freezing on this concrete sidewalk since four PM yesterday so you could get your TV!",
+      "anchors": [
+        "jason",
+        "i",
+        "have",
+        "been",
+        "freezing"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Yeah you're a lifesaver bro! I brought my brother, my three cousins, and my in-laws so we can grab doorbusters!",
+      "anchors": [
+        "yeah",
+        "you're",
+        "a",
+        "lifesaver",
+        "bro"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You brought eight grown adults to cut ahead of three hundred people who camped out in thirty-degree frost?!",
+      "anchors": [
+        "you",
+        "brought",
+        "eight",
+        "grown",
+        "adults"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You held the spot for our whole party man. Group line etiquette allows core members to hold communal space.",
+      "anchors": [
+        "you",
+        "held",
+        "the",
+        "spot",
+        "for"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The people behind me have been drinking lukewarm thermos coffee for twelve hours. They will literally riot!",
+      "anchors": [
+        "the",
+        "people",
+        "behind",
+        "me",
+        "have"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Just tell store security we stepped away to get hot egg sandwiches and bathroom breaks.",
+      "anchors": [
+        "just",
+        "tell",
+        "store",
+        "security",
+        "we"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I already told the general manager and local police officer. Go straight to the back of the six-block line Jason :)",
+      "anchors": [
+        "i",
+        "already",
+        "told",
+        "the",
+        "general"
+      ]
+    }
+  ]
+}

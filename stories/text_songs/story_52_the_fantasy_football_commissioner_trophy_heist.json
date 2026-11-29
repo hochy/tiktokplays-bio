@@ -1,0 +1,100 @@
+{
+  "id": "story_52",
+  "title": "The Fantasy Football Commissioner Trophy Heist",
+  "cover_title": "THE FANTASY FOOTBALL COMMISSIONER TROPHY HEIST",
+  "hook": "Texts from the fantasy commissioner who changed the scoring rules mid-season to put himself in first place",
+  "contact_name": " Dave (League Commish)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/fantasy_trophy_heist_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_fantasy_football_commissioner_trophy_heist.mp4",
+  "style_prompt": "fast aggressive pop-punk, distorted power chords, driving bass, anthemic group vocals, 150 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey boys updated the league settings today to balance out quarterback rushing metrics!",
+      "anchors": [
+        "hey",
+        "boys",
+        "updated",
+        "the",
+        "league"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Dave you gave quarterbacks two points per rushing yard instead of 0.1 points!",
+      "anchors": [
+        "dave",
+        "you",
+        "gave",
+        "quarterbacks",
+        "two"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The starter runs a lot man, quarterbacks take the hits, it rewards dynamic mobile runners!",
+      "anchors": [
+        "the",
+        "starter",
+        "runs",
+        "a",
+        "lot"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You literally own that player and jumped from tenth place to first place with 340 points!",
+      "anchors": [
+        "you",
+        "literally",
+        "own",
+        "that",
+        "player"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "As commissioner I have unilateral executive discretion to improve competitive integrity.",
+      "anchors": [
+        "as",
+        "commissioner",
+        "i",
+        "have",
+        "unilateral"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Twelve of us paid a hundred dollar buy-in! You cannot change scoring rules in week 10!",
+      "anchors": [
+        "twelve",
+        "of",
+        "us",
+        "paid",
+        "a"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "League vote isn't required for statistical calibrations. Accept the standings or forfeit.",
+      "anchors": [
+        "league",
+        "vote",
+        "isn't",
+        "required",
+        "for"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "All eleven managers just demanded a chargeback on LeagueSafe Dave. Enjoy your solo championship :)",
+      "anchors": [
+        "all",
+        "eleven",
+        "managers",
+        "just",
+        "demanded"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "story_68",
+  "title": "The Marketplace 'Deliver 50 Miles for Free' Buyer",
+  "cover_title": "THE MARKETPLACE 'DELIVER 50 MILES FOR FREE' BUYER",
+  "hook": "Texts from the Facebook Marketplace buyer who demanded I drive 50 miles to deliver a $15 toaster oven",
+  "contact_name": " Brenda (Marketplace)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/marketplace_free_delivery_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_marketplace_50_mile_free_delivery_buyer.mp4",
+  "style_prompt": "upbeat female-fronted 2000s pop-punk, punchy drum beats, energetic clean guitars, sarcastic delivery, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "I'll take the stainless steel toaster oven for ten dollars. Bring it to my house in Kenosha tonight.",
+      "anchors": [
+        "i'll",
+        "take",
+        "the",
+        "stainless",
+        "steel"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The listing says fifteen dollars firm and local pickup only in downtown Chicago. Kenosha is fifty miles away!",
+      "anchors": [
+        "the",
+        "listing",
+        "says",
+        "fifteen",
+        "dollars"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I don't drive on interstate highways after dark. A good seller accommodates disabled buyers by offering door delivery.",
+      "anchors": [
+        "i",
+        "don't",
+        "drive",
+        "on",
+        "interstate"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Gasoline and highway tolls alone would cost me thirty dollars to bring you a ten-dollar used toaster oven!",
+      "anchors": [
+        "gasoline",
+        "and",
+        "highway",
+        "tolls",
+        "alone"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You can combine it with your personal weekend shopping errands. I will be home between eight and eight-fifteen PM.",
+      "anchors": [
+        "you",
+        "can",
+        "combine",
+        "it",
+        "with"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I am not spending two hours in heavy rush hour traffic to lose twenty dollars selling household appliances!",
+      "anchors": [
+        "i",
+        "am",
+        "not",
+        "spending",
+        "two"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I already told my granddaughter we were making personal pizzas tonight! You are breaking a child's heart!",
+      "anchors": [
+        "i",
+        "already",
+        "told",
+        "my",
+        "granddaughter"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Tell your granddaughter that pizzas bake in regular ovens, and find a seller who doubles as a free Uber driver Brenda :)",
+      "anchors": [
+        "tell",
+        "your",
+        "granddaughter",
+        "that",
+        "pizzas"
+      ]
+    }
+  ]
+}

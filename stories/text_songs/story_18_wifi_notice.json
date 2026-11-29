@@ -1,0 +1,79 @@
+{
+  "id": "wifi_notice",
+  "title": "The Neighbor Wi-Fi Notice",
+  "hook": "Texts from my upstairs neighbor who slid an angry note under my door when I changed my private Wi-Fi password",
+  "contact_name": " Janice (Apt 4B)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/wifi_notice_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_neighbor_wifi_notice.mp4",
+  "style_prompt": "catchy 2000s indie pop-punk duet, female and female vocals, dramatic neighbor argument, punchy guitars, 128 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "My Netflix cut off mid-movie! Did you change your Wi-Fi password without letting me know?!",
+      "anchors": [
+        "netflix",
+        "mid-movie",
+        "change",
+        "password",
+        "letting"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Janice, you have been mooching off my router for two years without contributing a single dime!",
+      "anchors": [
+        "janice",
+        "mooching",
+        "router",
+        "years",
+        "dime"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Tenants have a cooperative community duty! Disconnecting without 30 days written notice is a utility violation!",
+      "anchors": [
+        "cooperative",
+        "written",
+        "notice",
+        "utility",
+        "violation"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "A utility violation?! You downloaded 400 gigabytes of 4K soap operas and throttled my Zoom work calls!",
+      "anchors": [
+        "gigabytes",
+        "operas",
+        "throttled",
+        "zoom",
+        "calls"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I bake zucchini bread for building holidays! You are destroying neighborly tenant cohesion!",
+      "anchors": [
+        "zucchini",
+        "bread",
+        "destroying",
+        "tenant",
+        "cohesion"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Spectrum charges $60 a month, go buy your own router Janice. Password stays changed :)",
+      "anchors": [
+        "spectrum",
+        "sixty",
+        "router",
+        "janice",
+        "stays",
+        "changed"
+      ]
+    }
+  ],
+  "cover_title": "THE NEIGHBOR WI-FI NOTICE"
+}

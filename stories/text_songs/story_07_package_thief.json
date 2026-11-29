@@ -1,0 +1,41 @@
+{
+  "id": "package_thief",
+  "title": "The Amazon Package Thief",
+  "hook": "Texts from my neighbor who took an Amazon box off my porch and claimed it was 'abandoned property'",
+  "contact_name": " Linda (HOA / Neighbor)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/package_thief_02.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_amazon_package_thief.mp4",
+  "style_prompt": "2000s energetic pop-punk duet, female and female vocals, dramatic neighbor confrontation, electric guitars and driving drums, 134 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hi dear! Cleared your porch box per HOA rules. Sitting 2 hrs makes it abandoned property!",
+      "anchors": ["porch", "neighborhood", "delivery", "hours", "abandoned"]
+    },
+    {
+      "sender": "me",
+      "text": "Abandoned property?! Delivered at 3 PM and it's a $220 blender! Bring it back right now.",
+      "anchors": ["insane", "three", "blender", "lawn", "bring"]
+    },
+    {
+      "sender": "them",
+      "text": "Boxes attract porch pirates & lower home values! I'm securing our neighborhood perimeter!",
+      "anchors": ["parcels", "attract", "pirates", "civic", "perimeter"]
+    },
+    {
+      "sender": "me",
+      "text": "I have you on my 4K Ring camera ripping the tape on my mat! That's federal mail theft Linda!",
+      "anchors": ["camera", "bubble", "welcome", "theft", "linda"]
+    },
+    {
+      "sender": "them",
+      "text": "Well my grandson made a mango kale smoothie so it's used now. I can Venmo you $15.",
+      "anchors": ["grandson", "smoothie", "appliances", "fifteen"]
+    },
+    {
+      "sender": "me",
+      "text": "Sent police officer your smoothie photo. Look out your window Linda, he's in your driveway :) 🚔",
+      "anchors": ["police", "report", "officer", "window", "driveway", "sirens", "blessed"]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "story_48",
+  "title": "The Tap Water Birthday Split",
+  "cover_title": "THE TAP WATER BIRTHDAY SPLIT",
+  "hook": "Texts from the birthday girl demanding an even split after ordering $300 in steak and tequila",
+  "contact_name": " Tiffany (Birthday Girl)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/dinner_birthday_water_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_tap_water_birthday_split.mp4",
+  "style_prompt": "explosive 2000s girl-rock / pop-punk, fast crashing cymbals, distorted guitars, sassy powerful vocals, 144 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey babe sent the Splitwise for dinner! Total is $185 per person please pay tonight!",
+      "anchors": [
+        "babe",
+        "splitwise",
+        "dinner",
+        "eighty-five",
+        "tonight"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Tiffany I ordered a side salad and drank ice water! My meal was eighteen dollars!",
+      "anchors": [
+        "tiffany",
+        "salad",
+        "water",
+        "eighteen",
+        "dollars"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It was my 25th birthday celebration! We always split the table evenly so nobody feels awkward.",
+      "anchors": [
+        "birthday",
+        "celebration",
+        "split",
+        "table",
+        "awkward"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You and your boyfriend ordered wagyu ribeyes, oyster platters, and four rounds of patron shots!",
+      "anchors": [
+        "boyfriend",
+        "ribeyes",
+        "oyster",
+        "rounds",
+        "patron"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "If you couldn't afford to celebrate me you should have stayed home. Real friends don't nickel-and-dime.",
+      "anchors": [
+        "afford",
+        "celebrate",
+        "stayed",
+        "friends",
+        "nickel"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I just sent twenty-five bucks for my salad and tip Tiffany. Happy birthday to you and your wagyu :)",
+      "anchors": [
+        "twenty-five",
+        "salad",
+        "tip",
+        "birthday",
+        "wagyu"
+      ]
+    }
+  ]
+}

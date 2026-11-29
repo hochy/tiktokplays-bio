@@ -1,0 +1,63 @@
+[Script Info]
+Title: The Secret Victors Alliance Before Katniss Everdeen
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokViral,Liberation Sans,66,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,620,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.31,TikTokViral,,0,0,0,,EVERYONE THINKS THE
+Dialogue: 0,0:00:01.31,0:00:02.51,TikTokViral,,0,0,0,,REBELLION STARTED WHEN
+Dialogue: 0,0:00:02.51,0:00:03.72,TikTokViral,,0,0,0,,KATNISS EVERDEEN VOLUNTEERED
+Dialogue: 0,0:00:03.72,0:00:04.93,TikTokViral,,0,0,0,,FOR PRIM.
+Dialogue: 0,0:00:04.88,0:00:05.92,TikTokViral,,0,0,0,,BUT THE SECRET
+Dialogue: 0,0:00:05.92,0:00:06.96,TikTokViral,,0,0,0,,VICTORS ALLIANCE WAS
+Dialogue: 0,0:00:06.96,0:00:08.00,TikTokViral,,0,0,0,,ALREADY OPERATING IN
+Dialogue: 0,0:00:08.00,0:00:09.05,TikTokViral,,0,0,0,,THE SHADOWS FOR
+Dialogue: 0,0:00:09.05,0:00:10.09,TikTokViral,,0,0,0,,YEARS BEFORE THE
+Dialogue: 0,0:00:10.09,0:00:11.13,TikTokViral,,0,0,0,,74TH GAMES.
+Dialogue: 0,0:00:11.13,0:00:12.28,TikTokViral,,0,0,0,,AFTER PRESIDENT SNOW
+Dialogue: 0,0:00:12.28,0:00:13.43,TikTokViral,,0,0,0,,MURDERED HAYMITCH'S ENTIRE
+Dialogue: 0,0:00:13.43,0:00:14.59,TikTokViral,,0,0,0,,FAMILY FOR HUMILIATING
+Dialogue: 0,0:00:14.59,0:00:15.74,TikTokViral,,0,0,0,,THE CAPITOL, HAYMITCH
+Dialogue: 0,0:00:15.74,0:00:16.89,TikTokViral,,0,0,0,,REALIZED A LONE
+Dialogue: 0,0:00:16.89,0:00:18.04,TikTokViral,,0,0,0,,VICTOR COULD NEVER
+Dialogue: 0,0:00:18.04,0:00:19.19,TikTokViral,,0,0,0,,SURVIVE.
+Dialogue: 0,0:00:19.19,0:00:20.35,TikTokViral,,0,0,0,,WORKING BEHIND CLOSED
+Dialogue: 0,0:00:20.35,0:00:21.51,TikTokViral,,0,0,0,,DOORS DURING THE
+Dialogue: 0,0:00:21.51,0:00:22.66,TikTokViral,,0,0,0,,ANNUAL VICTOR BANQUETS,
+Dialogue: 0,0:00:22.66,0:00:23.82,TikTokViral,,0,0,0,,HAYMITCH ESTABLISHED SECRET
+Dialogue: 0,0:00:23.82,0:00:24.98,TikTokViral,,0,0,0,,TIES WITH BEETEE
+Dialogue: 0,0:00:24.98,0:00:26.13,TikTokViral,,0,0,0,,FROM DISTRICT 3,
+Dialogue: 0,0:00:26.13,0:00:27.29,TikTokViral,,0,0,0,,JOHANNA MASON FROM
+Dialogue: 0,0:00:27.29,0:00:28.44,TikTokViral,,0,0,0,,DISTRICT 7, AND
+Dialogue: 0,0:00:28.44,0:00:29.60,TikTokViral,,0,0,0,,FINNICK ODAIR FROM
+Dialogue: 0,0:00:29.60,0:00:30.76,TikTokViral,,0,0,0,,DISTRICT 4.
+Dialogue: 0,0:00:30.76,0:00:31.90,TikTokViral,,0,0,0,,EVEN PLUTARCH HEAVENSBEE
+Dialogue: 0,0:00:31.90,0:00:33.05,TikTokViral,,0,0,0,,WAS QUIETLY COMMUNICATING
+Dialogue: 0,0:00:33.05,0:00:34.19,TikTokViral,,0,0,0,,WITH THEM FROM
+Dialogue: 0,0:00:34.19,0:00:35.33,TikTokViral,,0,0,0,,INSIDE THE CAPITOL
+Dialogue: 0,0:00:35.33,0:00:36.48,TikTokViral,,0,0,0,,HIERARCHY.
+Dialogue: 0,0:00:36.48,0:00:37.55,TikTokViral,,0,0,0,,KATNISS DIDN'T CREATE
+Dialogue: 0,0:00:37.55,0:00:38.63,TikTokViral,,0,0,0,,THE REBELLION; SHE
+Dialogue: 0,0:00:38.63,0:00:39.71,TikTokViral,,0,0,0,,WAS THE SPARK
+Dialogue: 0,0:00:39.71,0:00:40.78,TikTokViral,,0,0,0,,THAT IGNITED AN
+Dialogue: 0,0:00:40.78,0:00:41.86,TikTokViral,,0,0,0,,UNDERGROUND NETWORK THAT
+Dialogue: 0,0:00:41.86,0:00:42.94,TikTokViral,,0,0,0,,HAYMITCH SPENT TWENTY-FOUR
+Dialogue: 0,0:00:42.94,0:00:44.01,TikTokViral,,0,0,0,,YEARS CONSTRUCTING.
+Dialogue: 0,0:00:44.01,0:00:45.02,TikTokViral,,0,0,0,,IN SUNRISE ON
+Dialogue: 0,0:00:45.02,0:00:46.02,TikTokViral,,0,0,0,,THE REAPING, WE
+Dialogue: 0,0:00:46.02,0:00:47.02,TikTokViral,,0,0,0,,FINALLY WITNESS THE
+Dialogue: 0,0:00:47.02,0:00:48.03,TikTokViral,,0,0,0,,BRUTAL GRIEF AND
+Dialogue: 0,0:00:48.03,0:00:49.03,TikTokViral,,0,0,0,,FURY THAT TURNED
+Dialogue: 0,0:00:49.03,0:00:50.03,TikTokViral,,0,0,0,,HAYMITCH FROM A
+Dialogue: 0,0:00:50.03,0:00:51.03,TikTokViral,,0,0,0,,TRAUMATIZED TEENAGER INTO
+Dialogue: 0,0:00:51.03,0:00:52.04,TikTokViral,,0,0,0,,THE MASTERMIND OF
+Dialogue: 0,0:00:52.04,0:00:53.04,TikTokViral,,0,0,0,,PANEM'S REVOLUTION.

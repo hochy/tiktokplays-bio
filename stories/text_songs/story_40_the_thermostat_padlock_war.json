@@ -1,0 +1,78 @@
+{
+  "id": "story_40",
+  "title": "The Thermostat Padlock War",
+  "cover_title": "THE THERMOSTAT PADLOCK WAR",
+  "hook": "Texts from the coworker who padlocked our office AC at 78 degrees in July",
+  "contact_name": " Pam (AC Warden)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/thermostat_padlock_war_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_thermostat_padlock_war.mp4",
+  "style_prompt": "intense 2000s punk-rock, driving drums, distorted riffs, female and male vocal back-and-forth, 140 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Whoever keeps lowering the thermostat to 68 degrees is creating a hostile medical environment for me.",
+      "anchors": [
+        "lowering",
+        "thermostat",
+        "sixty-eight",
+        "hostile",
+        "environment"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Pam it is ninety-four degrees outside and thirty developers are sweating through their shirts!",
+      "anchors": [
+        "pam",
+        "degrees",
+        "outside",
+        "developers",
+        "shirts"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My circulation is delicate. I bought a heavy-duty acrylic lockbox with a combo code for the wall.",
+      "anchors": [
+        "circulation",
+        "delicate",
+        "lockbox",
+        "combo",
+        "wall"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You padlocked the central building thermostat at seventy-eight degrees?!",
+      "anchors": [
+        "padlocked",
+        "central",
+        "building",
+        "seventy-eight",
+        "degrees"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Wear a winter parka if you are chilly. Facilities gave me full temperature stewardship.",
+      "anchors": [
+        "parka",
+        "chilly",
+        "facilities",
+        "temperature",
+        "stewardship"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Facilities just arrived with bolt cutters Pam. Prepare for the polar vortex :)",
+      "anchors": [
+        "facilities",
+        "bolt",
+        "cutters",
+        "polar",
+        "vortex"
+      ]
+    }
+  ]
+}

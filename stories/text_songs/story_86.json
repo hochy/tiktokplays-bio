@@ -1,0 +1,43 @@
+{
+  "id": "story_86",
+  "title": "The In-Laws' $80 Sunday Roast Attendance Tax",
+  "day": 3,
+  "hour": "19",
+  "min": "00",
+  "style": "bright punchy pop punk, snappy snare, female vocals, sarcastic delivery, 145 BPM, immediate vocals no intro",
+  "hook_sub": "When Your In-Laws Send A Venmo Invoice For Sunday Dinner",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Good morning! Sent an eighty-dollar Zelle request to split the pot roast expenses from Sunday."
+    },
+    {
+      "sender": "me",
+      "text": "Karen you invited us over to your house for family Sunday dinner as a holiday celebration?!"
+    },
+    {
+      "sender": "them",
+      "text": "Inflation has increased grocery market retail pricing. Families support matriarchal hospitality costs."
+    },
+    {
+      "sender": "me",
+      "text": "We brought two twenty-five-dollar pies from the local bakery and a thirty-dollar bottle of red wine!"
+    },
+    {
+      "sender": "them",
+      "text": "Dessert and wine are customary guest offerings. The meat entree was premium choice cut chuck roast."
+    },
+    {
+      "sender": "me",
+      "text": "You served overcooked beef stew in a crockpot and now you are charging your children forty dollars a plate?!"
+    },
+    {
+      "sender": "them",
+      "text": "Gratitude means honoring household financial balance. Settle the Zelle request before next Sunday."
+    },
+    {
+      "sender": "me",
+      "text": "Next Sunday we are eating pizza at home. Keep the eighty dollars Karen, we are busy :)"
+    }
+  ]
+}

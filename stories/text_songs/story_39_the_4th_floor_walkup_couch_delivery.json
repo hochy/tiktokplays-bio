@@ -1,0 +1,78 @@
+{
+  "id": "story_39",
+  "title": "The 4th Floor Walkup Couch Delivery",
+  "cover_title": "THE 4TH FLOOR WALKUP COUCH DELIVERY",
+  "hook": "Texts from a Marketplace buyer demanding free delivery and 4 flights of stairs for a $20 couch",
+  "contact_name": " Kevin (Marketplace)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/marketplace_couch_stairs_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_4th_floor_walkup_couch_delivery.mp4",
+  "style_prompt": "fast bouncy pop-punk, catchy chorus, energetic powerchords, expressive frustrated male vocals, 144 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey man I bought the $20 sectional on Marketplace! When are you dropping it off at my apartment?",
+      "anchors": [
+        "twenty",
+        "sectional",
+        "marketplace",
+        "dropping",
+        "apartment"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Dropping it off?! The listing says in bold letters: PICKUP ONLY, MUST BRING A TRUCK!",
+      "anchors": [
+        "dropping",
+        "listing",
+        "bold",
+        "pickup",
+        "truck"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I drive a Prius bro be reasonable. My building is on 4th street you can carry it up.",
+      "anchors": [
+        "drive",
+        "prius",
+        "reasonable",
+        "street",
+        "carry"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I am not loading a ten-foot couch into a trailer and carrying it up four flights of stairs for twenty bucks!",
+      "anchors": [
+        "loading",
+        "couch",
+        "trailer",
+        "stairs",
+        "twenty"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I already told my girlfriend we have a sofa tonight. You're ruining our anniversary man.",
+      "anchors": [
+        "girlfriend",
+        "sofa",
+        "tonight",
+        "ruining",
+        "anniversary"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Take your girlfriend to dinner with the twenty dollars Kevin! Deal is canceled :)",
+      "anchors": [
+        "girlfriend",
+        "dinner",
+        "twenty",
+        "dollars",
+        "canceled"
+      ]
+    }
+  ]
+}

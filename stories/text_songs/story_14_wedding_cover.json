@@ -1,0 +1,79 @@
+{
+  "id": "wedding_cover",
+  "title": "The Wedding Plus-One Cover Charge",
+  "hook": "Texts from the bride who texted my husband a Venmo request while we were driving home from her wedding",
+  "contact_name": " Tiffany (Bride)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/wedding_cover_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_wedding_plus_one_cover_charge.mp4",
+  "style_prompt": "dramatic Broadway pop-punk duet, female and female vocals, theatrical petty argument, crunchy guitars and piano, 128 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Thanks for coming tonight! Sending a Venmo request for $180 for Mark's guest dinner fee!",
+      "anchors": [
+        "coming",
+        "tonight",
+        "eighty",
+        "guest",
+        "dinner"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Guest fee?! Mark was my invited plus-one! We bought you a $300 KitchenAid mixer off your registry!",
+      "anchors": [
+        "invited",
+        "three",
+        "kitchenaid",
+        "mixer",
+        "registry"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Only bridal party meals were complimentary! Plus-ones must offset their roasted chicken plate & champagne.",
+      "anchors": [
+        "complimentary",
+        "offset",
+        "chicken",
+        "plate",
+        "champagne"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The chicken was frozen solid in the middle and you served warm tap water out of plastic pitchers!",
+      "anchors": [
+        "chicken",
+        "frozen",
+        "solid",
+        "warm",
+        "pitchers"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Well Mark took 3 mini sliders from the appetizer table and our photographer captured him smiling!",
+      "anchors": [
+        "sliders",
+        "appetizer",
+        "photographer",
+        "captured",
+        "smiling"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Returning your mixer to Williams Sonoma tomorrow morning. Enjoy your $180 chicken Tiffany :)",
+      "anchors": [
+        "returning",
+        "mixer",
+        "sonoma",
+        "eighty",
+        "tiffany",
+        "goodbye"
+      ]
+    }
+  ],
+  "cover_title": "THE WEDDING PLUS-ONE COVER CHARGE"
+}

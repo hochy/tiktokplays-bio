@@ -1,0 +1,78 @@
+{
+  "id": "story_26",
+  "title": "The Borrowed Tool Hostage",
+  "cover_title": "THE BORROWED TOOL HOSTAGE",
+  "hook": "Texts from the neighbor who borrowed my $400 DeWalt table saw and returned it with a broken blade and missing motor",
+  "contact_name": " Dave (Next Door)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/borrowed_saw_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_borrowed_tool_hostage.mp4",
+  "style_prompt": "raw 2000s pop-punk duet, male and male vocals, loud confrontation, distorted power chords, 138 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "Dave, you borrowed my DeWalt table saw three months ago. When can I get it back?",
+      "anchors": [
+        "dave",
+        "dewalt",
+        "saw",
+        "three",
+        "months"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Dropped it on your porch! Good as new bro, thanks for letting me use it!",
+      "anchors": [
+        "dropped",
+        "porch",
+        "good",
+        "thanks",
+        "letting"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The blade is snapped in half, the safety guard is gone, and the motor smells like burning plastic!",
+      "anchors": [
+        "blade",
+        "snapped",
+        "guard",
+        "motor",
+        "burning"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Yeah I had to cut through some wet reinforced railroad ties. That's standard wear and tear.",
+      "anchors": [
+        "railroad",
+        "ties",
+        "standard",
+        "wear",
+        "tear"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It's a precision woodworking saw! You owe me $400 for a replacement!",
+      "anchors": [
+        "precision",
+        "woodworking",
+        "four",
+        "hundred",
+        "replacement"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Borrowing carries implied material depreciation. I can give you half a bag of quick-dry cement.",
+      "anchors": [
+        "implied",
+        "depreciation",
+        "bag",
+        "cement",
+        "quick"
+      ]
+    }
+  ]
+}

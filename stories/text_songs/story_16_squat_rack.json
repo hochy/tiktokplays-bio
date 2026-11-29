@@ -1,0 +1,79 @@
+{
+  "id": "squat_rack",
+  "title": "The Gym Squat Rack Reserver",
+  "hook": "Texts from the gym bro who reported me to front desk staff for moving his towel off the squat rack",
+  "contact_name": " Brock (Gym Bro)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/squat_rack_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_gym_squat_rack_reserver.mp4",
+  "style_prompt": "high-energy 2000s post-grunge pop-punk duet, male and male vocals, aggressive gym argument, heavy chugging guitars, 135 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey man front desk gave me your number. You touched my towel on rack 2 and broke gym etiquette.",
+      "anchors": [
+        "front",
+        "desk",
+        "towel",
+        "rack",
+        "etiquette"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your towel was sitting on an empty bar for 45 minutes while you were on FaceTime in the locker room!",
+      "anchors": [
+        "empty",
+        "forty-five",
+        "minutes",
+        "facetime",
+        "locker"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I was super-setting between deadlifts and texting my real estate clients! The rack was occupied!",
+      "anchors": [
+        "super-setting",
+        "deadlifts",
+        "estate",
+        "clients",
+        "occupied"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You cannot claim eminent domain over community gym iron with a damp microfiber cloth Brock!",
+      "anchors": [
+        "eminent",
+        "domain",
+        "community",
+        "microfiber",
+        "brock"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I had 4 plates loaded on each side! You ruined my pre-workout pump and momentum!",
+      "anchors": [
+        "plates",
+        "loaded",
+        "ruined",
+        "pre-workout",
+        "momentum"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Staff checked CCTV, saw you do zero reps in 50 minutes, and revoked your membership. Keep pumping Brock :)",
+      "anchors": [
+        "cctv",
+        "zero",
+        "reps",
+        "fifty",
+        "revoked",
+        "pumping"
+      ]
+    }
+  ],
+  "cover_title": "THE GYM SQUAT RACK RESERVER"
+}

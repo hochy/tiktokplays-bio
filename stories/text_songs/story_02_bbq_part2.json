@@ -1,0 +1,41 @@
+{
+  "id": "bbq_part2",
+  "title": "The Backyard BBQ Invoice: Part 2",
+  "hook": "Texts from my coworker after I invoiced her $6.58 for my guacamole and appearance fee at her BBQ (Part 2)",
+  "contact_name": " Brenda (HR)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/bbq_pt2_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_backyard_bbq_invoice_part2.mp4",
+  "style_prompt": "2000s dramatic emo pop-punk duet, male and female vocals, catchy emotional chorus, electric guitars, 130 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Excuse me?! An appearance fee?! I'm escalating this to HR. You ate 3 handfuls of artisanal chips & tracked grass onto my cedar deck.",
+      "anchors": ["excuse", "appearance", "escalating", "artisanal", "chips"]
+    },
+    {
+      "sender": "me",
+      "text": "Your cedar deck was soaking wet and your husband drank four of my craft IPAs. That's $16.00 which wipes out your chip fee.",
+      "anchors": ["soaking", "drank", "craft", "pocket", "wipes"]
+    },
+    {
+      "sender": "them",
+      "text": "Those IPAs were room temp so he chilled them in Kenmore freezer ice ($4.00 wear & tear) plus $2.00 for the bathroom light.",
+      "anchors": ["temperature", "freezer", "tear", "bathroom", "light"]
+    },
+    {
+      "sender": "me",
+      "text": "Did you just bill me two whole dollars for flipping a switch to wash my hands??",
+      "anchors": ["switch", "wash", "hands"]
+    },
+    {
+      "sender": "them",
+      "text": "You used 3 pumps of lavender soap & our golden retriever threw up your chips. Pay the $200 vet bill now.",
+      "anchors": ["pumps", "lavender", "soap", "monogrammed", "towel", "retriever"]
+    },
+    {
+      "sender": "me",
+      "text": "Emailing this thread to corporate under 'Misuse of Company Guacamole'. See you on the Monday Zoom call Brenda :)",
+      "anchors": ["emailing", "corporate", "misuse", "brenda", "smiley"]
+    }
+  ]
+}

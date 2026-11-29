@@ -1,0 +1,41 @@
+{
+  "id": "marketplace",
+  "title": "The Facebook Marketplace Beggar",
+  "hook": "Texts between me and a Facebook Marketplace buyer after I listed a PS5 for $380",
+  "contact_name": " Kyle (Marketplace)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/marketplace_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_facebook_marketplace_beggar.mp4",
+  "style_prompt": "2000s aggressive pop-punk duet, male and female vocals, funny confrontational dialogue, driving electric guitars, 132 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey is this PS5 still available? I can do $35 cash today. Car is in shop so you have to deliver 40 miles to me.",
+      "anchors": ["available", "thirty-five", "cash", "deliver", "miles"]
+    },
+    {
+      "sender": "me",
+      "text": "$35?! It's listed for $380. I am definitely not driving 40 miles for thirty-five bucks.",
+      "anchors": ["listed", "three-eighty", "definitely", "driving", "bucks"]
+    },
+    {
+      "sender": "them",
+      "text": "You're greedy, it's for my nephew's 8th bday! He has a broken arm & you're ruining his childhood! No empathy?!",
+      "anchors": ["greedy", "nephew", "birthday", "broken", "childhood", "empathy"]
+    },
+    {
+      "sender": "me",
+      "text": "Your profile picture is literally you holding a stack of cash at a casino table in Las Vegas.",
+      "anchors": ["profile", "picture", "literally", "holding", "casino", "vegas"]
+    },
+    {
+      "sender": "them",
+      "text": "Fine I'll throw in open gummy worms & half tank of gas! Bring to my door now or reporting you for fraud!",
+      "anchors": ["gummy", "worms", "tank", "regular", "door", "fraud"]
+    },
+    {
+      "sender": "me",
+      "text": "I just sold it for full price to someone with an actual car. Enjoy your gummy worms Kyle :) 👋",
+      "anchors": ["sold", "price", "someone", "actual", "blessed", "goodbye"]
+    }
+  ]
+}

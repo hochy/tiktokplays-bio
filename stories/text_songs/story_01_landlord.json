@@ -1,0 +1,41 @@
+{
+  "id": "dust_01",
+  "title": "The Unauthorized Dust Deposit",
+  "hook": "Texts between me and my landlord who kept my $2,400 deposit because the blinds had 'unauthorized dust'",
+  "contact_name": " Dave (Landlord)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/dust_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_unauthorized_dust_deposit.mp4",
+  "style_prompt": "2000s dramatic pop-punk duet, male and female vocals, catchy emotional chorus, 135 BPM, fast tempo, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "Hey Dave, moved out a week ago, just checking on my $2,400 check? Place is clean as heck :)",
+      "anchors": ["dave", "moved", "check", "clean", "heck"]
+    },
+    {
+      "sender": "them",
+      "text": "Well, after our inspection your refund is flat zero. You actually owe $42 for hallway damages.",
+      "anchors": ["inspection", "refund", "zero", "forty-two", "hero"]
+    },
+    {
+      "sender": "me",
+      "text": "Zero dollars for what?! I deep-cleaned every floor and spackled every hole behind the bedroom door!",
+      "anchors": ["what", "deep-cleaned", "floor", "spackled", "bedroom", "door"]
+    },
+    {
+      "sender": "them",
+      "text": "$800 to clean 'unauthorized dust' on the blinds, and $1,000 to repaint the ceiling where you breathed too many times.",
+      "anchors": ["eight", "hundred", "unauthorized", "dust", "blinds", "thousand", "repaint", "ceiling"]
+    },
+    {
+      "sender": "them",
+      "text": "Plus $600 for the kitchen lightbulb that was a little dim, and $42 for patio leaf removal on the rim.",
+      "anchors": ["six", "hundred", "lightbulb", "dim", "patio", "leaf", "removal", "rim"]
+    },
+    {
+      "sender": "me",
+      "text": "I took a date-stamped video and I'm reporting you to the state. You now owe me triple damages, enjoy our court date :)",
+      "anchors": ["date-stamped", "video", "reporting", "state", "triple", "damages", "court", "date"]
+    }
+  ]
+}

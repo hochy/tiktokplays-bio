@@ -1,0 +1,43 @@
+{
+  "id": "story_88",
+  "title": "The Babysitter's $30 DoorDash Delivery Deduction",
+  "day": 4,
+  "hour": "19",
+  "min": "00",
+  "style": "snarky female pop-punk, driving beat, punchy guitars, energetic delivery, 144 BPM, immediate vocals no intro",
+  "hook_sub": "When The Parents Dock Your Pay For Ordering Dinner While Babysitting",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Transferred fifty dollars for six hours of sitting tonight. Deducted thirty dollars for food delivery."
+    },
+    {
+      "sender": "me",
+      "text": "Mrs. Higgins your verbal rate was twenty dollars an hour! That should be one hundred and twenty dollars?!"
+    },
+    {
+      "sender": "them",
+      "text": "A DoorDash driver delivered food to our front porch at 7 PM. Household delivery disturbs resting children."
+    },
+    {
+      "sender": "me",
+      "text": "You were gone from 4 PM until 10 PM and your pantry had half a box of dry crackers and tap water!"
+    },
+    {
+      "sender": "them",
+      "text": "Professional sitters bring packed meal provisions. We do not subsidize restaurant delivery distractions."
+    },
+    {
+      "sender": "me",
+      "text": "I paid for the burrito with my own debit card! You deducted thirty dollars from my pay for food I bought myself?!"
+    },
+    {
+      "sender": "them",
+      "text": "It was an administrative fee for unauthorized courier access to our private residential property."
+    },
+    {
+      "sender": "me",
+      "text": "Mom Facebook group has already seen your screenshots Mrs. Higgins. Good luck finding a sitter for date night :)"
+    }
+  ]
+}

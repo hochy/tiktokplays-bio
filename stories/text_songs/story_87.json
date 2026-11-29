@@ -1,0 +1,43 @@
+{
+  "id": "story_87",
+  "title": "The Flight Seat Swap For The Row 38 Middle Seat",
+  "day": 4,
+  "hour": "12",
+  "min": "00",
+  "style": "driving pop-punk, crunchy chords, snarky male vocals, fast drums, 150 BPM, immediate vocals no intro",
+  "hook_sub": "When An Economy Passenger Demands Your Extra-Legroom Seat",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey man can you switch seats with my husband so our family can sit together across the aisle?"
+    },
+    {
+      "sender": "me",
+      "text": "I paid eighty dollars extra for this row 12 exit row aisle seat. Where is your husband sitting?"
+    },
+    {
+      "sender": "them",
+      "text": "He has seat 38B. It's the middle seat right next to the rear lavatory, but it's basically the same flight!"
+    },
+    {
+      "sender": "me",
+      "text": "You want me to give up thirty-six inches of exit row legroom for a non-reclining toilet middle seat?!"
+    },
+    {
+      "sender": "them",
+      "text": "Family unity during cross-country holiday travel should matter more than selfish leg space comfort."
+    },
+    {
+      "sender": "me",
+      "text": "Then why didn't your husband pay the eighty dollars to book row 12 when you bought the tickets?"
+    },
+    {
+      "sender": "them",
+      "text": "You are making our six-year-old child cry by refusing to cooperate with family seating!"
+    },
+    {
+      "sender": "me",
+      "text": "Flight attendant just handed me noise-canceling headphones. Enjoy row 38 with your husband :)"
+    }
+  ]
+}

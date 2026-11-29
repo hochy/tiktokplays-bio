@@ -1,0 +1,78 @@
+{
+  "id": "story_31",
+  "title": "The Gym Cancellation Maze",
+  "cover_title": "THE GYM CANCELLATION MAZE",
+  "hook": "Texts from the corporate gym manager after I tried canceling my $45 membership and was told I need a notarized letter",
+  "contact_name": " Brad (FitZone)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/gym_cancellation_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_gym_cancellation_maze.mp4",
+  "style_prompt": "frantic 2000s skate-punk duet, male and male vocals, customer service nightmare, driving bassline, fast drum fills, 136 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hi! We got your cancel request. Per clause 14, cancelation requires an in-person meeting with our regional director.",
+      "anchors": [
+        "cancel",
+        "clause",
+        "fourteen",
+        "director",
+        "meeting"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I moved to Denver three weeks ago! Just stop billing my credit card $45 every month!",
+      "anchors": [
+        "moved",
+        "denver",
+        "three",
+        "billing",
+        "forty-five"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You may mail a notarized written statement on parchment paper to our processing warehouse in Ohio.",
+      "anchors": [
+        "notarized",
+        "statement",
+        "parchment",
+        "warehouse",
+        "ohio"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I literally emailed a copy of my Colorado apartment lease and electric utility bill!",
+      "anchors": [
+        "emailed",
+        "colorado",
+        "lease",
+        "electric",
+        "bill"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Lease scans do not satisfy biometric identity verification. Added an $89 account freeze maintenance charge.",
+      "anchors": [
+        "biometric",
+        "identity",
+        "eighty-nine",
+        "freeze",
+        "maintenance"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I just reported my credit card stolen. Enjoy chasing that charge in Ohio Brad :)",
+      "anchors": [
+        "reported",
+        "stolen",
+        "card",
+        "chasing",
+        "brad"
+      ]
+    }
+  ]
+}

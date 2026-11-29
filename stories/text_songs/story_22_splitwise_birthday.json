@@ -1,0 +1,78 @@
+{
+  "id": "story_22",
+  "title": "The Splitwise Birthday Tax",
+  "cover_title": "THE SPLITWISE BIRTHDAY TAX",
+  "hook": "Texts from the friend who ordered three lobster tails at her own birthday and split the bill equally on Splitwise",
+  "contact_name": " Chloe (Birthday Girl)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/splitwise_birthday_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_splitwise_birthday_tax.mp4",
+  "style_prompt": "energetic 2000s pop-punk duet, female and male vocals, comedic diner fight, upbeat rhythm, bouncy guitars, 132 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey besties! Sent the Splitwise for my birthday dinner! Total came to $185 each!",
+      "anchors": [
+        "besties",
+        "splitwise",
+        "birthday",
+        "eighty-five",
+        "each"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait $185?! I had a side salad and a tap water! My meal was $14!",
+      "anchors": [
+        "hundred",
+        "salad",
+        "water",
+        "fourteen",
+        "meal"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Yeah but we all agreed to celebrate together! It's bad vibes to itemize on my special day.",
+      "anchors": [
+        "agreed",
+        "celebrate",
+        "vibes",
+        "itemize",
+        "special"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You ordered two rounds of wagyu sliders, three lobster tails, and four espresso martinis!",
+      "anchors": [
+        "wagyu",
+        "sliders",
+        "lobster",
+        "martinis",
+        "four"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I was manifesting abundance for my 26th year! Don't project your financial trauma onto my birthday.",
+      "anchors": [
+        "manifesting",
+        "abundance",
+        "twenty-six",
+        "trauma",
+        "financial"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I sent you $18. Enjoy manifesting abundance with the collection agency Chloe :)",
+      "anchors": [
+        "eighteen",
+        "manifesting",
+        "abundance",
+        "collection",
+        "agency"
+      ]
+    }
+  ]
+}

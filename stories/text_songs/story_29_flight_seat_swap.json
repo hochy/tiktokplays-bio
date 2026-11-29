@@ -1,0 +1,78 @@
+{
+  "id": "story_29",
+  "title": "The Flight Seat Switcher",
+  "cover_title": "THE FLIGHT SEAT SWITCHER",
+  "hook": "Texts to my sister after the passenger next to me demanded my extra legroom exit row seat for her middle seat in row 38",
+  "contact_name": " Sis (Flight 842)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/flight_seat_swap_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_flight_seat_switcher.mp4",
+  "style_prompt": "bouncy 2000s female pop-punk anthem, female vocals, comedic airplane venting, punchy drums, 132 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "me",
+      "text": "I am literally trapped on the tarmac. Lady in 38B just asked me to switch out of my $90 paid exit row seat.",
+      "anchors": [
+        "tarmac",
+        "lady",
+        "ninety",
+        "exit",
+        "row"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Tell me you said no!! Where is her seat?!",
+      "anchors": [
+        "tell",
+        "said",
+        "no",
+        "where",
+        "seat"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Between two bodybuilders next to the rear lavatory! She said 'We need to look out for each other as women.'",
+      "anchors": [
+        "bodybuilders",
+        "lavatory",
+        "women",
+        "sisterhood",
+        "solidarity"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "LMAO the fake solidarity when the seat is between two linebackers!",
+      "anchors": [
+        "fake",
+        "solidarity",
+        "between",
+        "two",
+        "linebackers"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Now she called the flight attendant crying that she has mild claustrophobia in middle seats.",
+      "anchors": [
+        "attendant",
+        "crying",
+        "claustrophobia",
+        "middle",
+        "seats"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Put your noise-canceling headphones on, recline that extra legroom, and sip your ginger ale queen!",
+      "anchors": [
+        "headphones",
+        "recline",
+        "legroom",
+        "ginger",
+        "queen"
+      ]
+    }
+  ]
+}

@@ -22,6 +22,7 @@ sys.path.insert(0, str(TOOLKIT_DIR))
 
 from reddit_card_generator import generate_reddit_card
 from automated_video_engine import load_env, normalize_spoken_text, synthesize_with_elevenlabs, vtt_to_ass, EDGE_TTS_BIN
+from background_manager import get_background, get_clean_bg_name
 
 load_env()
 
@@ -172,13 +173,14 @@ def render_story_segment_16x9(
         txt_path = temp_dir / "story.txt"
         txt_path.write_text(full_text, encoding="utf-8")
         chosen_voice = story.get("voice", "en-US-BrianNeural")
+        chosen_rate = story.get("rate", "+0%")
         subprocess.run([
             EDGE_TTS_BIN,
             "--file", str(txt_path),
             "--write-media", audio_path,
             "--write-subtitles", vtt_path,
             "--voice", chosen_voice,
-            "--rate", "+5%"
+            "--rate", chosen_rate
         ], check=True)
         with open(vtt_path, "r", encoding="utf-8") as f:
             vtt_content = f.read()
@@ -260,6 +262,7 @@ def build_longform_compilation(
     bg_video: str = None,
     story_count: int = 10,
     volume_num: int = 1,
+    start_idx: int = None,
     force_render: bool = False,
     engine: str = "edge"
 ):
@@ -274,17 +277,20 @@ def build_longform_compilation(
     with open(stories_file, "r", encoding="utf-8") as f:
         all_stories = json.load(f)
         
-    selected_stories = all_stories[:story_count]
+    if start_idx is not None:
+        selected_stories = all_stories[start_idx : start_idx + story_count]
+    elif (volume_num - 1) * story_count < len(all_stories):
+        calc_start = (volume_num - 1) * story_count
+        selected_stories = all_stories[calc_start : calc_start + story_count]
+    else:
+        # Fallback to starting from 0 if volume_num offset exceeds list length
+        selected_stories = all_stories[:story_count]
     total_selected = len(selected_stories)
     
     # Select background video
     if not bg_video:
-        # Check for horizontal gameplay in PhoneShare
-        candidate_16x9 = Path("/home/jeremy/PhoneShare/gameplay_16x9.mp4")
-        if candidate_16x9.exists():
-            bg_video = str(candidate_16x9)
-        else:
-            bg_video = DEFAULT_VERTICAL_BG
+        bg_video = str(get_background("horizontal", seed_index=volume_num))
+    bg_clean_name = get_clean_bg_name(Path(bg_video))
             
     print("\n=======================================================")
     print(f"🎬 BUILDING 16:9 YOUTUBE COMPILATION (VOLUME {volume_num})")
@@ -396,15 +402,21 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="16:9 Long-Form YouTube Compilation Runner")
     parser.add_argument("--count", type=int, default=10, help="Number of stories to include (default: 10)")
     parser.add_argument("--vol", type=int, default=1, help="Volume number (default: 1)")
+    parser.add_argument("--stories-file", default=None, help="Path to stories JSON file")
+    parser.add_argument("--start-idx", type=int, default=None, help="Explicit start index in stories file")
     parser.add_argument("--bg", default=None, help="Path to 16:9 horizontal gameplay background")
-    parser.add_argument("--engine", default="edge", choices=["edge", "elevenlabs"], help="TTS engine (default: edge for 100% free)")
+    parser.add_argument("--engine", default="edge", choices=["edge", "elevenlabs"], help="TTS engine (default: edge for 100%% free)")
     parser.add_argument("--force", action="store_true", help="Force re-rendering of story segments")
     args = parser.parse_args()
+    
+    stories_path = Path(args.stories_file) if args.stories_file else DEFAULT_STORIES_FILE
     
     build_longform_compilation(
         story_count=args.count,
         volume_num=args.vol,
+        stories_file=stories_path,
         bg_video=args.bg,
         engine=args.engine,
+        start_idx=args.start_idx,
         force_render=args.force
     )

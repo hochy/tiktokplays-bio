@@ -1,0 +1,86 @@
+[Script Info]
+Title: Why President Snow Feared Haymitch Abernathy
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokViral,Liberation Sans,66,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,620,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.36,TikTokViral,,0,0,0,,EVERYONE THINKS KATNISS
+Dialogue: 0,0:00:01.36,0:00:02.63,TikTokViral,,0,0,0,,EVERDEEN WAS THE
+Dialogue: 0,0:00:02.63,0:00:03.89,TikTokViral,,0,0,0,,FIRST PERSON TO
+Dialogue: 0,0:00:03.89,0:00:05.16,TikTokViral,,0,0,0,,HUMILIATE PRESIDENT SNOW.
+Dialogue: 0,0:00:05.11,0:00:06.38,TikTokViral,,0,0,0,,BUT 24 YEARS
+Dialogue: 0,0:00:06.38,0:00:07.65,TikTokViral,,0,0,0,,BEFORE KATNISS EVER
+Dialogue: 0,0:00:07.65,0:00:08.92,TikTokViral,,0,0,0,,TOUCHED A BOW,
+Dialogue: 0,0:00:08.92,0:00:10.20,TikTokViral,,0,0,0,,SIXTEEN-YEAR-OLD HAYMITCH ABERNATHY
+Dialogue: 0,0:00:10.20,0:00:11.47,TikTokViral,,0,0,0,,BROKE THE CAPITOL
+Dialogue: 0,0:00:11.47,0:00:12.74,TikTokViral,,0,0,0,,ON LIVE TELEVISION.
+Dialogue: 0,0:00:12.74,0:00:13.86,TikTokViral,,0,0,0,,FOR THE 50TH
+Dialogue: 0,0:00:13.86,0:00:14.99,TikTokViral,,0,0,0,,HUNGER GAMES, THE
+Dialogue: 0,0:00:14.99,0:00:16.11,TikTokViral,,0,0,0,,SECOND QUARTER QUELL,
+Dialogue: 0,0:00:16.11,0:00:17.23,TikTokViral,,0,0,0,,THE CAPITOL REAPED
+Dialogue: 0,0:00:17.23,0:00:18.35,TikTokViral,,0,0,0,,48 CHILDREN INSTEAD
+Dialogue: 0,0:00:18.35,0:00:19.48,TikTokViral,,0,0,0,,OF 24, DOUBLE
+Dialogue: 0,0:00:19.48,0:00:20.60,TikTokViral,,0,0,0,,THE SLAUGHTER.
+Dialogue: 0,0:00:20.60,0:00:21.62,TikTokViral,,0,0,0,,HAYMITCH WAS TOSSED
+Dialogue: 0,0:00:21.62,0:00:22.65,TikTokViral,,0,0,0,,INTO AN ARENA
+Dialogue: 0,0:00:22.65,0:00:23.67,TikTokViral,,0,0,0,,DISGUISED AS PARADISE,
+Dialogue: 0,0:00:23.67,0:00:24.70,TikTokViral,,0,0,0,,WHERE EVERY MOUNTAIN
+Dialogue: 0,0:00:24.70,0:00:25.72,TikTokViral,,0,0,0,,STREAM WAS PURE
+Dialogue: 0,0:00:25.72,0:00:26.75,TikTokViral,,0,0,0,,POISON AND CARNIVOROUS
+Dialogue: 0,0:00:26.75,0:00:27.77,TikTokViral,,0,0,0,,SQUIRRELS HUNTED IN
+Dialogue: 0,0:00:27.77,0:00:28.80,TikTokViral,,0,0,0,,PACKS.
+Dialogue: 0,0:00:28.80,0:00:30.07,TikTokViral,,0,0,0,,AT THE CLIMAX,
+Dialogue: 0,0:00:30.07,0:00:31.34,TikTokViral,,0,0,0,,ONLY HAYMITCH AND
+Dialogue: 0,0:00:31.34,0:00:32.61,TikTokViral,,0,0,0,,A CAREER TRIBUTE
+Dialogue: 0,0:00:32.61,0:00:33.88,TikTokViral,,0,0,0,,NAMED SILKA REMAINED.
+Dialogue: 0,0:00:33.88,0:00:34.94,TikTokViral,,0,0,0,,SEVERELY WOUNDED AND
+Dialogue: 0,0:00:34.94,0:00:36.01,TikTokViral,,0,0,0,,BACKED AGAINST A
+Dialogue: 0,0:00:36.01,0:00:37.07,TikTokViral,,0,0,0,,SHEER CLIFF, HAYMITCH
+Dialogue: 0,0:00:37.07,0:00:38.13,TikTokViral,,0,0,0,,REALIZED SOMETHING THE
+Dialogue: 0,0:00:38.13,0:00:39.19,TikTokViral,,0,0,0,,GAMEMAKERS NEVER INTENDED:
+Dialogue: 0,0:00:39.19,0:00:40.25,TikTokViral,,0,0,0,,THE CLIFF WAS
+Dialogue: 0,0:00:40.25,0:00:41.32,TikTokViral,,0,0,0,,THE EDGE OF
+Dialogue: 0,0:00:41.32,0:00:42.38,TikTokViral,,0,0,0,,THE FORCEFIELD.
+Dialogue: 0,0:00:42.38,0:00:43.55,TikTokViral,,0,0,0,,WHEN SILKA HURLED
+Dialogue: 0,0:00:43.55,0:00:44.72,TikTokViral,,0,0,0,,HER BATTLEAXE DIRECTLY
+Dialogue: 0,0:00:44.72,0:00:45.89,TikTokViral,,0,0,0,,AT HIS HEAD,
+Dialogue: 0,0:00:45.89,0:00:47.05,TikTokViral,,0,0,0,,HAYMITCH DUCKED.
+Dialogue: 0,0:00:47.05,0:00:48.13,TikTokViral,,0,0,0,,THE AXE SAILED
+Dialogue: 0,0:00:48.13,0:00:49.22,TikTokViral,,0,0,0,,INTO THE ABYSS,
+Dialogue: 0,0:00:49.22,0:00:50.30,TikTokViral,,0,0,0,,STRUCK THE CAPITOL'S
+Dialogue: 0,0:00:50.30,0:00:51.38,TikTokViral,,0,0,0,,FORCEFIELD, AND BOUNCED
+Dialogue: 0,0:00:51.38,0:00:52.45,TikTokViral,,0,0,0,,STRAIGHT BACK, STRIKING
+Dialogue: 0,0:00:52.45,0:00:53.54,TikTokViral,,0,0,0,,SILKA IN THE
+Dialogue: 0,0:00:53.54,0:00:54.62,TikTokViral,,0,0,0,,CHEST.
+Dialogue: 0,0:00:54.62,0:00:55.68,TikTokViral,,0,0,0,,HAYMITCH DIDN'T JUST
+Dialogue: 0,0:00:55.68,0:00:56.75,TikTokViral,,0,0,0,,WIN.
+Dialogue: 0,0:00:56.75,0:00:57.77,TikTokViral,,0,0,0,,HE TURNED THE
+Dialogue: 0,0:00:57.77,0:00:58.79,TikTokViral,,0,0,0,,CAPITOL'S OWN BARRIER
+Dialogue: 0,0:00:58.79,0:00:59.81,TikTokViral,,0,0,0,,AGAINST THEM IN
+Dialogue: 0,0:00:59.81,0:01:00.83,TikTokViral,,0,0,0,,FRONT OF MILLIONS.
+Dialogue: 0,0:01:00.83,0:01:02.15,TikTokViral,,0,0,0,,TWO WEEKS LATER,
+Dialogue: 0,0:01:02.15,0:01:03.47,TikTokViral,,0,0,0,,PRESIDENT SNOW HAD
+Dialogue: 0,0:01:03.47,0:01:04.79,TikTokViral,,0,0,0,,HAYMITCH'S MOTHER, YOUNGER
+Dialogue: 0,0:01:04.79,0:01:06.11,TikTokViral,,0,0,0,,BROTHER, AND GIRLFRIEND
+Dialogue: 0,0:01:06.11,0:01:07.43,TikTokViral,,0,0,0,,MURDERED IN RETRIBUTION.
+Dialogue: 0,0:01:07.43,0:01:08.68,TikTokViral,,0,0,0,,SNOW COULDN'T EXECUTE
+Dialogue: 0,0:01:08.68,0:01:09.93,TikTokViral,,0,0,0,,A LIVING VICTOR,
+Dialogue: 0,0:01:09.93,0:01:11.18,TikTokViral,,0,0,0,,SO HE KILLED
+Dialogue: 0,0:01:11.18,0:01:12.43,TikTokViral,,0,0,0,,EVERYTHING HAYMITCH LOVED.
+Dialogue: 0,0:01:12.43,0:01:13.38,TikTokViral,,0,0,0,,IN SUNRISE ON
+Dialogue: 0,0:01:13.38,0:01:14.33,TikTokViral,,0,0,0,,THE REAPING, WE
+Dialogue: 0,0:01:14.33,0:01:15.28,TikTokViral,,0,0,0,,FINALLY WITNESS THE
+Dialogue: 0,0:01:15.28,0:01:16.24,TikTokViral,,0,0,0,,STORY OF THE
+Dialogue: 0,0:01:16.24,0:01:17.19,TikTokViral,,0,0,0,,BOY WHO SHATTERED
+Dialogue: 0,0:01:17.19,0:01:18.14,TikTokViral,,0,0,0,,SNOW'S EGO BEFORE
+Dialogue: 0,0:01:18.14,0:01:19.10,TikTokViral,,0,0,0,,THE MOCKINGJAY WAS
+Dialogue: 0,0:01:19.10,0:01:20.05,TikTokViral,,0,0,0,,EVER BORN.

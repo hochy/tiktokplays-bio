@@ -1,0 +1,439 @@
+[
+  {
+    "id": "texts_07_roommate_crypto_power_split",
+    "title": "The Roommate's $680 Crypto Power Bill Ambush",
+    "contact": {
+      "name": "Tyler (Roommate)",
+      "initials": "T",
+      "avatar_bg": "#FF9500",
+      "voice": "en-US-GuyNeural"
+    },
+    "protagonist": {
+      "name": "Jason",
+      "voice": "en-US-ChristopherNeural"
+    },
+    "timestamp_header": "Sunday 2:15 PM",
+    "cta": {
+      "badge": "PART 2 UPDATE",
+      "headline": "Part 2 Drops Tomorrow at 5:00 PM CST!",
+      "subtext": "Follow @fourlights_main to see Tyler's dad get the bill 💀",
+      "btn_text": "FOLLOW FOR PART 2"
+    },
+    "slides": [
+      {
+        "slide_num": 1,
+        "messages": [
+          {"sender": "them", "text": "Yo Jason, the electric bill came in for last month. It was $850. I split it based on usage and sent you a Venmo request for $680."},
+          {"sender": "me", "text": "$680?! Tyler, our normal electric bill has never been over $120 total. Why on earth would I pay $680?"},
+          {"sender": "them", "text": "Dude, you work from home three days a week. You're running your dual monitors, charging your laptop all day, plus you leave your electric toothbrush plugged in 24/7."},
+          {"sender": "me", "text": "An electric toothbrush uses 2 watts of power. That's literally 14 cents a year."}
+        ]
+      },
+      {
+        "slide_num": 2,
+        "messages": [
+          {"sender": "them", "text": "Look, I had a smart meter technician run a diagnostics check. High-draw appliances in your room spiked the tier."},
+          {"sender": "me", "text": "A technician? Tyler, what is that humming sound coming from your locked hallway closet that sounds like a jet engine?"},
+          {"sender": "them", "text": "It's an air purifier for my allergies. You know I'm sensitive to seasonal mold."},
+          {"sender": "me", "text": "Your air purifier exhausts 110-degree heat and makes the hallway smell like burning silicon?"}
+        ]
+      },
+      {
+        "slide_num": 3,
+        "messages": [
+          {"sender": "them", "text": "Stop deflecting. You used the power, pay the Venmo by tonight or I'm deducting it from your security deposit balance."},
+          {"sender": "me", "text": "You can't deduct anything from my deposit, we're both on the lease with your dad as the co-signer."},
+          {"sender": "me", "text": "Also, I just checked the electrical breaker panel in the kitchen while you were at the gym."},
+          {"sender": "them", "text": "Why were you touching the breaker panel? Don't touch my stuff man."}
+        ]
+      },
+      {
+        "slide_num": 4,
+        "messages": [
+          {"sender": "me", "text": "Circuit 7 labeled 'Guest Closet' was pulling 3,200 watts continuously. That's three Antminer crypto rigs."},
+          {"sender": "them", "text": "THAT IS A PRIVATE BUSINESS VENTURE AND NONE OF YOUR BUSINESS. DO NOT TOUCH THAT SWITCH."},
+          {"sender": "me", "text": "I flipped Breaker 7 off twenty minutes ago."},
+          {"sender": "them", "text": "WHAT?! YOU DID WHAT?! BRO I WAS IN THE MIDDLE OF A HASH POOL SYNC YOU PROBABLY JUST BRICKED MY FIRMWARE!"}
+        ]
+      },
+      {
+        "slide_num": 5,
+        "messages": [
+          {"sender": "them", "text": "TURN IT BACK ON RIGHT NOW OR I AM CALLING THE COPS FOR PROPERTY DESTRUCTION."},
+          {"sender": "me", "text": "I already forwarded the 3,200W diagnostic report and lease clause 14B (commercial operations ban) to the landlord and your dad. Have fun paying the $850 yourself!"}
+        ]
+      }
+    ],
+    "tiktok_caption": "When your roommate tries to bill you $680 for electricity while secretly mining crypto in the closet... 💀 Follow for Part 2 tomorrow at 5 PM! #textstory #texts #roommatedrama #badroommates #instantkarma #relatable"
+  },
+  {
+    "id": "texts_08_hoa_lawn_caliper_fine",
+    "title": "The HOA President's 0.2-Inch Grass Caliper Fine",
+    "contact": {
+      "name": "Brenda (HOA Board President)",
+      "initials": "B",
+      "avatar_bg": "#AF52DE",
+      "voice": "en-US-EmmaNeural"
+    },
+    "protagonist": {
+      "name": "David",
+      "voice": "en-US-ChristopherNeural"
+    },
+    "timestamp_header": "Monday 8:12 AM",
+    "cta": {
+      "badge": "DAILY DRAMA",
+      "headline": "New Wild Texts Daily at 5:00 PM CST!",
+      "subtext": "Follow @fourlights_main so you never miss a drop 💀",
+      "btn_text": "FOLLOW FOR DAILY DRAMA"
+    },
+    "slides": [
+      {
+        "slide_num": 1,
+        "messages": [
+          {"sender": "them", "text": "David, this is Brenda from the architectural committee. I conducted my weekly neighborhood compliance inspection at 6:15 AM this morning."},
+          {"sender": "me", "text": "Good morning Brenda. Why were you on my lawn at 6:15 in the morning?"},
+          {"sender": "them", "text": "Your turf exceeded section 4.1 bylaws. I used my certified digital caliper and measured your front fescue at 3.2 inches. The limit is 3.0 inches."},
+          {"sender": "me", "text": "You measured my grass with a caliper at dawn? It rained all weekend. The landscaper is scheduled for this afternoon."}
+        ]
+      },
+      {
+        "slide_num": 2,
+        "messages": [
+          {"sender": "them", "text": "Weather is not an excusable waiver under Section 4.1. An immediate violation assessment of $450 has been billed to your homeowner account."},
+          {"sender": "me", "text": "$450 for two-tenths of an inch of grass?! The bylaw says a warning must precede any monetary penalty."},
+          {"sender": "them", "text": "As board president, I invoked expedited enforcement to maintain our property values. Pay by Friday or a lien will be filed."}
+        ]
+      },
+      {
+        "slide_num": 3,
+        "messages": [
+          {"sender": "me", "text": "Speaking of property values, Brenda... what are the setback requirements for detached structures in our subdivision?"},
+          {"sender": "them", "text": "Structures must be 15 feet from property lines and pre-approved by the board with county building permits. Why?"},
+          {"sender": "me", "text": "Because that luxury heated pool cabana and pergola you built in your backyard last month sits exactly 3 feet from your rear neighbor's fence."},
+          {"sender": "them", "text": "That was granted an executive variance by the board. My personal property is none of your concern."}
+        ]
+      },
+      {
+        "slide_num": 4,
+        "messages": [
+          {"sender": "me", "text": "There are no variance records in the public HOA portal. So I pulled the county GIS database and building permits office records."},
+          {"sender": "them", "text": "You did what? You have no right snooping through county records."}
+        ]
+      },
+      {
+        "slide_num": 5,
+        "messages": [
+          {"sender": "me", "text": "Public records, Brenda. Zero permits were ever filed for your $60K pool house or electrical hookup. The county code inspector is coming Thursday at 9 AM."},
+          {"sender": "them", "text": "David please call me immediately. We can dismiss your lawn fee right now if you cancel that inspection."}
+        ]
+      }
+    ],
+    "tiktok_caption": "When the HOA president fines you $450 for grass being 0.2 inches too tall so you report her unpermitted pool house... 💀 Drop a follow for daily drama 💀 #textstory #texts #hoadrama #karen #entitled #instantkarma #relatable"
+  },
+  {
+    "id": "texts_09_friend_wedding_photo_demands",
+    "title": "The $4,000 Free Wedding Photography Demands",
+    "contact": {
+      "name": "Morgan (College 'Friend')",
+      "initials": "M",
+      "avatar_bg": "#FF2D55",
+      "voice": "en-US-EmmaNeural"
+    },
+    "protagonist": {
+      "name": "Chris",
+      "voice": "en-US-AriaNeural"
+    },
+    "timestamp_header": "Tuesday 1:30 PM",
+    "cta": {
+      "badge": "DAILY DRAMA",
+      "headline": "New Wild Texts Daily at 5:00 PM CST!",
+      "subtext": "Follow @fourlights_main so you never miss a drop 💀",
+      "btn_text": "FOLLOW FOR DAILY DRAMA"
+    },
+    "slides": [
+      {
+        "slide_num": 1,
+        "messages": [
+          {"sender": "them", "text": "Omg Chris!! Long time no see! You've gotten so talented with your photography business lately! 📸👰"},
+          {"sender": "me", "text": "Hey Morgan! Thanks so much, been working really hard at it. How are things with you?"},
+          {"sender": "them", "text": "Amazing! Blake proposed! Our wedding is next month in Napa and I immediately thought of you to be our photographer!"},
+          {"sender": "me", "text": "Congrats! That's awesome. I can send over my wedding package PDF, I have one opening left that weekend."}
+        ]
+      },
+      {
+        "slide_num": 2,
+        "messages": [
+          {"sender": "them", "text": "Wait haha package? Chris, we lived in the same dorm sophomore year! I thought you'd do it as our wedding gift!"},
+          {"sender": "me", "text": "Morgan, a full wedding day is 10 hours on my feet plus 40 hours of editing and color grading. My typical gift is $100 from your registry."},
+          {"sender": "them", "text": "Well yeah but think of the exposure! Napa wine country elite will see your photos. Plus you get a free plate at dinner!"}
+        ]
+      },
+      {
+        "slide_num": 3,
+        "messages": [
+          {"sender": "me", "text": "I can't pay my camera insurance with exposure or chicken breast. But I can offer a 20% friends discount on the basic package ($2,800)."},
+          {"sender": "them", "text": "$2,800?! For clicking a button? If I'm paying you anything, I expect 1,000 photos, full 4K drone footage, all unedited RAW files, and a leather album in 48 hours."}
+        ]
+      },
+      {
+        "slide_num": 4,
+        "messages": [
+          {"sender": "me", "text": "A leather album alone costs $600 wholesale to print. 48-hour rush turnaround is an extra $1,500. The total would be $5,200."},
+          {"sender": "them", "text": "You are literally profiting off my love. Fake friends always show their true colors when money gets involved."}
+        ]
+      },
+      {
+        "slide_num": 5,
+        "messages": [
+          {"sender": "them", "text": "I'm going to post on our college alumni Facebook page and let everyone know you tried to scam a bride."},
+          {"sender": "me", "text": "Go ahead! Make sure to screenshot this text where you offered a free plate of dinner for 50 hours of labor. Good luck with disposable cameras!"}
+        ]
+      }
+    ],
+    "tiktok_caption": "When a college acquaintance demands $4,000 in free wedding photography as a 'gift' and offers a free dinner plate... 💀 Drop a follow for daily drama 💀 #textstory #texts #weddingdrama #freelance #choosingbeggars #relatable"
+  },
+  {
+    "id": "texts_10_babysitter_fridge_pantry_dock",
+    "title": "The $85 Midnight Pantry Raid Deducted Pay",
+    "contact": {
+      "name": "Heather (Neighborhood Mom)",
+      "initials": "H",
+      "avatar_bg": "#34C759",
+      "voice": "en-US-EmmaNeural"
+    },
+    "protagonist": {
+      "name": "Maya",
+      "voice": "en-US-AriaNeural"
+    },
+    "timestamp_header": "Wednesday 9:45 AM",
+    "cta": {
+      "badge": "DAILY DRAMA",
+      "headline": "New Wild Texts Daily at 5:00 PM CST!",
+      "subtext": "Follow @fourlights_main so you never miss a drop 💀",
+      "btn_text": "FOLLOW FOR DAILY DRAMA"
+    },
+    "slides": [
+      {
+        "slide_num": 1,
+        "messages": [
+          {"sender": "them", "text": "Maya, I just sent you $20 on Venmo for babysitting the twins last night."},
+          {"sender": "me", "text": "Hi Mrs. Henderson, we agreed on $15 an hour for 7 hours (6 PM to 1 AM). The total was $105, not $20."},
+          {"sender": "them", "text": "I took an itemized deduction for unauthorized groceries consumed from our organic pantry."},
+          {"sender": "me", "text": "...what unauthorized groceries? You literally told me 'help yourself to snacks' when you left."}
+        ]
+      },
+      {
+        "slide_num": 2,
+        "messages": [
+          {"sender": "them", "text": "I meant tap water and saltines. You ate two imported Greek yogurts ($14), an artisan honeycrisp apple ($6), and three slices of gourmet wood-fired pizza ($45), plus a $20 restocking surcharge."},
+          {"sender": "me", "text": "$45 for three slices of pizza?! Mrs. Henderson, I brought my own salad from home. I didn't touch your pizza or yogurt."}
+        ]
+      },
+      {
+        "slide_num": 3,
+        "messages": [
+          {"sender": "them", "text": "Don't lie to me Maya. The pizza box in the fridge was full when we left for our charity gala, and this morning only the crusts were left in the trash."},
+          {"sender": "me", "text": "Did you ask your husband about that?"},
+          {"sender": "them", "text": "Mark doesn't eat gluten or carbs on weekends. You were the only one awake downstairs."}
+        ]
+      },
+      {
+        "slide_num": 4,
+        "messages": [
+          {"sender": "me", "text": "Well, the Furbo dog camera in your kitchen was chiming all night. Since the kids were asleep, I opened the app to make sure the puppy was okay."},
+          {"sender": "them", "text": "Why would you look at our security camera footage? That is an invasion of privacy."}
+        ]
+      },
+      {
+        "slide_num": 5,
+        "messages": [
+          {"sender": "me", "text": "At 1:45 AM, after I left, Mark stumbled into the kitchen in his socks, ate all three pizza slices out of the box with his hands, and finished both yogurts. I saved the clip to my phone."},
+          {"sender": "them", "text": "I just sent the remaining $85 to your Venmo plus a $50 tip. Please delete that video immediately."}
+        ]
+      }
+    ],
+    "tiktok_caption": "When the mom docks $85 from your babysitting pay for 'stealing organic pizza' but the dog cam caught her husband at 2 AM... 💀 Drop a follow for daily drama 💀 #textstory #texts #babysitter #entitledparents #caughtoncamera #relatable"
+  },
+  {
+    "id": "texts_11_wedding_cake_cutting_ambush",
+    "title": "The $800 Venue Cake Cutting Extortion",
+    "contact": {
+      "name": "Victoria (Venue Coordinator)",
+      "initials": "V",
+      "avatar_bg": "#FF3B30",
+      "voice": "en-US-EmmaNeural"
+    },
+    "protagonist": {
+      "name": "Lauren (The Bride)",
+      "voice": "en-US-AriaNeural"
+    },
+    "timestamp_header": "Thursday 5:45 PM",
+    "cta": {
+      "badge": "DAILY DRAMA",
+      "headline": "New Wild Texts Daily at 5:00 PM CST!",
+      "subtext": "Follow @fourlights_main so you never miss a drop 💀",
+      "btn_text": "FOLLOW FOR DAILY DRAMA"
+    },
+    "slides": [
+      {
+        "slide_num": 1,
+        "messages": [
+          {"sender": "them", "text": "Lauren, quick urgent billing item before grand entrance in 30 minutes! 🥂"},
+          {"sender": "me", "text": "Victoria, I am literally putting on my veil right now. What is it?"},
+          {"sender": "them", "text": "Our banquet captain noticed your wedding cake came from an outside bakery. Under our revised venue policy, outside desserts require a $550 slicing fee and a $250 dessert fork sanitization deposit."},
+          {"sender": "me", "text": "Are you joking? $800 to cut a cake with forks we already rented from you?"}
+        ]
+      },
+      {
+        "slide_num": 2,
+        "messages": [
+          {"sender": "them", "text": "It's standard protocol to protect our catering staff's liability. We need a credit card authorization right now or staff cannot serve the cake."},
+          {"sender": "me", "text": "We signed our venue contract eight months ago with Mr. Sterling, the owner. Paragraph 12 specifically says 'Client permitted outside bakery of choice with zero corkage or cake fees.'"}
+        ]
+      },
+      {
+        "slide_num": 3,
+        "messages": [
+          {"sender": "them", "text": "Mr. Sterling retired to Boca last month. I am the new general manager, and my new operating rules supersede older verbal agreements."},
+          {"sender": "me", "text": "It's not a verbal agreement, it's a signed legal contract initialed on page 4."}
+        ]
+      },
+      {
+        "slide_num": 4,
+        "messages": [
+          {"sender": "them", "text": "Either swipe the card or the cake stays in the walk-in cooler all night. You have 10 minutes to decide before guests enter."},
+          {"sender": "me", "text": "Victoria, look out your office window into the hallway."}
+        ]
+      },
+      {
+        "slide_num": 5,
+        "messages": [
+          {"sender": "me", "text": "I called Mr. Sterling directly on FaceTime. He's on speakerphone right next to my father, who happens to be his personal tax attorney. Mr. Sterling says pack your personal desk items by 9 PM."},
+          {"sender": "them", "text": "Lauren please don't do this, it was just a misunderstanding about policy, I'll serve the cake myself right now."}
+        ]
+      }
+    ],
+    "tiktok_caption": "When the wedding venue coordinator tries to extort $800 in cake cutting fees 30 mins before reception... 💀 Drop a follow for daily drama 💀 #textstory #texts #weddingdrama #venueproblems #bridezilla #instantkarma #relatable"
+  },
+  {
+    "id": "texts_12_boss_vacation_laptop_emergency",
+    "title": "The Toxic Boss Midnight Vacation Slide Emergency",
+    "contact": {
+      "name": "Greg (Senior VP)",
+      "initials": "G",
+      "avatar_bg": "#5856D6",
+      "voice": "en-US-GuyNeural"
+    },
+    "protagonist": {
+      "name": "Alex",
+      "voice": "en-US-ChristopherNeural"
+    },
+    "timestamp_header": "Friday 11:42 PM",
+    "cta": {
+      "badge": "PART 2 UPDATE",
+      "headline": "Part 2 Drops Tomorrow at 5:00 PM CST!",
+      "subtext": "Follow @fourlights_main for the Monday HR board meeting fallout 💀",
+      "btn_text": "FOLLOW FOR PART 2"
+    },
+    "slides": [
+      {
+        "slide_num": 1,
+        "messages": [
+          {"sender": "them", "text": "Alex, I need you on your laptop right now. Board deck for Monday needs 40 slides completely rewritten before 8 AM tomorrow."},
+          {"sender": "me", "text": "Greg, it is midnight on Friday. I am on pre-approved PTO for the next two weeks."},
+          {"sender": "them", "text": "PTO is a privilege, not a guarantee. We are a high-performance culture. If you don't log into Slack in 15 minutes, consider this your voluntary resignation."}
+        ]
+      },
+      {
+        "slide_num": 2,
+        "messages": [
+          {"sender": "me", "text": "My PTO was submitted 6 months ago, signed off by you in Workday, and my out-of-office autoreply has been on since 5 PM."},
+          {"sender": "them", "text": "I don't care about HR forms. Leaders step up when emergencies happen. You either build these slides or you're fired for abandonment of duties."}
+        ]
+      },
+      {
+        "slide_num": 3,
+        "messages": [
+          {"sender": "me", "text": "Greg, I am physically unable to open my work laptop."},
+          {"sender": "them", "text": "Don't play games with me. You have Wi-Fi at your apartment. Open your laptop or your security badge will be deactivated by morning."}
+        ]
+      },
+      {
+        "slide_num": 4,
+        "messages": [
+          {"sender": "me", "text": "I'm not at my apartment. I'm on Flight BA284 at 36,000 feet over the Atlantic heading to London."},
+          {"sender": "them", "text": "Then pay for the $20 in-flight Wi-Fi and get to work on your tray table!"}
+        ]
+      },
+      {
+        "slide_num": 5,
+        "messages": [
+          {"sender": "me", "text": "Funny story Greg. The Chief People Officer, Sarah Jenkins, is sitting across the aisle from me in 4D on the same flight. I just showed her this message thread."},
+          {"sender": "them", "text": "...Sarah is on your flight?"},
+          {"sender": "me", "text": "Yes. She asked me to forward your texts to executive compliance. Enjoy working on the 40 slides yourself this weekend!"}
+        ]
+      }
+    ],
+    "tiktok_caption": "When your toxic boss threatens to fire you at midnight for not working on PTO, but the HR Chief is on your flight... 💀 Follow for Part 2 tomorrow at 5 PM! #textstory #texts #workplacedrama #toxicboss #corporate #instantkarma #relatable"
+  },
+  {
+    "id": "texts_13_first_class_luggage_squatter",
+    "title": "The First-Class Overhead Bin Luggage Squatter",
+    "contact": {
+      "name": "Unknown Number (Seat 29B)",
+      "initials": "U",
+      "avatar_bg": "#8E8E93",
+      "voice": "en-US-GuyNeural"
+    },
+    "protagonist": {
+      "name": "Marcus (Seat 2B)",
+      "voice": "en-US-ChristopherNeural"
+    },
+    "timestamp_header": "Saturday 4:20 PM",
+    "cta": {
+      "badge": "DAILY DRAMA",
+      "headline": "New Wild Texts Daily at 5:00 PM CST!",
+      "subtext": "Follow @fourlights_main so you never miss a drop 💀",
+      "btn_text": "FOLLOW FOR DAILY DRAMA"
+    },
+    "slides": [
+      {
+        "slide_num": 1,
+        "messages": [
+          {"sender": "them", "text": "Hey man, you're the guy in 2B with the gray suit right? Why did you touch my bags in the overhead bin?!"},
+          {"sender": "me", "text": "Who is this and how did you get my number?"},
+          {"sender": "them", "text": "I saw your luggage tag when you were messing with my stuff. You shoved my shopping bags to the side so your rollaboard could fit. You have zero respect."}
+        ]
+      },
+      {
+        "slide_num": 2,
+        "messages": [
+          {"sender": "me", "text": "Your seat is 29B in the back of economy. You shoved four giant duty-free shopping bags and a winter parka across the entire Row 2 First Class bin."},
+          {"sender": "them", "text": "First come first served bro. Overhead bins are shared airline property. You don't own the airplane just because you're in first class."}
+        ]
+      },
+      {
+        "slide_num": 3,
+        "messages": [
+          {"sender": "me", "text": "Bin 2 is reserved for passengers in Row 2. When I boarded, there was zero room for the bag I paid a premium ticket to bring aboard."},
+          {"sender": "them", "text": "Well you should have boarded during priority zone 1 then. Move my bags back to the center or I'm pressing the call button and reporting assault on my belongings."}
+        ]
+      },
+      {
+        "slide_num": 4,
+        "messages": [
+          {"sender": "me", "text": "Go ahead and press the call button. The flight purser is already standing right here watching me text you."},
+          {"sender": "them", "text": "Tell her a rude passenger is touching other people's luggage."}
+        ]
+      },
+      {
+        "slide_num": 5,
+        "messages": [
+          {"sender": "me", "text": "She actually just pulled all four of your oversized shopping bags. Since you snuck past gate agents with 3 carry-ons over the limit, she's gate-checking them for $180 in excess baggage fees at the jet bridge right now."},
+          {"sender": "them", "text": "WAIT NO MY LAPTOP AND COLOGNE ARE IN THOSE BAGS DON'T GATE CHECK THEM!"}
+        ]
+      }
+    ],
+    "tiktok_caption": "When an economy passenger hogs the First Class overhead bins and threatens to call the flight attendant... 💀 Drop a follow for daily drama 💀 #textstory #texts #airplanedrama #firstclass #instantkarma #relatable"
+  }
+]

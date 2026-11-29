@@ -1,0 +1,100 @@
+{
+  "id": "story_74",
+  "title": "The Roommate's Cast Iron Dishwasher Disaster",
+  "cover_title": "THE ROOMMATE'S CAST IRON DISHWASHER DISASTER",
+  "hook": "Texts from the roommate who ran my great-grandmother's 1930s Wagner Ware cast iron skillet through the heavy dishwasher cycle",
+  "contact_name": " Kyle (Roommate)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/cast_iron_dishwasher_disaster_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_roommates_cast_iron_dishwasher_disaster.mp4",
+  "style_prompt": "punchy 2000s pop-punk, distorted rhythm guitars, snarky male vocals, high energy drums, 146 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Bro did a huge kitchen reset! Cleaned that crusty black heavy metal pan on your stove for you!",
+      "anchors": [
+        "bro",
+        "did",
+        "a",
+        "huge",
+        "kitchen"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Kyle tell me you did not put my great-grandmother's ninety-year-old vintage seasoned cast iron pan in the dishwasher?!",
+      "anchors": [
+        "kyle",
+        "tell",
+        "me",
+        "you",
+        "did"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It was covered in baked-on black gunk man. Ran it on the heavy pots and pans cycle with double Cascade soap pods!",
+      "anchors": [
+        "it",
+        "was",
+        "covered",
+        "in",
+        "baked-on"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "That 'black gunk' was nine decades of flawless polymerized culinary seasoning! It is completely orange with rust!",
+      "anchors": [
+        "that",
+        "black",
+        "gunk",
+        "was",
+        "nine"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The rust just means the metal is breathing. You can scrape it with steel wool and it'll look brand new.",
+      "anchors": [
+        "the",
+        "rust",
+        "just",
+        "means",
+        "the"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You stripped a family heirloom that cooked Sunday dinners during the Great Depression down to raw corroded iron!",
+      "anchors": [
+        "you",
+        "stripped",
+        "a",
+        "family",
+        "heirloom"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I spent forty minutes scrubbing kitchen counters and this is the appreciation I get? Unbelievable.",
+      "anchors": [
+        "i",
+        "spent",
+        "forty",
+        "minutes",
+        "scrubbing"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Next time your limited edition designer sneakers get muddy I'll make sure to run them on heavy sanitize cycle Kyle :)",
+      "anchors": [
+        "next",
+        "time",
+        "your",
+        "limited",
+        "edition"
+      ]
+    }
+  ]
+}

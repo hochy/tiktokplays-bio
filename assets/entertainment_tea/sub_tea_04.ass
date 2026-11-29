@@ -1,0 +1,81 @@
+[Script Info]
+Title: Christopher Nolan's Secret 2026 IMAX Thriller
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TeaViral,Liberation Sans,68,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,580,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.34,TeaViral,,0,0,0,,CHRISTOPHER NOLAN IS
+Dialogue: 0,0:00:01.34,0:00:02.57,TeaViral,,0,0,0,,OFFICIALLY ASSEMBLING THE
+Dialogue: 0,0:00:02.57,0:00:03.81,TeaViral,,0,0,0,,MOST STACKED ENSEMBLE
+Dialogue: 0,0:00:03.81,0:00:05.05,TeaViral,,0,0,0,,CAST IN MODERN
+Dialogue: 0,0:00:05.05,0:00:06.28,TeaViral,,0,0,0,,CINEMA HISTORY FOR
+Dialogue: 0,0:00:06.28,0:00:07.52,TeaViral,,0,0,0,,HIS NEXT TOP-SECRET
+Dialogue: 0,0:00:07.52,0:00:08.76,TeaViral,,0,0,0,,2026 IMAX EPIC,
+Dialogue: 0,0:00:08.76,0:00:09.99,TeaViral,,0,0,0,,AND HOLLYWOOD IS
+Dialogue: 0,0:00:09.99,0:00:11.23,TeaViral,,0,0,0,,COMPLETELY LOSING ITS
+Dialogue: 0,0:00:11.23,0:00:12.47,TeaViral,,0,0,0,,MIND.
+Dialogue: 0,0:00:12.42,0:00:13.73,TeaViral,,0,0,0,,AFTER OPPENHEIMER SWEPT
+Dialogue: 0,0:00:13.73,0:00:15.04,TeaViral,,0,0,0,,THE OSCARS AND
+Dialogue: 0,0:00:15.04,0:00:16.35,TeaViral,,0,0,0,,CROSSED NEARLY ONE
+Dialogue: 0,0:00:16.35,0:00:17.66,TeaViral,,0,0,0,,BILLION DOLLARS, UNIVERSAL
+Dialogue: 0,0:00:17.66,0:00:18.97,TeaViral,,0,0,0,,GAVE NOLAN A
+Dialogue: 0,0:00:18.97,0:00:20.28,TeaViral,,0,0,0,,BLANK CHECK AND
+Dialogue: 0,0:00:20.28,0:00:21.59,TeaViral,,0,0,0,,ABSOLUTE CREATIVE FREEDOM.
+Dialogue: 0,0:00:21.59,0:00:22.71,TeaViral,,0,0,0,,MATT DAMON WAS
+Dialogue: 0,0:00:22.71,0:00:23.83,TeaViral,,0,0,0,,THE FIRST TO
+Dialogue: 0,0:00:23.83,0:00:24.95,TeaViral,,0,0,0,,SIGN ON, FOLLOWED
+Dialogue: 0,0:00:24.95,0:00:26.07,TeaViral,,0,0,0,,IMMEDIATELY BY TOM
+Dialogue: 0,0:00:26.07,0:00:27.19,TeaViral,,0,0,0,,HOLLAND AND ZENDAYA,
+Dialogue: 0,0:00:27.19,0:00:28.30,TeaViral,,0,0,0,,MARKING THE FIRST
+Dialogue: 0,0:00:28.30,0:00:29.42,TeaViral,,0,0,0,,TIME THE REAL-LIFE
+Dialogue: 0,0:00:29.42,0:00:30.54,TeaViral,,0,0,0,,POWER COUPLE WILL
+Dialogue: 0,0:00:30.54,0:00:31.66,TeaViral,,0,0,0,,CO-STAR OUTSIDE THE
+Dialogue: 0,0:00:31.66,0:00:32.78,TeaViral,,0,0,0,,SPIDER-MAN UNIVERSE.
+Dialogue: 0,0:00:32.78,0:00:34.26,TeaViral,,0,0,0,,THEN, NOLAN ADDED
+Dialogue: 0,0:00:34.26,0:00:35.75,TeaViral,,0,0,0,,OSCAR-WINNER ANNE HATHAWAY
+Dialogue: 0,0:00:35.75,0:00:37.23,TeaViral,,0,0,0,,FOR THEIR THIRD
+Dialogue: 0,0:00:37.23,0:00:38.71,TeaViral,,0,0,0,,COLLABORATION TOGETHER, ALONGSIDE
+Dialogue: 0,0:00:38.71,0:00:40.19,TeaViral,,0,0,0,,LUPITA NYONG'O AND
+Dialogue: 0,0:00:40.19,0:00:41.68,TeaViral,,0,0,0,,ROBERT PATTINSON.
+Dialogue: 0,0:00:41.68,0:00:42.56,TeaViral,,0,0,0,,WHAT MAKES THIS
+Dialogue: 0,0:00:42.56,0:00:43.45,TeaViral,,0,0,0,,PROJECT INSANE IS
+Dialogue: 0,0:00:43.45,0:00:44.34,TeaViral,,0,0,0,,THAT NONE OF
+Dialogue: 0,0:00:44.34,0:00:45.23,TeaViral,,0,0,0,,THE ACTORS WERE
+Dialogue: 0,0:00:45.23,0:00:46.11,TeaViral,,0,0,0,,EVEN ALLOWED TO
+Dialogue: 0,0:00:46.11,0:00:47.00,TeaViral,,0,0,0,,READ THE FULL
+Dialogue: 0,0:00:47.00,0:00:47.89,TeaViral,,0,0,0,,SCRIPT BEFORE SIGNING
+Dialogue: 0,0:00:47.89,0:00:48.77,TeaViral,,0,0,0,,THEIR CONTRACTS.
+Dialogue: 0,0:00:48.77,0:00:49.95,TeaViral,,0,0,0,,INSTEAD, NOLAN HAD
+Dialogue: 0,0:00:49.95,0:00:51.13,TeaViral,,0,0,0,,THEM FLY PRIVATELY
+Dialogue: 0,0:00:51.13,0:00:52.31,TeaViral,,0,0,0,,TO HIS HOME
+Dialogue: 0,0:00:52.31,0:00:53.48,TeaViral,,0,0,0,,OFFICE IN LOS
+Dialogue: 0,0:00:53.48,0:00:54.66,TeaViral,,0,0,0,,ANGELES JUST TO
+Dialogue: 0,0:00:54.66,0:00:55.84,TeaViral,,0,0,0,,READ A SINGLE
+Dialogue: 0,0:00:55.84,0:00:57.02,TeaViral,,0,0,0,,REDACTED COPY UNDER
+Dialogue: 0,0:00:57.02,0:00:58.19,TeaViral,,0,0,0,,TWENTY-FOUR-HOUR SECURITY SURVEILLANCE.
+Dialogue: 0,0:00:58.19,0:00:59.37,TeaViral,,0,0,0,,RUMORS CLAIM THE
+Dialogue: 0,0:00:59.37,0:01:00.54,TeaViral,,0,0,0,,PLOT RANGES FROM
+Dialogue: 0,0:01:00.54,0:01:01.71,TeaViral,,0,0,0,,A VINTAGE 1920S
+Dialogue: 0,0:01:01.71,0:01:02.88,TeaViral,,0,0,0,,VAMPIRE THRILLER TO
+Dialogue: 0,0:01:02.88,0:01:04.05,TeaViral,,0,0,0,,AN ELITE HELICOPTER
+Dialogue: 0,0:01:04.05,0:01:05.23,TeaViral,,0,0,0,,ESPIONAGE SQUAD, BUT
+Dialogue: 0,0:01:05.23,0:01:06.40,TeaViral,,0,0,0,,NOLAN IS KEEPING
+Dialogue: 0,0:01:06.40,0:01:07.57,TeaViral,,0,0,0,,THE MYSTERY SEALED
+Dialogue: 0,0:01:07.57,0:01:08.74,TeaViral,,0,0,0,,TIGHT UNTIL JULY
+Dialogue: 0,0:01:08.74,0:01:09.92,TeaViral,,0,0,0,,2026.
+Dialogue: 0,0:01:09.92,0:01:10.73,TeaViral,,0,0,0,,WHO ARE YOU
+Dialogue: 0,0:01:10.73,0:01:11.55,TeaViral,,0,0,0,,MOST EXCITED TO
+Dialogue: 0,0:01:11.55,0:01:12.36,TeaViral,,0,0,0,,SEE IN NOLAN'S
+Dialogue: 0,0:01:12.36,0:01:13.18,TeaViral,,0,0,0,,NEW MASTERPIECE?
+Dialogue: 0,0:01:13.18,0:01:13.92,TeaViral,,0,0,0,,DROP YOUR THEORIES
+Dialogue: 0,0:01:13.92,0:01:14.65,TeaViral,,0,0,0,,IN THE COMMENTS
+Dialogue: 0,0:01:14.65,0:01:15.39,TeaViral,,0,0,0,,BELOW.

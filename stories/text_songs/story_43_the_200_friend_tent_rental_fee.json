@@ -1,0 +1,78 @@
+{
+  "id": "story_43",
+  "title": "The $200 Friend Tent Rental Fee",
+  "cover_title": "THE $200 FRIEND TENT RENTAL FEE",
+  "hook": "Texts from my buddy charging me $200 'tent depreciation fee' on our camping trip",
+  "contact_name": " Brad (Camp Leader)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/camping_tent_rental_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_200_friend_tent_rental_fee.mp4",
+  "style_prompt": "upbeat bouncy pop-punk, loud acoustic intro to electric burst, hilarious lyrics, driving hook, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Sent the Venmo for the camping trip bro! $215 total for your gear allocation.",
+      "anchors": [
+        "sent",
+        "venmo",
+        "camping",
+        "total",
+        "allocation"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Brad I brought my own food, firewood, and beer! What is this $200 line item for?!",
+      "anchors": [
+        "brad",
+        "food",
+        "firewood",
+        "two",
+        "item"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You slept in my 4-person Coleman tent for two nights. That's $100 per night equipment wear and tear.",
+      "anchors": [
+        "slept",
+        "coleman",
+        "nights",
+        "hundred",
+        "equipment"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You bought that tent at Walmart for eighty bucks in 2019! You want two hundred dollars for nylon?!",
+      "anchors": [
+        "bought",
+        "walmart",
+        "eighty",
+        "hundred",
+        "nylon"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Glamping resorts charge $300 a night man. I gave you the friends and family rate.",
+      "anchors": [
+        "glamping",
+        "charge",
+        "three",
+        "friends",
+        "rate"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "A muddy tarp in the rain isn't a resort Brad! Delete the request before I bill you for the firewood :)",
+      "anchors": [
+        "muddy",
+        "tarp",
+        "resort",
+        "delete",
+        "firewood"
+      ]
+    }
+  ]
+}

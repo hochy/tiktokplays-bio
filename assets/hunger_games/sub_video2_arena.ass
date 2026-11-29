@@ -1,0 +1,82 @@
+[Script Info]
+Title: The Deadliest Arena in Panem History: The 50th Quarter Quell
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTokViral,Liberation Sans,66,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,620,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.24,TikTokViral,,0,0,0,,THE CAPITOL DESIGNED
+Dialogue: 0,0:00:01.24,0:00:02.38,TikTokViral,,0,0,0,,THE SECOND QUARTER
+Dialogue: 0,0:00:02.38,0:00:03.51,TikTokViral,,0,0,0,,QUELL ARENA TO
+Dialogue: 0,0:00:03.51,0:00:04.65,TikTokViral,,0,0,0,,LOOK LIKE PARADISE.
+Dialogue: 0,0:00:04.60,0:00:05.69,TikTokViral,,0,0,0,,BUT IN REALITY,
+Dialogue: 0,0:00:05.69,0:00:06.78,TikTokViral,,0,0,0,,IT WAS THE
+Dialogue: 0,0:00:06.78,0:00:07.86,TikTokViral,,0,0,0,,MOST SINISTER PSYCHOLOGICAL
+Dialogue: 0,0:00:07.86,0:00:08.95,TikTokViral,,0,0,0,,SLAUGHTERHOUSE IN PANEM
+Dialogue: 0,0:00:08.95,0:00:10.04,TikTokViral,,0,0,0,,HISTORY.
+Dialogue: 0,0:00:10.04,0:00:11.34,TikTokViral,,0,0,0,,FOR THE 50TH
+Dialogue: 0,0:00:11.34,0:00:12.65,TikTokViral,,0,0,0,,HUNGER GAMES, 48
+Dialogue: 0,0:00:12.65,0:00:13.96,TikTokViral,,0,0,0,,TRIBUTES WERE SENT
+Dialogue: 0,0:00:13.96,0:00:15.27,TikTokViral,,0,0,0,,INTO A BREATHTAKING
+Dialogue: 0,0:00:15.27,0:00:16.58,TikTokViral,,0,0,0,,VALLEY WITH SNOW-CAPPED
+Dialogue: 0,0:00:16.58,0:00:17.89,TikTokViral,,0,0,0,,MOUNTAINS, CRYSTAL-CLEAR STREAMS,
+Dialogue: 0,0:00:17.89,0:00:19.19,TikTokViral,,0,0,0,,AND ROLLING MEADOWS.
+Dialogue: 0,0:00:19.19,0:00:20.32,TikTokViral,,0,0,0,,BUT THE MOMENT
+Dialogue: 0,0:00:20.32,0:00:21.45,TikTokViral,,0,0,0,,THE GONG SOUNDED,
+Dialogue: 0,0:00:21.45,0:00:22.58,TikTokViral,,0,0,0,,THE TRIBUTES REALIZED
+Dialogue: 0,0:00:22.58,0:00:23.71,TikTokViral,,0,0,0,,THE SICK TRICK.
+Dialogue: 0,0:00:23.71,0:00:25.11,TikTokViral,,0,0,0,,THE SWEET-SMELLING FLOWERS
+Dialogue: 0,0:00:25.11,0:00:26.50,TikTokViral,,0,0,0,,WERE LACED WITH
+Dialogue: 0,0:00:26.50,0:00:27.90,TikTokViral,,0,0,0,,PARALYTIC NERVE GAS.
+Dialogue: 0,0:00:27.90,0:00:28.93,TikTokViral,,0,0,0,,THE CRYSTAL-CLEAR RIVERS
+Dialogue: 0,0:00:28.93,0:00:29.97,TikTokViral,,0,0,0,,WERE LIQUID ALKALI
+Dialogue: 0,0:00:29.97,0:00:31.01,TikTokViral,,0,0,0,,THAT BURNED THROUGH
+Dialogue: 0,0:00:31.01,0:00:32.05,TikTokViral,,0,0,0,,HUMAN FLESH IN
+Dialogue: 0,0:00:32.05,0:00:33.09,TikTokViral,,0,0,0,,SECONDS.
+Dialogue: 0,0:00:33.09,0:00:34.21,TikTokViral,,0,0,0,,GOLDEN BUTTERFLY SWARMS
+Dialogue: 0,0:00:34.21,0:00:35.33,TikTokViral,,0,0,0,,ATTACKED WITH FLESH-EATING
+Dialogue: 0,0:00:35.33,0:00:36.46,TikTokViral,,0,0,0,,STINGERS, AND CARNIVOROUS
+Dialogue: 0,0:00:36.46,0:00:37.58,TikTokViral,,0,0,0,,SQUIRRELS RIPPED TRIBUTES
+Dialogue: 0,0:00:37.58,0:00:38.70,TikTokViral,,0,0,0,,APART BEFORE THEY
+Dialogue: 0,0:00:38.70,0:00:39.83,TikTokViral,,0,0,0,,COULD EVEN DRAW
+Dialogue: 0,0:00:39.83,0:00:40.95,TikTokViral,,0,0,0,,A WEAPON.
+Dialogue: 0,0:00:40.95,0:00:41.98,TikTokViral,,0,0,0,,WITHIN THE FIRST
+Dialogue: 0,0:00:41.98,0:00:43.02,TikTokViral,,0,0,0,,48 HOURS, OVER
+Dialogue: 0,0:00:43.02,0:00:44.06,TikTokViral,,0,0,0,,HALF THE TRIBUTES
+Dialogue: 0,0:00:44.06,0:00:45.09,TikTokViral,,0,0,0,,WERE DEAD, WITHOUT
+Dialogue: 0,0:00:45.09,0:00:46.13,TikTokViral,,0,0,0,,EVER SEEING ANOTHER
+Dialogue: 0,0:00:46.13,0:00:47.16,TikTokViral,,0,0,0,,PLAYER.
+Dialogue: 0,0:00:47.16,0:00:48.64,TikTokViral,,0,0,0,,THE ARENA ITSELF
+Dialogue: 0,0:00:48.64,0:00:50.12,TikTokViral,,0,0,0,,WAS EXECUTING THEM.
+Dialogue: 0,0:00:50.12,0:00:51.04,TikTokViral,,0,0,0,,AND IN THE
+Dialogue: 0,0:00:51.04,0:00:51.97,TikTokViral,,0,0,0,,CENTER OF IT
+Dialogue: 0,0:00:51.97,0:00:52.89,TikTokViral,,0,0,0,,ALL WAS A
+Dialogue: 0,0:00:52.89,0:00:53.82,TikTokViral,,0,0,0,,TOWERING ACTIVE VOLCANO,
+Dialogue: 0,0:00:53.82,0:00:54.74,TikTokViral,,0,0,0,,RAINING SUFFOCATING ASH
+Dialogue: 0,0:00:54.74,0:00:55.67,TikTokViral,,0,0,0,,AND POISONOUS FUMES
+Dialogue: 0,0:00:55.67,0:00:56.59,TikTokViral,,0,0,0,,THAT FORCED THE
+Dialogue: 0,0:00:56.59,0:00:57.51,TikTokViral,,0,0,0,,SURVIVING TRIBUTES INTO
+Dialogue: 0,0:00:57.51,0:00:58.44,TikTokViral,,0,0,0,,A DEADLY PERIMETER
+Dialogue: 0,0:00:58.44,0:00:59.36,TikTokViral,,0,0,0,,RING.
+Dialogue: 0,0:00:59.36,0:01:00.40,TikTokViral,,0,0,0,,SUZANNE COLLINS CRAFTED
+Dialogue: 0,0:01:00.40,0:01:01.43,TikTokViral,,0,0,0,,THE 50TH GAMES
+Dialogue: 0,0:01:01.43,0:01:02.47,TikTokViral,,0,0,0,,TO PROVE ONE
+Dialogue: 0,0:01:02.47,0:01:03.50,TikTokViral,,0,0,0,,TERRIFYING CAPITOL RULE:
+Dialogue: 0,0:01:03.50,0:01:04.54,TikTokViral,,0,0,0,,THE MORE BEAUTIFUL
+Dialogue: 0,0:01:04.54,0:01:05.57,TikTokViral,,0,0,0,,THE ILLUSION, THE
+Dialogue: 0,0:01:05.57,0:01:06.61,TikTokViral,,0,0,0,,MORE LETHAL THE
+Dialogue: 0,0:01:06.61,0:01:07.64,TikTokViral,,0,0,0,,TRAP.
+Dialogue: 0,0:01:07.64,0:01:08.49,TikTokViral,,0,0,0,,THIS IS WHY
+Dialogue: 0,0:01:08.49,0:01:09.34,TikTokViral,,0,0,0,,SUNRISE ON THE
+Dialogue: 0,0:01:09.34,0:01:10.19,TikTokViral,,0,0,0,,REAPING IS GOING
+Dialogue: 0,0:01:10.19,0:01:11.03,TikTokViral,,0,0,0,,TO BE THE
+Dialogue: 0,0:01:11.03,0:01:11.88,TikTokViral,,0,0,0,,MOST INTENSE HUNGER
+Dialogue: 0,0:01:11.88,0:01:12.73,TikTokViral,,0,0,0,,GAMES MOVIE YET.

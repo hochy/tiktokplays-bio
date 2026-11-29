@@ -1,0 +1,78 @@
+{
+  "id": "story_34",
+  "title": "The Bachelorette $4,000 Invoice",
+  "cover_title": "THE BACHELORETTE $4,000 INVOICE",
+  "hook": "Texts from the maid of honor demanding $4,200 each for a mandatory 5-day bachelorette trip to Tulum",
+  "contact_name": " Ashley (MOH)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/bachelorette_invoice_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_bachelorette_4000_invoice.mp4",
+  "style_prompt": "epic 2000s girl-rock / pop-punk duet, female and female vocals, dramatic bridal explosion, anthemic guitars, 134 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey girls! Finalizing the Tulum bachelorette itinerary! Total per bridesmaid is $4,200 due tonight!",
+      "anchors": [
+        "tulum",
+        "bachelorette",
+        "bridesmaid",
+        "forty-two",
+        "tonight"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Ashley what?! The group chat voted on a $600 weekend beach house in Galveston!",
+      "anchors": [
+        "ashley",
+        "group",
+        "six",
+        "hundred",
+        "galveston"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Brittany deserves a spiritual luxury jungle immersion! That includes our daily matcha shaman and yacht photoshoot.",
+      "anchors": [
+        "spiritual",
+        "jungle",
+        "matcha",
+        "shaman",
+        "yacht"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Four grand is literally two months of rent for me! I cannot afford a private catamaran!",
+      "anchors": [
+        "four",
+        "grand",
+        "months",
+        "rent",
+        "catamaran"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "If you don't come you're proving you don't value Brittany's lifelong sisterhood. We have mandatory linen outfits.",
+      "anchors": [
+        "proving",
+        "sisterhood",
+        "mandatory",
+        "linen",
+        "outfits"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Consider my sisterhood subscription expired. Best of luck with the Tulum yacht photoshoot Ashley :)",
+      "anchors": [
+        "sisterhood",
+        "subscription",
+        "expired",
+        "tulum",
+        "ashley"
+      ]
+    }
+  ]
+}

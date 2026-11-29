@@ -1,0 +1,43 @@
+{
+  "id": "story_80",
+  "title": "The Marketplace Free Delivery To The 4th Floor Walkup",
+  "day": 30,
+  "hour": "19",
+  "min": "00",
+  "style": "fast catchy pop-punk, driving four-on-the-floor beat, energetic female vocals, 150 BPM, immediate vocals no intro",
+  "hook_sub": "When A Facebook Buyer Demands Free 4th-Floor Couch Carrying",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "I bought your oak dresser on Marketplace. When are you delivering it to my 4th floor walkup apartment?"
+    },
+    {
+      "sender": "me",
+      "text": "The listing clearly says 'Local Pickup Only. Bring your own truck and two strong people'!"
+    },
+    {
+      "sender": "them",
+      "text": "I drive a Toyota Prius and have acute lumbar spine tenderness. Sellers provide full curbside transport."
+    },
+    {
+      "sender": "me",
+      "text": "I sold you a solid three-hundred-pound solid oak antique bureau for thirty-five dollars!"
+    },
+    {
+      "sender": "them",
+      "text": "If you don't carry it up four flights of stairs by tonight I will report your profile for fraud."
+    },
+    {
+      "sender": "me",
+      "text": "You haven't even paid me the thirty-five dollars yet! You just sent an offer message!"
+    },
+    {
+      "sender": "them",
+      "text": "Verbal agreement in digital messenger constitutes a binding delivery contract. I expect it by six."
+    },
+    {
+      "sender": "me",
+      "text": "Listing just marked sold to a nice couple with a Ford F-150. Enjoy your Prius ride home :)"
+    }
+  ]
+}

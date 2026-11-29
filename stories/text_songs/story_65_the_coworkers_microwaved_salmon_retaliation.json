@@ -1,0 +1,100 @@
+{
+  "id": "story_65",
+  "title": "The Coworker's Microwaved Salmon Retaliation",
+  "cover_title": "THE COWORKER'S MICROWAVED SALMON RETALIATION",
+  "hook": "Texts from the cubicle coworker who microwaved leftover Atlantic salmon for six minutes at 9 AM",
+  "contact_name": " Derek (Sales Desk)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/microwaved_salmon_crime_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_coworkers_microwaved_salmon_retaliation.mp4",
+  "style_prompt": "energetic 2000s pop-punk, crunchy rhythm guitars, punchy dynamic bass, snarky male vocals, 145 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Someone ripped the breakroom microwave plug out of the drywall. Did you sabotage my breakfast?",
+      "anchors": [
+        "someone",
+        "ripped",
+        "the",
+        "breakroom",
+        "microwave"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Derek the entire fourth floor smells like a decaying fishing trawler baked in low-tide sun!",
+      "anchors": [
+        "derek",
+        "the",
+        "entire",
+        "fourth",
+        "floor"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Wild Alaskan sockeye salmon has essential omega-3 fatty acids for sales calls. I need brain fuel.",
+      "anchors": [
+        "wild",
+        "alaskan",
+        "sockeye",
+        "salmon",
+        "has"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You put it on power level ten for six full minutes with no paper towel cover! It exploded on the roof of the unit!",
+      "anchors": [
+        "you",
+        "put",
+        "it",
+        "on",
+        "power"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Fish skin requires sustained radiant heat to achieve optimal crispy texture in a microwave.",
+      "anchors": [
+        "fish",
+        "skin",
+        "requires",
+        "sustained",
+        "radiant"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The vice president canceled a fifteen-million-dollar investor meeting because the conference room smells like hot brine!",
+      "anchors": [
+        "the",
+        "vice",
+        "president",
+        "canceled",
+        "a"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Dietary shaming violates workplace wellness standards. I am reporting this breakroom hostility to HR.",
+      "anchors": [
+        "dietary",
+        "shaming",
+        "violates",
+        "workplace",
+        "wellness"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "HR already checked the security camera. Enjoy cleaning burnt fish grease with Lysol wipes for the rest of the day Derek :)",
+      "anchors": [
+        "hr",
+        "already",
+        "checked",
+        "the",
+        "security"
+      ]
+    }
+  ]
+}

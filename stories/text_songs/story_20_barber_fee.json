@@ -1,0 +1,79 @@
+{
+  "id": "barber_fee",
+  "title": "The Barber No-Show Fee",
+  "hook": "Texts from the barber who showed up 40 minutes late to my appointment and charged my card a cancellation fee when I left",
+  "contact_name": " Marco (Barber)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/barber_fee_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_barber_cancellation_fee.mp4",
+  "style_prompt": "punchy 2000s rap-rock pop-punk duet, male and male vocals, fast snappy argument, crunchy power chords, 132 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Just charged your card on file a $65 no-show penalty. You were not in chair 3 when I unlocked the shop.",
+      "anchors": [
+        "charged",
+        "sixty-five",
+        "penalty",
+        "chair",
+        "unlocked"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I had a 2 PM appointment! I sat on your curb until 2:40 PM while you were getting iced coffee across the street!",
+      "anchors": [
+        "appointment",
+        "forty",
+        "curb",
+        "coffee",
+        "street"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Artists operate on creative flow! Sitting in waiting chairs builds client respect for the craft!",
+      "anchors": [
+        "artists",
+        "creative",
+        "waiting",
+        "respect",
+        "craft"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I waited forty minutes and had to leave for my brother's wedding rehearsal! You abandoned your own shop!",
+      "anchors": [
+        "waited",
+        "wedding",
+        "rehearsal",
+        "abandoned",
+        "shop"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Time reserved on Booksy is non-refundable client inventory! Dispute the fee and get blacklisted citywide!",
+      "anchors": [
+        "booksy",
+        "inventory",
+        "dispute",
+        "blacklisted",
+        "citywide"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Called Chase bank, got a full fraudulent charge refund, and booked with Sal across town. Enjoy your iced coffee Marco :)",
+      "anchors": [
+        "chase",
+        "fraudulent",
+        "refund",
+        "sal",
+        "coffee",
+        "marco"
+      ]
+    }
+  ],
+  "cover_title": "THE BARBER NO-SHOW FEE"
+}

@@ -1,0 +1,100 @@
+{
+  "id": "story_61",
+  "title": "The Carpool Gas Money 6-Month Backcharge",
+  "cover_title": "THE CARPOOL GAS MONEY 6-MONTH BACKCHARGE",
+  "hook": "Texts from the coworker I drove to work for six months who sent ME a bill for tire wear",
+  "contact_name": " Marcus (Carpool Freeloader)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/carpool_backcharge_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_carpool_gas_money_6_month_backcharge.mp4",
+  "style_prompt": "upbeat female-fronted 2000s pop-punk, punchy drum beats, energetic clean guitars, sarcastic delivery, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey sent you an invoice for our shared commuting partnership over the last two quarters.",
+      "anchors": [
+        "hey",
+        "sent",
+        "you",
+        "an",
+        "invoice"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Marcus... I picked you up at your front door every morning at 7:30 AM in MY car for six months!",
+      "anchors": [
+        "marcus",
+        "i",
+        "picked",
+        "you",
+        "up"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Your Honda Civic has stiff suspension. Commuting forty miles a day in the passenger seat caused me chronic back strain.",
+      "anchors": [
+        "your",
+        "honda",
+        "civic",
+        "has",
+        "stiff"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You never paid a single cent for gas, bridge tolls, or car washes! Not one dollar!",
+      "anchors": [
+        "you",
+        "never",
+        "paid",
+        "a",
+        "single"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I provided morning conversation and navigation alerts. The invoice covers three ergonomic chiropractic visits ($360).",
+      "anchors": [
+        "i",
+        "provided",
+        "morning",
+        "conversation",
+        "and"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You slept with your mouth open with noise-canceling headphones the entire highway drive!",
+      "anchors": [
+        "you",
+        "slept",
+        "with",
+        "your",
+        "mouth"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay by Friday or I'm bringing this to the HR department's alternative dispute resolution committee.",
+      "anchors": [
+        "pay",
+        "by",
+        "friday",
+        "or",
+        "i'm"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Take the city bus on Monday morning Marcus. Route 42 leaves the transit center at 6:15 AM sharp :)",
+      "anchors": [
+        "take",
+        "the",
+        "city",
+        "bus",
+        "on"
+      ]
+    }
+  ]
+}

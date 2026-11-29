@@ -1,0 +1,100 @@
+{
+  "id": "story_64",
+  "title": "The $120 Wedding Cash Bar Venmo Audit",
+  "cover_title": "THE $120 WEDDING CASH BAR VENMO AUDIT",
+  "hook": "Texts from the bride who invoiced wedding guests $120 on Venmo for 'artisanal drink ice cubes'",
+  "contact_name": " Brittany (Bride)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/wedding_cash_bar_audit_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_120_wedding_cash_bar_venmo_audit.mp4",
+  "style_prompt": "upbeat female-fronted 2000s pop-punk, punchy drum beats, energetic clean guitars, sarcastic delivery, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey sent you a Venmo request for $120! Please settle before Sunday so our honeymoon budget balances!",
+      "anchors": [
+        "hey",
+        "sent",
+        "you",
+        "a",
+        "venmo"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Brittany your wedding invitation literally said 'Open Bar Hosted by the Bride and Groom'?!",
+      "anchors": [
+        "brittany",
+        "your",
+        "wedding",
+        "invitation",
+        "literally"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Open bar meant standard lukewarm tap water and ginger ale. You had three gin and tonics with clear craft ice.",
+      "anchors": [
+        "open",
+        "bar",
+        "meant",
+        "standard",
+        "lukewarm"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Forty dollars a drink for basic well gin in a plastic cup at a suburban banquet hall?!",
+      "anchors": [
+        "forty",
+        "dollars",
+        "a",
+        "drink",
+        "for"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The venue charged thirty dollars per bucket for crystal directional-freeze spheres. Guests who consumed craft ice must cover expenses.",
+      "anchors": [
+        "the",
+        "venue",
+        "charged",
+        "thirty",
+        "dollars"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I gave you and Tyler a three-hundred-dollar Le Creuset Dutch oven off your gift registry!",
+      "anchors": [
+        "i",
+        "gave",
+        "you",
+        "and",
+        "tyler"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Registry gifts are blessings of love. Bar beverage invoices are contractual catering pass-through fees.",
+      "anchors": [
+        "registry",
+        "gifts",
+        "are",
+        "blessings",
+        "of"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Venmo request declined. Sending Tyler the Amazon gift receipt so he knows his wife bills wedding guests for frozen tap water :)",
+      "anchors": [
+        "venmo",
+        "request",
+        "declined",
+        "sending",
+        "tyler"
+      ]
+    }
+  ]
+}

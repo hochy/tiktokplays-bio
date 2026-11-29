@@ -1,0 +1,41 @@
+{
+  "id": "dinner_bill",
+  "title": "The Even Split Dinner Bill",
+  "hook": "Texts from the friend who ordered two dry-aged steaks and three cocktails then asked to 'split the bill evenly'",
+  "contact_name": " Brad (Finance)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/dinner_bill_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_even_split_dinner_bill.mp4",
+  "style_prompt": "2000s dramatic pop-punk duet, male and female vocals, catchy emotional chorus, driving drums and electric guitar, 130 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Great dinner tonight guys! Total was $380 with tip. Let's do an easy 4-way split, that's $95 each! Please send quick :)",
+      "anchors": ["immaculate", "total", "three", "four-way", "ninety-five"]
+    },
+    {
+      "sender": "me",
+      "text": "Wait $95 for what?! I had a cup of tap water and a $12 side salad",
+      "anchors": ["what", "water", "twelve", "salad"]
+    },
+    {
+      "sender": "them",
+      "text": "Don't be cheap, splitting evenly is standard etiquette. When successful adults break bread we don't nickel-and-dime the debt.",
+      "anchors": ["cheap", "etiquette", "successful", "adults", "nickel"]
+    },
+    {
+      "sender": "me",
+      "text": "You ordered 2 dry-aged ribeyes, 4 smoked bourbon cocktails, and boxed up a lobster tail to take home in a bag!",
+      "anchors": ["ribeyes", "cocktails", "lobster", "tail", "take", "home"]
+    },
+    {
+      "sender": "them",
+      "text": "Well I let you eat 2 rolls from the bread basket. You have to factor in the tableside ambiance & the valet parking fee.",
+      "anchors": ["bread", "basket", "factor", "valet", "parking"]
+    },
+    {
+      "sender": "me",
+      "text": "I just sent you $14.20. Go buy a finance calculator Brad. Never invite me again :) 👍",
+      "anchors": ["sent", "fourteen", "calculator", "brad", "invite", "smiley"]
+    }
+  ]
+}

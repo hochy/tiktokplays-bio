@@ -1,0 +1,100 @@
+{
+  "id": "story_67",
+  "title": "The Gym Bro's 6-Machine Circuit Lockout",
+  "cover_title": "THE GYM BRO'S 6-MACHINE CIRCUIT LOCKOUT",
+  "hook": "Texts from the gym influencer who claimed six weight machines at 5 PM using sweat towels and water bottles",
+  "contact_name": " Chad (Gym Influencer)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/gym_circuit_lockout_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_gym_bros_6_machine_circuit_lockout.mp4",
+  "style_prompt": "heavy driving 2000s skate-punk, aggressive bassline, energetic drums, male vocals, 152 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Yo did you just move my shaker cup off the seated cable row machine?!",
+      "anchors": [
+        "yo",
+        "did",
+        "you",
+        "just",
+        "move"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You have six different machines claimed across the weight room during peak five PM rush hour!",
+      "anchors": [
+        "you",
+        "have",
+        "six",
+        "different",
+        "machines"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I'm running a high-intensity non-stop hypertrophy super-set circuit for my TikTok fitness channel bro.",
+      "anchors": [
+        "i'm",
+        "running",
+        "a",
+        "high-intensity",
+        "non-stop"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "There are twenty people waiting in line to do back exercises while you film thirty-second mirror selfies!",
+      "anchors": [
+        "there",
+        "are",
+        "twenty",
+        "people",
+        "waiting"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "If my heart rate drops below one-forty between sets my entire metabolic conditioning window collapses.",
+      "anchors": [
+        "if",
+        "my",
+        "heart",
+        "rate",
+        "drops"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You were sitting on the hamstring curl bench talking on speakerphone for twenty-two minutes!",
+      "anchors": [
+        "you",
+        "were",
+        "sitting",
+        "on",
+        "the"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I was negotiating a brand sponsorship deal with an energy drink company. Do not touch my equipment.",
+      "anchors": [
+        "i",
+        "was",
+        "negotiating",
+        "a",
+        "brand"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Gym front desk staff just revoked your tripod filming pass and confiscated your six sweat towels Chad :)",
+      "anchors": [
+        "gym",
+        "front",
+        "desk",
+        "staff",
+        "just"
+      ]
+    }
+  ]
+}

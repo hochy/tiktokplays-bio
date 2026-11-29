@@ -1,0 +1,100 @@
+{
+  "id": "story_75",
+  "title": "The Babysitter's 10-Item DoorDash Prime Rib Invoice",
+  "cover_title": "THE BABYSITTER'S 10-ITEM DOORDASH PRIME RIB INVOICE",
+  "hook": "Texts from the teenage babysitter who ordered $180 of DoorDash gourmet prime rib on our credit card while our kids slept",
+  "contact_name": " Chloe (Babysitter)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/babysitter_doordash_invoice_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_babysitters_10_item_doordash_prime_rib_invoice.mp4",
+  "style_prompt": "upbeat female-fronted 2000s pop-punk, punchy drum beats, energetic clean guitars, sarcastic delivery, 142 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Kids were asleep by eight! Total for tonight is fifty dollars babysitting plus the dinner reimbursement!",
+      "anchors": [
+        "kids",
+        "were",
+        "asleep",
+        "by",
+        "eight"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Chloe why did our Chase bank card just get billed $184.50 from a five-star downtown steakhouse?!",
+      "anchors": [
+        "chloe",
+        "why",
+        "did",
+        "our",
+        "chase"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You told me before you left for your anniversary dinner to 'feel free to order dinner on DoorDash'.",
+      "anchors": [
+        "you",
+        "told",
+        "me",
+        "before",
+        "you"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "We meant a sixteen-dollar cheese pizza, not prime rib sliders, garlic butter lobster mac, and molten lava cakes!",
+      "anchors": [
+        "we",
+        "meant",
+        "a",
+        "sixteen-dollar",
+        "cheese"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You didn't specify an expenditure cap. Growing high school track athletes need clean red meat protein.",
+      "anchors": [
+        "you",
+        "didn't",
+        "specify",
+        "an",
+        "expenditure"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You also ordered two forty-dollar filet mignon meals to-go and gave the delivery courier a forty-dollar tip!",
+      "anchors": [
+        "you",
+        "also",
+        "ordered",
+        "two",
+        "forty-dollar"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The extra meals were for my meal prep lunch tomorrow at school. Hospitality etiquette includes caregiver nutrition.",
+      "anchors": [
+        "the",
+        "extra",
+        "meals",
+        "were",
+        "for"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your fifty-dollar babysitting payout is forfeited and your mother already sent us the remaining balance Chloe :)",
+      "anchors": [
+        "your",
+        "fifty-dollar",
+        "babysitting",
+        "payout",
+        "is"
+      ]
+    }
+  ]
+}

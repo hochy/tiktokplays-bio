@@ -1,0 +1,78 @@
+{
+  "id": "story_36",
+  "title": "The $650 Bridesmaid Hair Tax",
+  "cover_title": "THE $650 BRIDESMAID HAIR TAX",
+  "hook": "Texts from the bride demanding $650 for her celebrity stylist because photos are a team sport",
+  "contact_name": " Madison (Bridezilla)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/bridesmaid_hair_tax_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_650_bridesmaid_hair_tax.mp4",
+  "style_prompt": "dramatic 2000s female-fronted pop-punk, high-energy bouncy guitars, sassy bratty delivery, anthemic chorus, 138 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey girls sent the Venmo requests for wedding day glam! $650 per person due today!",
+      "anchors": [
+        "girls",
+        "venmo",
+        "wedding",
+        "six",
+        "today"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Madison what?! We specifically agreed everyone is doing their own hair and makeup!",
+      "anchors": [
+        "madison",
+        "agreed",
+        "everyone",
+        "hair",
+        "makeup"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My celebrity bridal stylist requires a minimum package or she won't fly out from Miami.",
+      "anchors": [
+        "celebrity",
+        "stylist",
+        "minimum",
+        "package",
+        "miami"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I already spent seven hundred on the dress! I am not paying for your personal glam team!",
+      "anchors": [
+        "spent",
+        "seven",
+        "dress",
+        "paying",
+        "personal"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "If you show up with DIY curls you're deliberately sabotaging my lifelong aesthetic.",
+      "anchors": [
+        "show",
+        "curls",
+        "deliberately",
+        "sabotaging",
+        "aesthetic"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Keep the deposit Madison! Have fun walking down the aisle with four less bridesmaids :)",
+      "anchors": [
+        "deposit",
+        "walking",
+        "aisle",
+        "four",
+        "bridesmaids"
+      ]
+    }
+  ]
+}

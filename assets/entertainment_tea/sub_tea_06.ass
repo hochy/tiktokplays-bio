@@ -1,0 +1,78 @@
+[Script Info]
+Title: The Cutthroat 2026 Best Actor Oscar Showdown
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TeaViral,Liberation Sans,68,&H0000FFFF,&H00000000,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,8,4,2,40,40,580,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:01.04,TeaViral,,0,0,0,,THE 2026 AWARDS
+Dialogue: 0,0:00:01.04,0:00:01.98,TeaViral,,0,0,0,,SEASON IS SHAPING
+Dialogue: 0,0:00:01.98,0:00:02.92,TeaViral,,0,0,0,,UP TO BE
+Dialogue: 0,0:00:02.92,0:00:03.86,TeaViral,,0,0,0,,THE MOST VICIOUS
+Dialogue: 0,0:00:03.86,0:00:04.81,TeaViral,,0,0,0,,AND UNPREDICTABLE BEST
+Dialogue: 0,0:00:04.81,0:00:05.75,TeaViral,,0,0,0,,ACTOR OSCAR SHOWDOWN
+Dialogue: 0,0:00:05.75,0:00:06.69,TeaViral,,0,0,0,,WE HAVE SEEN
+Dialogue: 0,0:00:06.69,0:00:07.63,TeaViral,,0,0,0,,IN OVER TWO
+Dialogue: 0,0:00:07.63,0:00:08.57,TeaViral,,0,0,0,,DECADES.
+Dialogue: 0,0:00:08.52,0:00:09.54,TeaViral,,0,0,0,,LEADING THE FRONTRUNNER
+Dialogue: 0,0:00:09.54,0:00:10.56,TeaViral,,0,0,0,,PACK IS TIMOTHÉE
+Dialogue: 0,0:00:10.56,0:00:11.58,TeaViral,,0,0,0,,CHALAMET AS BOB
+Dialogue: 0,0:00:11.58,0:00:12.60,TeaViral,,0,0,0,,DYLAN IN A
+Dialogue: 0,0:00:12.60,0:00:13.62,TeaViral,,0,0,0,,COMPLETE UNKNOWN.
+Dialogue: 0,0:00:13.62,0:00:14.68,TeaViral,,0,0,0,,TIMOTHÉE SPENT FIVE
+Dialogue: 0,0:00:14.68,0:00:15.75,TeaViral,,0,0,0,,YEARS TRAINING HIS
+Dialogue: 0,0:00:15.75,0:00:16.82,TeaViral,,0,0,0,,VOICE AND PERFORMED
+Dialogue: 0,0:00:16.82,0:00:17.88,TeaViral,,0,0,0,,EVERY SINGLE FOLK
+Dialogue: 0,0:00:17.88,0:00:18.95,TeaViral,,0,0,0,,SONG LIVE ON
+Dialogue: 0,0:00:18.95,0:00:20.02,TeaViral,,0,0,0,,SET WITHOUT LIP-SYNCING,
+Dialogue: 0,0:00:20.02,0:00:21.09,TeaViral,,0,0,0,,GIVING THE ACADEMY
+Dialogue: 0,0:00:21.09,0:00:22.15,TeaViral,,0,0,0,,THE EXACT KIND
+Dialogue: 0,0:00:22.15,0:00:23.22,TeaViral,,0,0,0,,OF MUSICAL TRANSFORMATION
+Dialogue: 0,0:00:23.22,0:00:24.29,TeaViral,,0,0,0,,THEY LOVE TO
+Dialogue: 0,0:00:24.29,0:00:25.35,TeaViral,,0,0,0,,REWARD.
+Dialogue: 0,0:00:25.35,0:00:26.48,TeaViral,,0,0,0,,RIGHT BEHIND HIM
+Dialogue: 0,0:00:26.48,0:00:27.61,TeaViral,,0,0,0,,IS PAUL MESCAL,
+Dialogue: 0,0:00:27.61,0:00:28.74,TeaViral,,0,0,0,,WHO BULKED UP
+Dialogue: 0,0:00:28.74,0:00:29.87,TeaViral,,0,0,0,,TWENTY POUNDS OF
+Dialogue: 0,0:00:29.87,0:00:31.00,TeaViral,,0,0,0,,MUSCLE TO DELIVER
+Dialogue: 0,0:00:31.00,0:00:32.12,TeaViral,,0,0,0,,A FIERCE, EMOTIONALLY
+Dialogue: 0,0:00:32.12,0:00:33.25,TeaViral,,0,0,0,,GUT-WRENCHING PERFORMANCE IN
+Dialogue: 0,0:00:33.25,0:00:34.38,TeaViral,,0,0,0,,RIDLEY SCOTT'S GLADIATOR
+Dialogue: 0,0:00:34.38,0:00:35.51,TeaViral,,0,0,0,,II.
+Dialogue: 0,0:00:35.51,0:00:36.80,TeaViral,,0,0,0,,MEANWHILE, FESTIVAL CRITICS
+Dialogue: 0,0:00:36.80,0:00:38.08,TeaViral,,0,0,0,,ARE RAVING ABOUT
+Dialogue: 0,0:00:38.08,0:00:39.37,TeaViral,,0,0,0,,ADRIEN BRODY IN
+Dialogue: 0,0:00:39.37,0:00:40.65,TeaViral,,0,0,0,,THE MONUMENTAL THREE-AND-A-HALF-HOUR
+Dialogue: 0,0:00:40.65,0:00:41.94,TeaViral,,0,0,0,,IMMIGRANT DRAMA THE
+Dialogue: 0,0:00:41.94,0:00:43.22,TeaViral,,0,0,0,,BRUTALIST, CALLING IT
+Dialogue: 0,0:00:43.22,0:00:44.51,TeaViral,,0,0,0,,THE DEFINING PERFORMANCE
+Dialogue: 0,0:00:44.51,0:00:45.79,TeaViral,,0,0,0,,OF HIS CAREER
+Dialogue: 0,0:00:45.79,0:00:47.08,TeaViral,,0,0,0,,SINCE THE PIANIST.
+Dialogue: 0,0:00:47.08,0:00:48.17,TeaViral,,0,0,0,,AND NEVER COUNT
+Dialogue: 0,0:00:48.17,0:00:49.26,TeaViral,,0,0,0,,OUT COLMAN DOMINGO,
+Dialogue: 0,0:00:49.26,0:00:50.36,TeaViral,,0,0,0,,WHOSE RAW, HEARTBREAKING
+Dialogue: 0,0:00:50.36,0:00:51.45,TeaViral,,0,0,0,,WORK IN PRISON
+Dialogue: 0,0:00:51.45,0:00:52.54,TeaViral,,0,0,0,,THEATER DRAMA SING
+Dialogue: 0,0:00:52.54,0:00:53.64,TeaViral,,0,0,0,,SING HAS HOLLYWOOD
+Dialogue: 0,0:00:53.64,0:00:54.73,TeaViral,,0,0,0,,INSIDERS FIGHTING FOR
+Dialogue: 0,0:00:54.73,0:00:55.82,TeaViral,,0,0,0,,HIS HISTORIC OSCAR
+Dialogue: 0,0:00:55.82,0:00:56.92,TeaViral,,0,0,0,,WIN.
+Dialogue: 0,0:00:56.92,0:00:58.60,TeaViral,,0,0,0,,WITH FOUR GENERATIONAL
+Dialogue: 0,0:00:58.60,0:01:00.29,TeaViral,,0,0,0,,ACTORS GIVING CAREER-BEST
+Dialogue: 0,0:01:00.29,0:01:01.98,TeaViral,,0,0,0,,PERFORMANCES, ACADEMY VOTERS
+Dialogue: 0,0:01:01.98,0:01:03.67,TeaViral,,0,0,0,,ARE COMPLETELY DIVIDED.
+Dialogue: 0,0:01:03.67,0:01:04.81,TeaViral,,0,0,0,,WHO GETS YOUR
+Dialogue: 0,0:01:04.81,0:01:05.95,TeaViral,,0,0,0,,VOTE FOR BEST
+Dialogue: 0,0:01:05.95,0:01:07.10,TeaViral,,0,0,0,,ACTOR: TIMOTHÉE CHALAMET,
+Dialogue: 0,0:01:07.10,0:01:08.24,TeaViral,,0,0,0,,PAUL MESCAL, OR
+Dialogue: 0,0:01:08.24,0:01:09.38,TeaViral,,0,0,0,,ADRIEN BRODY?
+Dialogue: 0,0:01:09.38,0:01:10.25,TeaViral,,0,0,0,,DROP YOUR PICK
+Dialogue: 0,0:01:10.25,0:01:11.12,TeaViral,,0,0,0,,IN THE COMMENTS.

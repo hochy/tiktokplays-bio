@@ -1,0 +1,78 @@
+{
+  "id": "story_38",
+  "title": "The Borrowed Lawnmower Engine",
+  "cover_title": "THE BORROWED LAWNMOWER ENGINE",
+  "hook": "Texts from my neighbor after putting diesel into my lawnmower and asking me to pay for disposal",
+  "contact_name": " Gary (Next Door)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/borrowed_lawnmower_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_borrowed_lawnmower_engine.mp4",
+  "style_prompt": "heavy gritty Midwestern 2000s pop-punk / garage rock, loud distorted guitars, raspy angry male vocals, 136 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey neighbor bringing your Honda mower back. She started smoking pretty hard on the back acre.",
+      "anchors": [
+        "neighbor",
+        "bringing",
+        "mower",
+        "smoking",
+        "acre"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Smoking hard?! That mower was brand new! What did you put in the gas tank Gary?!",
+      "anchors": [
+        "smoking",
+        "mower",
+        "brand",
+        "tank",
+        "gary"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Filled her up with the yellow can from my shed. Figure fuel is fuel she should run fine.",
+      "anchors": [
+        "filled",
+        "yellow",
+        "shed",
+        "fuel",
+        "fine"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The yellow can is DIESEL Gary! You poured commercial diesel into a small gas engine!",
+      "anchors": [
+        "yellow",
+        "diesel",
+        "gary",
+        "engine",
+        "poured"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Well the engine seized so I left it in your driveway. Charge me twenty bucks for scrap metal.",
+      "anchors": [
+        "engine",
+        "seized",
+        "driveway",
+        "twenty",
+        "scrap"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You owe me six hundred dollars Gary or small claims court is cutting your grass next week :)",
+      "anchors": [
+        "owe",
+        "six",
+        "claims",
+        "cutting",
+        "grass"
+      ]
+    }
+  ]
+}

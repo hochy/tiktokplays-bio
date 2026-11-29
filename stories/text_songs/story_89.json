@@ -1,0 +1,43 @@
+{
+  "id": "story_89",
+  "title": "The Carpool Gas Money 6-Month Retroactive Audit",
+  "day": 5,
+  "hour": "12",
+  "min": "00",
+  "style": "driving 2000s skate-punk, aggressive bassline, energetic male vocals, 152 BPM, immediate vocals no intro",
+  "hook_sub": "When A Coworker Bills You For 6 Months Of Free Carpools",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Calculated our carpool mileage for the last six months. Sent a Venmo request for $340."
+    },
+    {
+      "sender": "me",
+      "text": "Dave we drive each other's cars alternating every single week?! We take turns driving!"
+    },
+    {
+      "sender": "them",
+      "text": "My Ford Explorer gets fourteen miles per gallon while your Civic gets thirty-five. My fuel cost was higher."
+    },
+    {
+      "sender": "me",
+      "text": "You chose to drive an eight-cylinder full-size SUV into downtown rush hour traffic Dave!"
+    },
+    {
+      "sender": "them",
+      "text": "Fuel equity dictates equalizing petroleum dollar burn rates across all vehicle platform participants."
+    },
+    {
+      "sender": "me",
+      "text": "You also insisted on driving sixty miles an hour in third gear with the air conditioning on full blast!"
+    },
+    {
+      "sender": "them",
+      "text": "Pay the three-forty or I will decline to provide automotive transport starting Monday morning."
+    },
+    {
+      "sender": "me",
+      "text": "I already bought my light rail train pass Dave. Enjoy burning forty dollars in gas alone on Monday :)"
+    }
+  ]
+}

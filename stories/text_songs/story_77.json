@@ -1,0 +1,43 @@
+{
+  "id": "story_77",
+  "title": "The Borrowed Snowblower Empty Gas Tank Heist",
+  "day": 29,
+  "hour": "12",
+  "min": "00",
+  "style": "driving 2000s skate punk, crunchy power chords, punchy bassline, male vocals, fast 152 BPM, immediate vocals no intro",
+  "hook_sub": "When Gary Returns Your 2-Stage Snowblower Bone Dry",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Put your snowblower back in your detached garage. Left the garage door unlocked."
+    },
+    {
+      "sender": "me",
+      "text": "Gary you cleared five driveways on our cul-de-sac and brought it back with an empty gas tank?!"
+    },
+    {
+      "sender": "them",
+      "text": "Small equipment sharing is neighborly community goodwill. Gasoline evaporates in sub-zero air."
+    },
+    {
+      "sender": "me",
+      "text": "Five gallons of ninety-three octane ethanol-free does not evaporate in forty-five minutes Gary!"
+    },
+    {
+      "sender": "them",
+      "text": "I replaced the fuel with premium carburetor stabilizer additive. You should be reimbursing me."
+    },
+    {
+      "sender": "me",
+      "text": "You put windshield wiper fluid in my 4-stroke Briggs and Stratton engine Gary!"
+    },
+    {
+      "sender": "them",
+      "text": "It keeps the fuel lines from icing over. Stop screaming over minor winter maintenance."
+    },
+    {
+      "sender": "me",
+      "text": "Small claims court summons is arriving Tuesday with the two-hundred-dollar mechanic flush receipt :)"
+    }
+  ]
+}

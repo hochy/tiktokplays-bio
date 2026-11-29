@@ -1,0 +1,20 @@
+{
+  "version": "1.0.0",
+  "tiktok": {
+    "uploadUrl": "https://www.tiktok.com/tiktokstudio/upload?from=upload",
+    "accountInfoEndpoint": "/passport/web/account/info/",
+    "fileInput": "input[type=\"file\"]",
+    "captionEditor": ".public-DraftEditor-content",
+    "scheduleRadio": "input[value=\"schedule\"]",
+    "discardButtonText": "Discard",
+    "scheduleButtonText": "Schedule",
+    "postButtonText": "Post"
+  },
+  "youtube": {
+    "studioUrl": "https://studio.youtube.com",
+    "createButton": "#create-icon",
+    "uploadVideoItem": "#text-item-0",
+    "fileInput": "input[type=\"file\"]",
+    "titleInput": "#textbox"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "potluck_cleanup",
+  "title": "The Potluck Host Itemization",
+  "hook": "Texts from the neighborhood potluck host who sent a $45 invoice because I brought store-bought cookies",
+  "contact_name": " Karen (Potluck)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/potluck_cleanup_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_potluck_host_itemization.mp4",
+  "style_prompt": "sarcastic 2000s pop-rock duet, female and female vocals, dramatic petty suburban dispute, bright rhythm guitar, 130 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Sent a $45 Venmo request for your potluck deficit. Please settle before our next block association meeting.",
+      "anchors": [
+        "forty-five",
+        "potluck",
+        "deficit",
+        "settle",
+        "association"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Potluck deficit?! It was a free neighborhood block party! I brought two dozen chocolate chip cookies!",
+      "anchors": [
+        "potluck",
+        "neighborhood",
+        "dozen",
+        "chocolate",
+        "cookies"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "They were generic grocery store cookies in plastic packaging! Rule 4 states all dishes must be homemade artisanal!",
+      "anchors": [
+        "generic",
+        "grocery",
+        "plastic",
+        "homemade",
+        "artisanal"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your husband brought three bags of plain Lay's potato chips and ate five pulled pork sandwiches!",
+      "anchors": [
+        "husband",
+        "potato",
+        "chips",
+        "pulled",
+        "sandwiches"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My husband provided the folding tables and backyard ambiance! Your cookies caused paper plate waste.",
+      "anchors": [
+        "tables",
+        "backyard",
+        "ambiance",
+        "paper",
+        "waste"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Declining your Venmo. Next year I am hosting my own BBQ and inviting everyone except you Karen :)",
+      "anchors": [
+        "declining",
+        "venmo",
+        "hosting",
+        "bbq",
+        "except",
+        "karen"
+      ]
+    }
+  ],
+  "cover_title": "THE POTLUCK HOST ITEMIZATION"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "story_37",
+  "title": "The 12-Cent Butter Invoice",
+  "cover_title": "THE 12-CENT BUTTER INVOICE",
+  "hook": "Texts from my roommate billing me $0.12 for three pats of Kerrygold butter on an itemized PDF",
+  "contact_name": " Chad (Roommate)",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/butter_invoice_01.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/the_12_cent_butter_invoice.mp4",
+  "style_prompt": "nerdy comedic 2000s skate-punk, fast tempos, witty snarky male vocals, punchy bassline, 148 BPM, immediate vocals no intro",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Just emailed you the October Shared Household Consumables Audit please remit by Friday.",
+      "anchors": [
+        "emailed",
+        "shared",
+        "consumables",
+        "audit",
+        "friday"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Chad you billed me twelve cents for Kerrygold butter and eight cents for paper towels?!",
+      "anchors": [
+        "chad",
+        "twelve",
+        "butter",
+        "eight",
+        "towels"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You made two slices of sourdough on Tuesday. I weighed the remaining stick with a digital scale.",
+      "anchors": [
+        "slices",
+        "sourdough",
+        "tuesday",
+        "weighed",
+        "digital"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You drank half a bottle of my bourbon last weekend and left empty pizza boxes on the rug!",
+      "anchors": [
+        "drank",
+        "bourbon",
+        "weekend",
+        "pizza",
+        "boxes"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Hospitality exemptions apply on game days. The butter wasn't pre-authorized in the fridge charter.",
+      "anchors": [
+        "hospitality",
+        "game",
+        "butter",
+        "pre-authorized",
+        "charter"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I left twenty cents taped to the butter dish Chad. Keep the change you accountant weirdo :)",
+      "anchors": [
+        "twenty",
+        "cents",
+        "dish",
+        "change",
+        "weirdo"
+      ]
+    }
+  ]
+}
