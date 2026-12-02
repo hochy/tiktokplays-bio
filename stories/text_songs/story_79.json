@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Assessed a $450 fine to your tenant portal for un-cleared snow on front sidewalk."
+      "text": "Assessed a $450 fine to your tenant portal for un-cleared snow on front sidewalk.",
+      "anchors": [
+        "assessed",
+        "fine",
+        "your",
+        "tenant",
+        "portal",
+        "cleared"
+      ]
     },
     {
       "sender": "me",
-      "text": "It has been snowing for twenty minutes and I am literally sitting at my office desk downtown!"
+      "text": "It has been snowing for twenty minutes and I am literally sitting at my office desk downtown!",
+      "anchors": [
+        "been",
+        "snowing",
+        "twenty",
+        "minutes",
+        "literally",
+        "sitting"
+      ]
     },
     {
       "sender": "them",
-      "text": "Municipal ordinance mandates pedestrian walkways remain clear of frozen precipitation at all times."
+      "text": "Municipal ordinance mandates pedestrian walkways remain clear of frozen precipitation at all times.",
+      "anchors": [
+        "municipal",
+        "ordinance",
+        "mandates",
+        "pedestrian",
+        "walkways",
+        "remain"
+      ]
     },
     {
       "sender": "me",
-      "text": "City code gives residents twenty-four hours after the blizzard stops falling to shovel walkways!"
+      "text": "City code gives residents twenty-four hours after the blizzard stops falling to shovel walkways!",
+      "anchors": [
+        "city",
+        "code",
+        "gives",
+        "residents",
+        "twenty",
+        "four"
+      ]
     },
     {
       "sender": "them",
-      "text": "Our lease addendum paragraph 4B supersedes municipal grace periods. Snow must be shoveled dynamically."
+      "text": "Our lease addendum paragraph 4B supersedes municipal grace periods. Snow must be shoveled dynamically.",
+      "anchors": [
+        "lease",
+        "addendum",
+        "paragraph",
+        "supersedes",
+        "municipal",
+        "grace"
+      ]
     },
     {
       "sender": "me",
-      "text": "You want me to hire a psychic to shovel snowflakes before they hit the concrete sidewalk?!"
+      "text": "You want me to hire a psychic to shovel snowflakes before they hit the concrete sidewalk?!",
+      "anchors": [
+        "want",
+        "hire",
+        "psychic",
+        "shovel",
+        "snowflakes",
+        "before"
+      ]
     },
     {
       "sender": "them",
-      "text": "Pay the four-fifty or late penalties accrue at fifty dollars per hour until cleared."
+      "text": "Pay the four-fifty or late penalties accrue at fifty dollars per hour until cleared.",
+      "anchors": [
+        "four",
+        "fifty",
+        "late",
+        "penalties",
+        "accrue",
+        "fifty"
+      ]
     },
     {
       "sender": "me",
-      "text": "City tenant advocacy board just flagged your illegal fee. Enjoy the mandatory housing audit :)"
+      "text": "City tenant advocacy board just flagged your illegal fee. Enjoy the mandatory housing audit :)",
+      "anchors": [
+        "city",
+        "tenant",
+        "advocacy",
+        "board",
+        "just",
+        "flagged"
+      ]
     }
-  ]
+  ],
+  "hook": "When The Landlord Fines You For Snow Falling During Working Hours",
+  "cover_title": "THE LANDLORD'S $450 SNOW SHOVEL SIDEWALK PENALTY",
+  "contact_name": "Drama Contact",
+  "style_prompt": "aggressive 2000s pop punk, gritty guitars, driving drums, snarky male vocals, 148 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_79_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_79_video.mp4"
 }

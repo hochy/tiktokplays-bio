@@ -1,0 +1,59 @@
+{
+  "title": "The Mandatory Morning Commute Podcast Summary Policy",
+  "tiktok_caption": "This VP tried to force everyone to listen to the CEO's podcast off the clock and write essays about it. One employee replied-all with federal labor law and ended his whole week. Drop a follow for daily drama at 3 PM #workplacedrama #corporatelife #corporateemails #laborlaws #toxicboss",
+  "slides": [
+    {
+      "category": "WORKPLACE DRAMA \u2022 OFF-THE-CLOCK",
+      "slide_num": "1 / 3",
+      "initials": "BV",
+      "avatar_bg1": "#FF3B30",
+      "avatar_bg2": "#FF9500",
+      "sender_name": "Brad Vance (VP of Operations)",
+      "timestamp": "Wednesday at 8:42 AM",
+      "recipient": "All Staff <staff@vanguardcorp.com>",
+      "cc": "None",
+      "subject": "MANDATORY: Weekly Commute Podcast & Written Reflections",
+      "body": "Team,\n\nEffective immediately, all employees must listen to our CEO's weekly 45-minute leadership podcast during their morning commute.\n\nEvery Wednesday by 9:00 AM, submit a 200-word reflection to your manager proving you absorbed the episode. Failure to submit will result in a formal culture-alignment write-up.\n\nGreat teams invest in growth before clocking in. Please do not log this time on your timesheets, as commuting is personal time.\n\nBest,\nBrad",
+      "swipe_text": "SWIPE TO SEE THE REPLY-ALL RECEIPTS",
+      "voice": "en-US-GuyNeural",
+      "speech_text": "A VP of Operations just sent this Wednesday morning email to the entire company. Team, effective immediately, all employees must listen to our CEO's weekly 45-minute leadership podcast during their morning commute. Every Wednesday by 9 AM, submit a 200-word reflection to your manager proving you absorbed the episode. Failure to submit will result in a formal culture-alignment write-up. Great teams invest in growth before clocking in. Please do not log this time on your timesheets, as commuting is personal time. Best, Brad."
+    },
+    {
+      "category": "WORKPLACE DRAMA \u2022 REPLY ALL",
+      "slide_num": "2 / 3",
+      "initials": "ML",
+      "avatar_bg1": "#007AFF",
+      "avatar_bg2": "#5856D6",
+      "sender_name": "Maya Lin (Senior Payroll Analyst)",
+      "timestamp": "Wednesday at 9:18 AM",
+      "recipient": "Brad Vance <bvance@vanguardcorp.com>; All Staff <staff@vanguardcorp.com>",
+      "cc": "HR Compliance <hr@vanguardcorp.com>; Legal <legal@vanguardcorp.com>; David Mercer <dmercer@vanguardcorp.com>",
+      "subject": "Re: MANDATORY: Weekly Commute Podcast & Written Reflections",
+      "body": "Hi Brad,\n\nAdding HR, Legal, and David for clarity.\n\nUnder the Fair Labor Standards Act, mandatory work-related audio and written assignments are compensable work time\u2014even during a commute. Directing non-exempt staff not to log required tasks is wage theft.\n\nAdditionally, at minute 1:12 of David's podcast, he explicitly states listening is completely optional.\n\nShould we submit back-pay forms for this morning's commute, or is this policy rescinded?\n\nRegards,\nMaya",
+      "swipe_text": "SWIPE TO SEE THE CEO STEP IN",
+      "voice": "en-US-AriaNeural",
+      "speech_text": "Thirty-six minutes later, a senior payroll analyst replied-all and copied HR, Legal, and the CEO. Hi Brad, adding HR, Legal, and David for clarity. Under the Fair Labor Standards Act, mandatory work-related audio and written assignments are compensable work time, even during a commute. Directing non-exempt staff not to log required tasks is wage theft. Additionally, at minute 1:12 of David's podcast, he explicitly states listening is completely optional. Should we submit back-pay forms for this morning's commute, or is this policy rescinded? Regards, Maya."
+    },
+    {
+      "category": "WORKPLACE DRAMA \u2022 EXECUTIVE INTERVENTION",
+      "slide_num": "3 / 3",
+      "initials": "DM",
+      "avatar_bg1": "#34C759",
+      "avatar_bg2": "#30B0C7",
+      "sender_name": "David Mercer (CEO)",
+      "timestamp": "Wednesday at 11:05 AM",
+      "recipient": "All Staff <staff@vanguardcorp.com>",
+      "cc": "HR Compliance <hr@vanguardcorp.com>; Legal <legal@vanguardcorp.com>",
+      "subject": "Re: MANDATORY: Weekly Commute Podcast & Written Reflections",
+      "body": "All,\n\nThis policy is immediately rescinded. Nobody is required to listen to my podcast, write reflections, or perform any work off the clock.\n\nAnyone who listened or wrote a summary this morning should log one full hour of paid time immediately.\n\nMaya, thank you for flagging this before it became a Department of Labor investigation.\n\nBrad, please cancel your afternoon meetings and report to my office with General Counsel at 1:00 PM.\n\nDavid",
+      "swipe_text": "FOLLOW FOR DAILY WORKPLACE DRAMA",
+      "voice": "en-US-ChristopherNeural",
+      "speech_text": "Less than two hours later, the CEO himself replied to the entire company. All, this policy is immediately rescinded. Nobody is required to listen to my podcast, write reflections, or perform any work off the clock. Anyone who listened or wrote a summary this morning should log one full hour of paid time immediately. Maya, thank you for flagging this before it became a Department of Labor investigation. Brad, please cancel your afternoon meetings and report to my office with General Counsel at 1 PM. David."
+    }
+  ],
+  "id": "email_37",
+  "hour": "15",
+  "min": "00",
+  "day": 9,
+  "date_iso": "2026-12-09"
+}

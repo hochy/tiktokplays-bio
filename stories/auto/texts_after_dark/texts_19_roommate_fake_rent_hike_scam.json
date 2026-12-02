@@ -1,0 +1,129 @@
+{
+  "title": "The Roommate's $1,650 Fake Rent Hike Scam",
+  "slug": "roommate_fake_rent_hike_scam",
+  "contact": {
+    "name": "Chloe (Roommate)",
+    "initials": "C",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Thursday 9:47 PM",
+  "tiktok_caption": "Would you have moved out or taken over her lease? #texts #textstory #drama #storytime #roommatedrama #rentscam",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey, rent is due tomorrow and the landlord just hit us with a $300 increase. Venmo me $1,650 before midnight."
+        },
+        {
+          "sender": "me",
+          "text": "Wait, $1,650? My share was already $1,350 for the smaller room. Why am I paying the entire increase?"
+        },
+        {
+          "sender": "them",
+          "text": "Because I'm already paying $1,800 for the master bedroom and utilities are in my name. Don't make this awkward."
+        },
+        {
+          "sender": "me",
+          "text": "Can you forward me the landlord's notice? I'd like to see the new lease terms before I send that much."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Are you seriously accusing me of lying? I do all the admin work for this apartment so you don't have to lift a finger."
+        },
+        {
+          "sender": "me",
+          "text": "I'm not accusing you of anything. Asking to see a rent increase notice is completely normal."
+        },
+        {
+          "sender": "them",
+          "text": "He called me on the phone, Maya. There is no PDF. Either send the $1,650 tonight or you can pay the $150 late fee yourself."
+        },
+        {
+          "sender": "them",
+          "text": "Honestly, if you can't afford to live here anymore, just say that instead of interrogating me."
+        },
+        {
+          "sender": "me",
+          "text": "Funny you mention him calling, because I actually ran into Mr. Alvarez in the lobby this morning."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait, why were you talking to him? You're not even on the main lease."
+        },
+        {
+          "sender": "me",
+          "text": "He was fixing the mailbox and asked how we liked the unit. I mentioned the $300 rent hike and he looked completely confused."
+        },
+        {
+          "sender": "me",
+          "text": "He pulled up the ledger on his tablet. Total rent for the entire two-bedroom apartment is $2,100. It hasn't gone up a single dollar."
+        },
+        {
+          "sender": "me",
+          "text": "You've been charging me $1,350 while paying $750 for the master suite, and now you wanted me to cover almost the whole apartment."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Okay, hold on. I furnished the living room and took on all the credit risk. That's basically a standard sublet management fee."
+        },
+        {
+          "sender": "me",
+          "text": "A $600 a month fee for a secondhand Ikea couch? You lied to my face for ten months."
+        },
+        {
+          "sender": "them",
+          "text": "Please tell me you didn't show him our Venmo history. If he thinks I'm profiting off the unit, I'm going to lose my security deposit."
+        },
+        {
+          "sender": "them",
+          "text": "Fine, just send me $1,050 this month and we'll call it even. Don't blow this up."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Too late. I showed him every single Venmo request right there in the lobby, plus your text from ten minutes ago."
+        },
+        {
+          "sender": "me",
+          "text": "Turns out unauthorized subletting for profit violates Clause 14 of your lease. He's taping your 30-day termination notice to the door tomorrow."
+        },
+        {
+          "sender": "them",
+          "text": "You literally just made me homeless?! Where am I supposed to go in 30 days?!"
+        },
+        {
+          "sender": "me",
+          "text": "Not my problem. Mr. Alvarez already offered me the new lease directly at $2,100, and my best friend is moving into the master bedroom on the first."
+        }
+      ]
+    }
+  ],
+  "id": "texts_19_roommate_fake_rent_hike_scam",
+  "date_iso": "2026-12-10"
+}

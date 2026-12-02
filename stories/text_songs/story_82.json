@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Did you report my ceramic space heater to facilities maintenance again?"
+      "text": "Did you report my ceramic space heater to facilities maintenance again?",
+      "anchors": [
+        "report",
+        "ceramic",
+        "space",
+        "heater",
+        "facilities",
+        "maintenance"
+      ]
     },
     {
       "sender": "me",
-      "text": "Derek you plugged three 1500-watt ceramic heaters into a single daisy-chained power strip!"
+      "text": "Derek you plugged three 1500-watt ceramic heaters into a single daisy-chained power strip!",
+      "anchors": [
+        "derek",
+        "plugged",
+        "three",
+        "watt",
+        "ceramic",
+        "heaters"
+      ]
     },
     {
       "sender": "them",
-      "text": "My desk pod is directly underneath the commercial HVAC intake vent. I am experiencing hypothermia."
+      "text": "My desk pod is directly underneath the commercial HVAC intake vent. I am experiencing hypothermia.",
+      "anchors": [
+        "desk",
+        "directly",
+        "underneath",
+        "commercial",
+        "hvac",
+        "intake"
+      ]
     },
     {
       "sender": "me",
-      "text": "The ambient office thermostat says seventy-two degrees! You blew the breaker for thirty workstations!"
+      "text": "The ambient office thermostat says seventy-two degrees! You blew the breaker for thirty workstations!",
+      "anchors": [
+        "ambient",
+        "office",
+        "thermostat",
+        "says",
+        "seventy",
+        "degrees"
+      ]
     },
     {
       "sender": "them",
-      "text": "Warm ambient environments stimulate cognitive dopamine for outbound client pipeline sales calls."
+      "text": "Warm ambient environments stimulate cognitive dopamine for outbound client pipeline sales calls.",
+      "anchors": [
+        "warm",
+        "ambient",
+        "environments",
+        "stimulate",
+        "cognitive",
+        "dopamine"
+      ]
     },
     {
       "sender": "me",
-      "text": "You killed power to the local database server right in the middle of our quarterly migration deploy!"
+      "text": "You killed power to the local database server right in the middle of our quarterly migration deploy!",
+      "anchors": [
+        "killed",
+        "power",
+        "local",
+        "database",
+        "server",
+        "right"
+      ]
     },
     {
       "sender": "them",
-      "text": "Bring a warm fleece throw blanket to the office if you can't handle professional tropical comfort."
+      "text": "Bring a warm fleece throw blanket to the office if you can't handle professional tropical comfort.",
+      "anchors": [
+        "bring",
+        "warm",
+        "fleece",
+        "throw",
+        "blanket",
+        "office"
+      ]
     },
     {
       "sender": "me",
-      "text": "Facilities just confiscated all three heaters and handed you a company fleece sweater. Stay warm :)"
+      "text": "Facilities just confiscated all three heaters and handed you a company fleece sweater. Stay warm :)",
+      "anchors": [
+        "facilities",
+        "just",
+        "confiscated",
+        "three",
+        "heaters",
+        "handed"
+      ]
     }
-  ]
+  ],
+  "hook": "When A Coworker Trips The Entire Office Circuit Breaker",
+  "cover_title": "THE COWORKER'S SPACE HEATER CIRCUIT BREAKER WAR",
+  "contact_name": "Drama Contact",
+  "style_prompt": "fast crunchy pop-punk, driving bassline, male vocals, punchy snares, 146 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_82_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_82_video.mp4"
 }

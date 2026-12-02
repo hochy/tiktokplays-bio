@@ -1,0 +1,111 @@
+{
+  "title": "The HOA President's $500 Beige Fence Fine",
+  "hook_sub": "He fined my fence until my surveyor arrived",
+  "style": "driving 2000s skate-punk, crunchy power chords, punchy bassline, sarcastic male duet vocals, fast 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "He brought a Pantone swatch to my driveway at 6 AM so I brought a land surveyor. #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "I measured your fence stain this morning and you owe five hundred bucks for unapproved Desert Sand.",
+      "anchors": [
+        "measured",
+        "your",
+        "fence",
+        "stain",
+        "this",
+        "morning"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Bro, you literally handed me that exact paint can from your own garage last Tuesday afternoon!",
+      "anchors": [
+        "literally",
+        "handed",
+        "that",
+        "exact",
+        "paint",
+        "from"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My garage paint is Sunset Tan, yours dried two shades lighter, pay the fine by Friday!",
+      "anchors": [
+        "garage",
+        "paint",
+        "sunset",
+        "yours",
+        "dried",
+        "shades"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You brought a Pantone swatch to my driveway at six AM like some kind of beige cop?",
+      "anchors": [
+        "brought",
+        "pantone",
+        "swatch",
+        "driveway",
+        "like",
+        "some"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Bylaws are sacred, pal, repaint the whole yard or I slap a lien on your house!",
+      "anchors": [
+        "bylaws",
+        "sacred",
+        "repaint",
+        "whole",
+        "yard",
+        "slap"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Funny you mention bylaws because I just hired a licensed land surveyor to check our property line.",
+      "anchors": [
+        "funny",
+        "mention",
+        "bylaws",
+        "because",
+        "just",
+        "hired"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "What does a surveyor have to do with your illegal fence stain, stop changing the subject!",
+      "anchors": [
+        "what",
+        "does",
+        "surveyor",
+        "have",
+        "with",
+        "your"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your prized koi pond sits four feet on my lot, move it by Friday or pay rent!",
+      "anchors": [
+        "your",
+        "prized",
+        "pond",
+        "sits",
+        "four",
+        "feet"
+      ]
+    }
+  ],
+  "id": "story_91",
+  "style_prompt": "driving 2000s skate-punk, crunchy power chords, punchy bassline, sarcastic male duet vocals, fast 156 BPM, immediate vocals no intro",
+  "hook": "He fined my fence until my surveyor arrived",
+  "cover_title": "THE HOA PRESIDENT'S $500 BEIGE FENCE FINE",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_91_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_91_video.mp4"
+}

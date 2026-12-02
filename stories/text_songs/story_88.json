@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Transferred fifty dollars for six hours of sitting tonight. Deducted thirty dollars for food delivery."
+      "text": "Transferred fifty dollars for six hours of sitting tonight. Deducted thirty dollars for food delivery.",
+      "anchors": [
+        "transferred",
+        "fifty",
+        "dollars",
+        "hours",
+        "sitting",
+        "tonight"
+      ]
     },
     {
       "sender": "me",
-      "text": "Mrs. Higgins your verbal rate was twenty dollars an hour! That should be one hundred and twenty dollars?!"
+      "text": "Mrs. Higgins your verbal rate was twenty dollars an hour! That should be one hundred and twenty dollars?!",
+      "anchors": [
+        "higgins",
+        "your",
+        "verbal",
+        "rate",
+        "twenty",
+        "dollars"
+      ]
     },
     {
       "sender": "them",
-      "text": "A DoorDash driver delivered food to our front porch at 7 PM. Household delivery disturbs resting children."
+      "text": "A DoorDash driver delivered food to our front porch at 7 PM. Household delivery disturbs resting children.",
+      "anchors": [
+        "doordash",
+        "driver",
+        "delivered",
+        "food",
+        "front",
+        "porch"
+      ]
     },
     {
       "sender": "me",
-      "text": "You were gone from 4 PM until 10 PM and your pantry had half a box of dry crackers and tap water!"
+      "text": "You were gone from 4 PM until 10 PM and your pantry had half a box of dry crackers and tap water!",
+      "anchors": [
+        "were",
+        "gone",
+        "from",
+        "until",
+        "your",
+        "pantry"
+      ]
     },
     {
       "sender": "them",
-      "text": "Professional sitters bring packed meal provisions. We do not subsidize restaurant delivery distractions."
+      "text": "Professional sitters bring packed meal provisions. We do not subsidize restaurant delivery distractions.",
+      "anchors": [
+        "professional",
+        "sitters",
+        "bring",
+        "packed",
+        "meal",
+        "provisions"
+      ]
     },
     {
       "sender": "me",
-      "text": "I paid for the burrito with my own debit card! You deducted thirty dollars from my pay for food I bought myself?!"
+      "text": "I paid for the burrito with my own debit card! You deducted thirty dollars from my pay for food I bought myself?!",
+      "anchors": [
+        "paid",
+        "burrito",
+        "with",
+        "debit",
+        "card",
+        "deducted"
+      ]
     },
     {
       "sender": "them",
-      "text": "It was an administrative fee for unauthorized courier access to our private residential property."
+      "text": "It was an administrative fee for unauthorized courier access to our private residential property.",
+      "anchors": [
+        "administrative",
+        "unauthorized",
+        "courier",
+        "access",
+        "private",
+        "residential"
+      ]
     },
     {
       "sender": "me",
-      "text": "Mom Facebook group has already seen your screenshots Mrs. Higgins. Good luck finding a sitter for date night :)"
+      "text": "Mom Facebook group has already seen your screenshots Mrs. Higgins. Good luck finding a sitter for date night :)",
+      "anchors": [
+        "facebook",
+        "group",
+        "already",
+        "seen",
+        "your",
+        "screenshots"
+      ]
     }
-  ]
+  ],
+  "hook": "When The Parents Dock Your Pay For Ordering Dinner While Babysitting",
+  "cover_title": "THE BABYSITTER'S $30 DOORDASH DELIVERY DEDUCTION",
+  "contact_name": "Drama Contact",
+  "style_prompt": "snarky female pop-punk, driving beat, punchy guitars, energetic delivery, 144 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_88_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_88_video.mp4"
 }

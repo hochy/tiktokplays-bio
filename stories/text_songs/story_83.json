@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Hey total bill was $640 for eight people so everyone owes eighty dollars! Sent you a Venmo request."
+      "text": "Hey total bill was $640 for eight people so everyone owes eighty dollars! Sent you a Venmo request.",
+      "anchors": [
+        "total",
+        "bill",
+        "eight",
+        "people",
+        "everyone",
+        "owes"
+      ]
     },
     {
       "sender": "me",
-      "text": "Chloe I had a garden salad and a club soda! My total was fourteen dollars?!"
+      "text": "Chloe I had a garden salad and a club soda! My total was fourteen dollars?!",
+      "anchors": [
+        "chloe",
+        "garden",
+        "salad",
+        "club",
+        "soda",
+        "total"
+      ]
     },
     {
       "sender": "them",
-      "text": "We always split group birthday dinners evenly to keep the payment math simple and friendly!"
+      "text": "We always split group birthday dinners evenly to keep the payment math simple and friendly!",
+      "anchors": [
+        "always",
+        "split",
+        "group",
+        "birthday",
+        "dinners",
+        "evenly"
+      ]
     },
     {
       "sender": "me",
-      "text": "You and your boyfriend ordered two Wagyu ribeyes, three craft cocktails, and the molten lava cake!"
+      "text": "You and your boyfriend ordered two Wagyu ribeyes, three craft cocktails, and the molten lava cake!",
+      "anchors": [
+        "your",
+        "boyfriend",
+        "ordered",
+        "wagyu",
+        "ribeyes",
+        "three"
+      ]
     },
     {
       "sender": "them",
-      "text": "Celebrating friends is about shared communal connection, not petty spreadsheet line-item accounting."
+      "text": "Celebrating friends is about shared communal connection, not petty spreadsheet line-item accounting.",
+      "anchors": [
+        "celebrating",
+        "friends",
+        "about",
+        "shared",
+        "communal",
+        "connection"
+      ]
     },
     {
       "sender": "me",
-      "text": "Communal connection does not mean subsidizing sixty-dollar steak dinners for two people!"
+      "text": "Communal connection does not mean subsidizing sixty-dollar steak dinners for two people!",
+      "anchors": [
+        "communal",
+        "connection",
+        "does",
+        "mean",
+        "subsidizing",
+        "sixty"
+      ]
     },
     {
       "sender": "them",
-      "text": "If you decline that request you are creating toxic social friction within the entire friend circle."
+      "text": "If you decline that request you are creating toxic social friction within the entire friend circle.",
+      "anchors": [
+        "decline",
+        "that",
+        "request",
+        "creating",
+        "toxic",
+        "social"
+      ]
     },
     {
       "sender": "me",
-      "text": "Sent the server twenty dollars directly for my salad plus tip. Enjoy your eighty dollar ribeye :)"
+      "text": "Sent the server twenty dollars directly for my salad plus tip. Enjoy your eighty dollar ribeye :)",
+      "anchors": [
+        "sent",
+        "server",
+        "twenty",
+        "dollars",
+        "directly",
+        "salad"
+      ]
     }
-  ]
+  ],
+  "hook": "When Someone Tries To Split A $600 Dinner Evenly",
+  "cover_title": "THE $65 GROUP DINNER SEPARATE CHECK SPLIT STANDOFF",
+  "contact_name": "Drama Contact",
+  "style_prompt": "catchy upbeat 2000s pop punk, bright clean guitars, female vocals, punchy drums, 142 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_83_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_83_video.mp4"
 }

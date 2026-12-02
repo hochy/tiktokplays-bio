@@ -1,0 +1,129 @@
+{
+  "title": "The Landlord's $2,400 Fake Security Deposit Invoice",
+  "slug": "landlord_fake_deposit_invoice",
+  "contact": {
+    "name": "Greg (Landlord)",
+    "initials": "G",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Thursday 9:42 PM",
+  "tiktok_caption": "Would you take the $2,400 or drag him to court for $7,200? #texts #textstory #drama #storytime #landlord #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Maya, I finished the final walkthrough of 4B. I'm keeping your full $2,400 security deposit to cover damages."
+        },
+        {
+          "sender": "me",
+          "text": "Excuse me? I scrubbed that apartment for six hours and left it spotless. What damages?"
+        },
+        {
+          "sender": "them",
+          "text": "Severe pet stains in the living room carpet, drywall patching, and a $900 biohazard deep clean."
+        },
+        {
+          "sender": "me",
+          "text": "Greg, I don't even own a pet. And I have timestamped walkthrough photos from Tuesday."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Photos don't show smell. My licensed contractor already ripped out the carpet and repainted everything yesterday."
+        },
+        {
+          "sender": "me",
+          "text": "Then send me the itemized receipts and the contractor's license number like the lease requires."
+        },
+        {
+          "sender": "them",
+          "text": "I don't owe you an audit. The $2,400 is spent, the unit is brand new, and it's over."
+        },
+        {
+          "sender": "them",
+          "text": "Keep pushing and I'll bill you another $600 for the extra day of lost rent."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "That's funny, because you didn't replace a single inch of carpet or paint a single wall."
+        },
+        {
+          "sender": "them",
+          "text": "Oh, and how would you know that? You turned in your keys two days ago."
+        },
+        {
+          "sender": "me",
+          "text": "Because your new tenant in 4B who moved in at 9 AM today is my cousin Chloe."
+        },
+        {
+          "sender": "me",
+          "text": "She just FaceTimed me. Same carpet, same scuffs, and my spare hair tie is still under the radiator."
+        },
+        {
+          "sender": "them",
+          "text": "Wait. Chloe Miller is your cousin?"
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Sure is. She also forwarded me the move-in checklist where you marked the carpet 'previously cleaned.'"
+        },
+        {
+          "sender": "them",
+          "text": "Hold on, don't jump to conclusions. My contractor must have invoiced me for the wrong unit!"
+        },
+        {
+          "sender": "them",
+          "text": "I'm calling him right now to fix this. Let's just handle it between us, no need for drama."
+        },
+        {
+          "sender": "them",
+          "text": "I can Venmo you $1,800 tonight and we'll call it even on the cleaning."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "No thanks. Under state law, bad-faith deposit fraud gets me triple damages\u2014that's $7,200."
+        },
+        {
+          "sender": "them",
+          "text": "Maya, please, I'll send the full $2,400 right now! Just don't report me."
+        },
+        {
+          "sender": "me",
+          "text": "Too late. I already sent your 'contractor' texts and Chloe's video to the housing board."
+        },
+        {
+          "sender": "me",
+          "text": "Zelle the full $2,400 by noon tomorrow, or explain the phantom carpet to a judge."
+        }
+      ]
+    }
+  ],
+  "id": "texts_17_landlord_fake_deposit_invoice",
+  "date_iso": "2026-12-08"
+}

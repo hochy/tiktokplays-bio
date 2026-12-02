@@ -1,0 +1,110 @@
+{
+  "title": "The Airbnb Host's $420 Checkout Chore Fine",
+  "hook_sub": "Paid a $250 cleaning fee, still got billed",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, snappy snare, sarcastic male vocals, 154 BPM, immediate vocals no intro",
+  "tiktok_caption": "Imagine paying a $250 cleaning fee and still getting a chore invoice \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, I just sent a $420 invoice because you didn't strip the beds or mow the lawn.",
+      "anchors": [
+        "just",
+        "sent",
+        "invoice",
+        "because",
+        "didn",
+        "strip"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You charged a $250 cleaning fee, bro, why am I doing chores on my own vacation?",
+      "anchors": [
+        "charged",
+        "cleaning",
+        "doing",
+        "chores",
+        "vacation"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That fee is for our vibe curation, guests still gotta vacuum, scrub toilets, and haul trash.",
+      "anchors": [
+        "that",
+        "vibe",
+        "curation",
+        "guests",
+        "still",
+        "gotta"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I swept the floors and washed the dishes, what else did you want, a new roof?",
+      "anchors": [
+        "swept",
+        "floors",
+        "washed",
+        "dishes",
+        "what",
+        "else"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You left one damp towel on the bathroom floor and forgot to fold the throw blankets.",
+      "anchors": [
+        "left",
+        "damp",
+        "towel",
+        "bathroom",
+        "floor",
+        "forgot"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "So I owe four hundred bucks for a damp towel when your Wi-Fi didn't even work?",
+      "anchors": [
+        "four",
+        "hundred",
+        "bucks",
+        "damp",
+        "towel",
+        "when"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay up by five or I'm leaving a one-star review and banning you from the app.",
+      "anchors": [
+        "five",
+        "leaving",
+        "star",
+        "review",
+        "banning",
+        "from"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Cool, I already sent Airbnb your hidden kitchen camera photos, enjoy your permanent lifetime host ban.",
+      "anchors": [
+        "cool",
+        "already",
+        "sent",
+        "airbnb",
+        "your",
+        "hidden"
+      ]
+    }
+  ],
+  "id": "story_92",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, snappy snare, sarcastic male vocals, 154 BPM, immediate vocals no intro",
+  "hook": "Paid a $250 cleaning fee, still got billed",
+  "cover_title": "THE AIRBNB HOST'S $420 CHECKOUT CHORE FINE",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_92_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_92_video.mp4"
+}

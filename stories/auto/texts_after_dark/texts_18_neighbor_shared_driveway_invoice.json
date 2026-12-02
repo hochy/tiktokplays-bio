@@ -1,0 +1,133 @@
+{
+  "title": "The Neighbor's $1,400 Shared Driveway Invoice",
+  "slug": "neighbor_shared_driveway_invoice",
+  "contact": {
+    "name": "Greg (Next Door)",
+    "initials": "G",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Thursday 9:42 PM",
+  "tiktok_caption": "Would you charge him rent or make him rip it up? \ud83d\ude2d #texts #textstory #drama #storytime #neighbors #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey Maya, I just sent a Venmo request for $1,400. Please pay by Friday."
+        },
+        {
+          "sender": "me",
+          "text": "Hi Greg, wrong person maybe? What is $1,400 for?"
+        },
+        {
+          "sender": "them",
+          "text": "My new driveway. That's your half since your delivery vans keep turning around near my curb."
+        },
+        {
+          "sender": "me",
+          "text": "We don't share a driveway, Greg. You never asked me, and I'm not paying for your concrete."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "My contractor said heavy vans cracked the old apron. Be a decent neighbor and split the bill."
+        },
+        {
+          "sender": "me",
+          "text": "It cracked because you park a thirty-foot boat on it all summer."
+        },
+        {
+          "sender": "them",
+          "text": "Pay the $1,400 or I'm putting steel bollards along the property line tomorrow."
+        },
+        {
+          "sender": "me",
+          "text": "Don't put anything there until you check the county survey I had done Tuesday."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Why did you get a survey? We already know where the fence is."
+        },
+        {
+          "sender": "me",
+          "text": "I'm building a shed, and the surveyor found something hilarious."
+        },
+        {
+          "sender": "me",
+          "text": "Your old fence sits six feet onto my lot. The real line cuts straight through your new driveway."
+        },
+        {
+          "sender": "them",
+          "text": "That's total nonsense. The old owner told me that side strip was mine."
+        },
+        {
+          "sender": "me",
+          "text": "The county disagrees. I just emailed you the stamped plat map and stake photos."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait. You can't be serious. My entire boat pad and half the new concrete are over that line."
+        },
+        {
+          "sender": "me",
+          "text": "Yep. You just poured fresh concrete onto my land without a permit."
+        },
+        {
+          "sender": "them",
+          "text": "Okay, calm down, I'm canceling the Venmo request right now. Let's just forget this happened."
+        },
+        {
+          "sender": "me",
+          "text": "Too late, Greg. My lawyer already drafted the encroachment notice for your boat and concrete."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Come on Maya, we're neighbors! Don't make me rip up a brand-new driveway."
+        },
+        {
+          "sender": "me",
+          "text": "You don't have to. You can sign a monthly lease for the six-foot strip."
+        },
+        {
+          "sender": "them",
+          "text": "Fine, whatever keeps the peace. Like fifty bucks a month?"
+        },
+        {
+          "sender": "me",
+          "text": "$350 a month, due on the first, or a tow truck takes your boat Monday."
+        },
+        {
+          "sender": "me",
+          "text": "Just sent the Venmo request. Please pay by Friday."
+        }
+      ]
+    }
+  ],
+  "id": "texts_18_neighbor_shared_driveway_invoice",
+  "date_iso": "2026-12-09"
+}

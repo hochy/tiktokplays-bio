@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "I bought your oak dresser on Marketplace. When are you delivering it to my 4th floor walkup apartment?"
+      "text": "I bought your oak dresser on Marketplace. When are you delivering it to my 4th floor walkup apartment?",
+      "anchors": [
+        "bought",
+        "your",
+        "dresser",
+        "marketplace",
+        "when",
+        "delivering"
+      ]
     },
     {
       "sender": "me",
-      "text": "The listing clearly says 'Local Pickup Only. Bring your own truck and two strong people'!"
+      "text": "The listing clearly says 'Local Pickup Only. Bring your own truck and two strong people'!",
+      "anchors": [
+        "listing",
+        "clearly",
+        "says",
+        "local",
+        "pickup",
+        "only"
+      ]
     },
     {
       "sender": "them",
-      "text": "I drive a Toyota Prius and have acute lumbar spine tenderness. Sellers provide full curbside transport."
+      "text": "I drive a Toyota Prius and have acute lumbar spine tenderness. Sellers provide full curbside transport.",
+      "anchors": [
+        "drive",
+        "toyota",
+        "prius",
+        "have",
+        "acute",
+        "lumbar"
+      ]
     },
     {
       "sender": "me",
-      "text": "I sold you a solid three-hundred-pound solid oak antique bureau for thirty-five dollars!"
+      "text": "I sold you a solid three-hundred-pound solid oak antique bureau for thirty-five dollars!",
+      "anchors": [
+        "sold",
+        "solid",
+        "three",
+        "hundred",
+        "pound",
+        "solid"
+      ]
     },
     {
       "sender": "them",
-      "text": "If you don't carry it up four flights of stairs by tonight I will report your profile for fraud."
+      "text": "If you don't carry it up four flights of stairs by tonight I will report your profile for fraud.",
+      "anchors": [
+        "carry",
+        "four",
+        "flights",
+        "stairs",
+        "tonight",
+        "will"
+      ]
     },
     {
       "sender": "me",
-      "text": "You haven't even paid me the thirty-five dollars yet! You just sent an offer message!"
+      "text": "You haven't even paid me the thirty-five dollars yet! You just sent an offer message!",
+      "anchors": [
+        "haven",
+        "even",
+        "paid",
+        "thirty",
+        "five",
+        "dollars"
+      ]
     },
     {
       "sender": "them",
-      "text": "Verbal agreement in digital messenger constitutes a binding delivery contract. I expect it by six."
+      "text": "Verbal agreement in digital messenger constitutes a binding delivery contract. I expect it by six.",
+      "anchors": [
+        "verbal",
+        "agreement",
+        "digital",
+        "messenger",
+        "constitutes",
+        "binding"
+      ]
     },
     {
       "sender": "me",
-      "text": "Listing just marked sold to a nice couple with a Ford F-150. Enjoy your Prius ride home :)"
+      "text": "Listing just marked sold to a nice couple with a Ford F-150. Enjoy your Prius ride home :)",
+      "anchors": [
+        "listing",
+        "just",
+        "marked",
+        "sold",
+        "nice",
+        "couple"
+      ]
     }
-  ]
+  ],
+  "hook": "When A Facebook Buyer Demands Free 4th-Floor Couch Carrying",
+  "cover_title": "THE MARKETPLACE FREE DELIVERY TO THE 4TH FLOOR WALKUP",
+  "contact_name": "Drama Contact",
+  "style_prompt": "fast catchy pop-punk, driving four-on-the-floor beat, energetic female vocals, 150 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_80_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_80_video.mp4"
 }

@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Put your snowblower back in your detached garage. Left the garage door unlocked."
+      "text": "Put your snowblower back in your detached garage. Left the garage door unlocked.",
+      "anchors": [
+        "your",
+        "snowblower",
+        "back",
+        "your",
+        "detached",
+        "garage"
+      ]
     },
     {
       "sender": "me",
-      "text": "Gary you cleared five driveways on our cul-de-sac and brought it back with an empty gas tank?!"
+      "text": "Gary you cleared five driveways on our cul-de-sac and brought it back with an empty gas tank?!",
+      "anchors": [
+        "gary",
+        "cleared",
+        "five",
+        "driveways",
+        "brought",
+        "back"
+      ]
     },
     {
       "sender": "them",
-      "text": "Small equipment sharing is neighborly community goodwill. Gasoline evaporates in sub-zero air."
+      "text": "Small equipment sharing is neighborly community goodwill. Gasoline evaporates in sub-zero air.",
+      "anchors": [
+        "small",
+        "equipment",
+        "sharing",
+        "neighborly",
+        "community",
+        "goodwill"
+      ]
     },
     {
       "sender": "me",
-      "text": "Five gallons of ninety-three octane ethanol-free does not evaporate in forty-five minutes Gary!"
+      "text": "Five gallons of ninety-three octane ethanol-free does not evaporate in forty-five minutes Gary!",
+      "anchors": [
+        "five",
+        "gallons",
+        "ninety",
+        "three",
+        "octane",
+        "ethanol"
+      ]
     },
     {
       "sender": "them",
-      "text": "I replaced the fuel with premium carburetor stabilizer additive. You should be reimbursing me."
+      "text": "I replaced the fuel with premium carburetor stabilizer additive. You should be reimbursing me.",
+      "anchors": [
+        "replaced",
+        "fuel",
+        "with",
+        "premium",
+        "carburetor",
+        "stabilizer"
+      ]
     },
     {
       "sender": "me",
-      "text": "You put windshield wiper fluid in my 4-stroke Briggs and Stratton engine Gary!"
+      "text": "You put windshield wiper fluid in my 4-stroke Briggs and Stratton engine Gary!",
+      "anchors": [
+        "windshield",
+        "wiper",
+        "fluid",
+        "stroke",
+        "briggs",
+        "stratton"
+      ]
     },
     {
       "sender": "them",
-      "text": "It keeps the fuel lines from icing over. Stop screaming over minor winter maintenance."
+      "text": "It keeps the fuel lines from icing over. Stop screaming over minor winter maintenance.",
+      "anchors": [
+        "keeps",
+        "fuel",
+        "lines",
+        "from",
+        "icing",
+        "over"
+      ]
     },
     {
       "sender": "me",
-      "text": "Small claims court summons is arriving Tuesday with the two-hundred-dollar mechanic flush receipt :)"
+      "text": "Small claims court summons is arriving Tuesday with the two-hundred-dollar mechanic flush receipt :)",
+      "anchors": [
+        "small",
+        "claims",
+        "court",
+        "summons",
+        "arriving",
+        "tuesday"
+      ]
     }
-  ]
+  ],
+  "hook": "When Gary Returns Your 2-Stage Snowblower Bone Dry",
+  "cover_title": "THE BORROWED SNOWBLOWER EMPTY GAS TANK HEIST",
+  "contact_name": "Drama Contact",
+  "style_prompt": "driving 2000s skate punk, crunchy power chords, punchy bassline, male vocals, fast 152 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_77_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_77_video.mp4"
 }

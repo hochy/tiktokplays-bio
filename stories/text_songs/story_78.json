@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Your glass Pyrex container from the department cookie swap was claimed as company breakroom property."
+      "text": "Your glass Pyrex container from the department cookie swap was claimed as company breakroom property.",
+      "anchors": [
+        "your",
+        "glass",
+        "pyrex",
+        "container",
+        "from",
+        "department"
+      ]
     },
     {
       "sender": "me",
-      "text": "Brenda I brought three dozen iced ginger snaps in my grandmother's heirloom glass dish?!"
+      "text": "Brenda I brought three dozen iced ginger snaps in my grandmother's heirloom glass dish?!",
+      "anchors": [
+        "brenda",
+        "brought",
+        "three",
+        "dozen",
+        "iced",
+        "ginger"
+      ]
     },
     {
       "sender": "them",
-      "text": "Unlabeled containers left in common culinary space past 5 PM revert to communal office ownership."
+      "text": "Unlabeled containers left in common culinary space past 5 PM revert to communal office ownership.",
+      "anchors": [
+        "unlabeled",
+        "containers",
+        "left",
+        "common",
+        "culinary",
+        "space"
+      ]
     },
     {
       "sender": "me",
-      "text": "It has my name engraved on the bottom with industrial diamond laser etching!"
+      "text": "It has my name engraved on the bottom with industrial diamond laser etching!",
+      "anchors": [
+        "name",
+        "engraved",
+        "bottom",
+        "with",
+        "industrial",
+        "diamond"
+      ]
     },
     {
       "sender": "them",
-      "text": "Corporate policy prohibits personal property storage in shared refrigeration zones."
+      "text": "Corporate policy prohibits personal property storage in shared refrigeration zones.",
+      "anchors": [
+        "corporate",
+        "policy",
+        "prohibits",
+        "personal",
+        "property",
+        "storage"
+      ]
     },
     {
       "sender": "me",
-      "text": "It wasn't in the fridge! You have it sitting on your desk filled with wrapped Werther's Originals!"
+      "text": "It wasn't in the fridge! You have it sitting on your desk filled with wrapped Werther's Originals!",
+      "anchors": [
+        "wasn",
+        "fridge",
+        "have",
+        "sitting",
+        "your",
+        "desk"
+      ]
     },
     {
       "sender": "them",
-      "text": "Twenty dollar executive handling fee payable to sunshine committee fund to release the dish."
+      "text": "Twenty dollar executive handling fee payable to sunshine committee fund to release the dish.",
+      "anchors": [
+        "twenty",
+        "dollar",
+        "executive",
+        "handling",
+        "payable",
+        "sunshine"
+      ]
     },
     {
       "sender": "me",
-      "text": "HR Director just walked into your cubicle Brenda. Hand over grandma's dish before you get written up :)"
+      "text": "HR Director just walked into your cubicle Brenda. Hand over grandma's dish before you get written up :)",
+      "anchors": [
+        "director",
+        "just",
+        "walked",
+        "into",
+        "your",
+        "cubicle"
+      ]
     }
-  ]
+  ],
+  "hook": "When The Office Manager Holds Your Glass Tupperware Hostage",
+  "cover_title": "THE HOLIDAY OFFICE COOKIE SWAP TUPPERWARE RANSOM",
+  "contact_name": "Drama Contact",
+  "style_prompt": "snarky female-fronted 2000s pop punk, bouncy rhythm guitars, driving drums, sarcastic vocals, 144 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_78_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_78_video.mp4"
 }

@@ -1,0 +1,129 @@
+{
+  "title": "The Bride's $3,500 Free Wedding Photography Ambush",
+  "slug": "bride_free_wedding_photography_ambush",
+  "contact": {
+    "name": "Chloe (Bride)",
+    "initials": "C",
+    "avatar_bg": "#AF52DE",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Jordan",
+    "voice": "en-US-ChristopherNeural"
+  },
+  "timestamp_header": "Friday 10:42 PM",
+  "tiktok_caption": "She fired her wedding photographer the night before and demanded a guest shoot it for free... until she found out who owned the studio \ud83d\udc80 #texts #textstory #drama #storytime #weddingdrama #choosingbeggars",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey Jordan! Quick update for tomorrow. I just fired my photographer so I need you at the venue by 7 AM sharp with your professional cameras."
+        },
+        {
+          "sender": "me",
+          "text": "Wait what? Chloe, I'm a guest at your wedding. I flew in with a carry-on and a suit, I don't even have my gear."
+        },
+        {
+          "sender": "them",
+          "text": "You can rent a camera in the morning, it's not that hard. He wanted $3,500 and I realized I'd rather put that toward our Maldives upgrade."
+        },
+        {
+          "sender": "me",
+          "text": "So your plan is for me to work a 12-hour wedding for free on zero notice?"
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "It's NOT for free. You're getting a $120 filet mignon dinner and an open bar! Plus there are 200 wealthy guests there. Think of the exposure."
+        },
+        {
+          "sender": "me",
+          "text": "Exposure doesn't pay my bills, and I don't work weddings I'm invited to as a guest."
+        },
+        {
+          "sender": "them",
+          "text": "Wow. I can't believe you're being this selfish on my wedding weekend. Real friends step up instead of trying to extort a bride."
+        },
+        {
+          "sender": "me",
+          "text": "Hold on. Who exactly did you just fire? Was it Marcus?"
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Yeah, Marcus from Apex Visuals. He was ridiculously overpriced anyway."
+        },
+        {
+          "sender": "me",
+          "text": "Chloe, you booked Marcus through my referral link. Did you actually read the top of the contract you signed?"
+        },
+        {
+          "sender": "them",
+          "text": "No, why would I? I already texted him we're canceling so we're done."
+        },
+        {
+          "sender": "me",
+          "text": "I own Apex Visuals. Marcus is my lead shooter. And our contract has a strict 100% non-refundable clause for cancellations under 14 days."
+        },
+        {
+          "sender": "me",
+          "text": "You didn't save $3,500. You just forfeited it."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "WHAT?! Are you joking?! Marcus never told me you owned it! You can't charge me $3,500 if nobody is taking photos!"
+        },
+        {
+          "sender": "me",
+          "text": "We blocked off a peak Saturday for you and turned down three other brides. The final balance already cleared on your card on file ten minutes ago."
+        },
+        {
+          "sender": "them",
+          "text": "Okay fine, I'm sorry, I panicked! Just tell Marcus to come back tomorrow and we'll pretend I never texted him!"
+        },
+        {
+          "sender": "me",
+          "text": "Too late. You terminated the contract in writing, and Marcus already took a last-minute corporate gig for tomorrow morning."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "If you don't refund me or shoot my wedding tomorrow, you're uninvited and I'm telling everyone you ruined my big day!"
+        },
+        {
+          "sender": "me",
+          "text": "Save your breath, I already canceled my hotel and booked an early flight home."
+        },
+        {
+          "sender": "them",
+          "text": "You're seriously leaving me with ZERO photographer the night before my wedding?!"
+        },
+        {
+          "sender": "me",
+          "text": "Not zero\u2014you have 200 wealthy guests with iPhones. Enjoy the exposure, and thanks for covering my studio's rent this month."
+        }
+      ]
+    }
+  ],
+  "id": "texts_22_bride_free_wedding_photography_ambush",
+  "date_iso": "2026-12-13"
+}

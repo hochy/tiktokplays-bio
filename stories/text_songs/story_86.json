@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Good morning! Sent an eighty-dollar Zelle request to split the pot roast expenses from Sunday."
+      "text": "Good morning! Sent an eighty-dollar Zelle request to split the pot roast expenses from Sunday.",
+      "anchors": [
+        "good",
+        "morning",
+        "sent",
+        "eighty",
+        "dollar",
+        "zelle"
+      ]
     },
     {
       "sender": "me",
-      "text": "Karen you invited us over to your house for family Sunday dinner as a holiday celebration?!"
+      "text": "Karen you invited us over to your house for family Sunday dinner as a holiday celebration?!",
+      "anchors": [
+        "karen",
+        "invited",
+        "over",
+        "your",
+        "house",
+        "family"
+      ]
     },
     {
       "sender": "them",
-      "text": "Inflation has increased grocery market retail pricing. Families support matriarchal hospitality costs."
+      "text": "Inflation has increased grocery market retail pricing. Families support matriarchal hospitality costs.",
+      "anchors": [
+        "inflation",
+        "increased",
+        "grocery",
+        "market",
+        "retail",
+        "pricing"
+      ]
     },
     {
       "sender": "me",
-      "text": "We brought two twenty-five-dollar pies from the local bakery and a thirty-dollar bottle of red wine!"
+      "text": "We brought two twenty-five-dollar pies from the local bakery and a thirty-dollar bottle of red wine!",
+      "anchors": [
+        "brought",
+        "twenty",
+        "five",
+        "dollar",
+        "pies",
+        "from"
+      ]
     },
     {
       "sender": "them",
-      "text": "Dessert and wine are customary guest offerings. The meat entree was premium choice cut chuck roast."
+      "text": "Dessert and wine are customary guest offerings. The meat entree was premium choice cut chuck roast.",
+      "anchors": [
+        "dessert",
+        "wine",
+        "customary",
+        "guest",
+        "offerings",
+        "meat"
+      ]
     },
     {
       "sender": "me",
-      "text": "You served overcooked beef stew in a crockpot and now you are charging your children forty dollars a plate?!"
+      "text": "You served overcooked beef stew in a crockpot and now you are charging your children forty dollars a plate?!",
+      "anchors": [
+        "served",
+        "overcooked",
+        "beef",
+        "stew",
+        "crockpot",
+        "charging"
+      ]
     },
     {
       "sender": "them",
-      "text": "Gratitude means honoring household financial balance. Settle the Zelle request before next Sunday."
+      "text": "Gratitude means honoring household financial balance. Settle the Zelle request before next Sunday.",
+      "anchors": [
+        "gratitude",
+        "means",
+        "honoring",
+        "household",
+        "financial",
+        "balance"
+      ]
     },
     {
       "sender": "me",
-      "text": "Next Sunday we are eating pizza at home. Keep the eighty dollars Karen, we are busy :)"
+      "text": "Next Sunday we are eating pizza at home. Keep the eighty dollars Karen, we are busy :)",
+      "anchors": [
+        "next",
+        "sunday",
+        "eating",
+        "pizza",
+        "home",
+        "keep"
+      ]
     }
-  ]
+  ],
+  "hook": "When Your In-Laws Send A Venmo Invoice For Sunday Dinner",
+  "cover_title": "THE IN-LAWS' $80 SUNDAY ROAST ATTENDANCE TAX",
+  "contact_name": "Drama Contact",
+  "style_prompt": "bright punchy pop punk, snappy snare, female vocals, sarcastic delivery, 145 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_86_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_86_video.mp4"
 }

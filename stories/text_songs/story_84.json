@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Submitted a $300 damage claim through platform for chemical contamination of spa water."
+      "text": "Submitted a $300 damage claim through platform for chemical contamination of spa water.",
+      "anchors": [
+        "submitted",
+        "damage",
+        "claim",
+        "through",
+        "platform",
+        "chemical"
+      ]
     },
     {
       "sender": "me",
-      "text": "We stayed for two nights and never even removed the thermal cover from the outdoor hot tub?!"
+      "text": "We stayed for two nights and never even removed the thermal cover from the outdoor hot tub?!",
+      "anchors": [
+        "stayed",
+        "nights",
+        "never",
+        "even",
+        "removed",
+        "thermal"
+      ]
     },
     {
       "sender": "them",
-      "text": "Sensor probes detected an unapproved drop in water pH level between Friday night and Sunday morning."
+      "text": "Sensor probes detected an unapproved drop in water pH level between Friday night and Sunday morning.",
+      "anchors": [
+        "sensor",
+        "probes",
+        "detected",
+        "unapproved",
+        "drop",
+        "water"
+      ]
     },
     {
       "sender": "me",
-      "text": "It rained three inches of torrential sleet and water seeped around the edge of your deck cover!"
+      "text": "It rained three inches of torrential sleet and water seeped around the edge of your deck cover!",
+      "anchors": [
+        "rained",
+        "three",
+        "inches",
+        "torrential",
+        "sleet",
+        "water"
+      ]
     },
     {
       "sender": "them",
-      "text": "Guests are contractually obligated to maintain chemical alkalinity balance regardless of outdoor weather."
+      "text": "Guests are contractually obligated to maintain chemical alkalinity balance regardless of outdoor weather.",
+      "anchors": [
+        "guests",
+        "contractually",
+        "obligated",
+        "maintain",
+        "chemical",
+        "alkalinity"
+      ]
     },
     {
       "sender": "me",
-      "text": "You expected us to stand outside in a freezing rainstorm with litmus paper testing your pool chemistry?!"
+      "text": "You expected us to stand outside in a freezing rainstorm with litmus paper testing your pool chemistry?!",
+      "anchors": [
+        "expected",
+        "stand",
+        "outside",
+        "freezing",
+        "rainstorm",
+        "with"
+      ]
     },
     {
       "sender": "them",
-      "text": "Three hundred dollars covers commercial water drainage and pharmaceutical grade bromination treatment."
+      "text": "Three hundred dollars covers commercial water drainage and pharmaceutical grade bromination treatment.",
+      "anchors": [
+        "three",
+        "hundred",
+        "dollars",
+        "covers",
+        "commercial",
+        "water"
+      ]
     },
     {
       "sender": "me",
-      "text": "Sent the platform our timestamped video showing the cover locked. Claim denied in ten minutes :)"
+      "text": "Sent the platform our timestamped video showing the cover locked. Claim denied in ten minutes :)",
+      "anchors": [
+        "sent",
+        "platform",
+        "timestamped",
+        "video",
+        "showing",
+        "cover"
+      ]
     }
-  ]
+  ],
+  "hook": "When An Airbnb Host Fines You For Rainwater In The Spa",
+  "cover_title": "THE AIRBNB HOST'S $300 HOT TUB CHEMICAL FINE",
+  "contact_name": "Drama Contact",
+  "style_prompt": "aggressive modern pop-punk, crunchy rhythm guitars, driving drums, male vocals, 150 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_84_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_84_video.mp4"
 }

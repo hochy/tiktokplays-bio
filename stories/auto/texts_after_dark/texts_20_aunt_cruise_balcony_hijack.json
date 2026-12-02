@@ -1,0 +1,129 @@
+{
+  "title": "The Aunt's $1,800 Cruise Balcony Hijack",
+  "slug": "aunt_cruise_balcony_hijack",
+  "contact": {
+    "name": "Brenda (Aunt)",
+    "initials": "B",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Friday 9:42 PM",
+  "tiktok_caption": "Would you have cancelled her ticket the night before the cruise? #texts #textstory #drama #storytime #entitledfamily #cruisedrama",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey Maya, quick heads up. I had the travel agent put me in your balcony suite and move you to my interior cabin."
+        },
+        {
+          "sender": "me",
+          "text": "Excuse me? I paid $1,800 extra for that balcony. You can't just swap our rooms."
+        },
+        {
+          "sender": "them",
+          "text": "I get claustrophobic without windows and you're twenty-six. You'll barely be in there anyway."
+        },
+        {
+          "sender": "me",
+          "text": "Then you should've booked a balcony. Call the agent back and undo it now."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "I already invited everyone to my balcony for Grandma's birthday cocktails. Don't embarrass me over fresh air."
+        },
+        {
+          "sender": "me",
+          "text": "You promised people MY balcony without asking? That's your problem, Brenda."
+        },
+        {
+          "sender": "them",
+          "text": "Family doesn't keep score, Maya. If you throw a tantrum at the port, you'll ruin Grandma's eightieth birthday."
+        },
+        {
+          "sender": "me",
+          "text": "Funny, I just opened the cruise app. My name is still on the balcony suite."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "The agent said you need to call with your security PIN to approve the swap. Just do it tonight."
+        },
+        {
+          "sender": "me",
+          "text": "Oh, I already called them. And I checked the billing summary while I was on the line."
+        },
+        {
+          "sender": "them",
+          "text": "Great, so the suite is under my name now?"
+        },
+        {
+          "sender": "me",
+          "text": "No. I reminded them I put your $1,100 cabin on my card three months ago, and you still haven't paid me back."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "I said I'd pay you after the trip! Don't be petty right before we sail."
+        },
+        {
+          "sender": "me",
+          "text": "You had ninety days, Brenda. And you just tried to steal my room."
+        },
+        {
+          "sender": "them",
+          "text": "Wait. Why did I just get an email saying my boarding pass was revoked?"
+        },
+        {
+          "sender": "them",
+          "text": "Maya, answer me. The app says my reservation doesn't exist."
+        },
+        {
+          "sender": "me",
+          "text": "Because I used my security PIN for a name change on your ticket."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "A name change?! My flight to Miami is at six AM! Who did you give my cabin to?!"
+        },
+        {
+          "sender": "me",
+          "text": "My best friend Chloe. She Venmo'd me the $1,100 five minutes ago."
+        },
+        {
+          "sender": "them",
+          "text": "You can't do this! I'm calling your mother right now!"
+        },
+        {
+          "sender": "me",
+          "text": "Tell her hi. Enjoy your weekend at home, Brenda\u2014I'll send pics from the balcony."
+        }
+      ]
+    }
+  ],
+  "id": "texts_20_aunt_cruise_balcony_hijack",
+  "date_iso": "2026-12-11"
+}

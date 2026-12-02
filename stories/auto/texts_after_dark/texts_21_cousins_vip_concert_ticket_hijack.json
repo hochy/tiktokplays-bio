@@ -1,0 +1,133 @@
+{
+  "title": "The Cousin's $1,400 VIP Concert Ticket Hijack",
+  "slug": "cousins_vip_concert_ticket_hijack",
+  "contact": {
+    "name": "Chloe (Cousin)",
+    "initials": "C",
+    "avatar_bg": "#FF2D55",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Friday 9:42 PM",
+  "tiktok_caption": "Would you have reported her StubHub account too? \ud83d\udc80 #texts #textstory #drama #storytime #entitledfamily #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey! Saw your story with the two VIP floor tickets for tomorrow. Can you transfer them to my email tonight?"
+        },
+        {
+          "sender": "me",
+          "text": "Transfer them? Chloe, those are my tickets."
+        },
+        {
+          "sender": "them",
+          "text": "I know, but it's Tyler's birthday and I already told him we're going. You can catch the next tour."
+        },
+        {
+          "sender": "me",
+          "text": "You promised your boyfriend my $1,400 tickets without asking me?"
+        },
+        {
+          "sender": "them",
+          "text": "Don't be dramatic, you make good money. Family looks out for each other."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "I saved for four months for these seats. I'm not giving them away."
+        },
+        {
+          "sender": "them",
+          "text": "You're actually so selfish. I let you borrow my steamer last year and didn't charge you a dime."
+        },
+        {
+          "sender": "me",
+          "text": "A $25 steamer is not the same as front-row VIP passes."
+        },
+        {
+          "sender": "them",
+          "text": "Aunt Linda already agreed you should hand them over. Stop ruining Tyler's birthday and send the transfer."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Weird, because Aunt Linda is sitting right across from me at dinner and hasn't spoken to you all week."
+        },
+        {
+          "sender": "them",
+          "text": "Well she WOULD agree if she knew how stingy you're being."
+        },
+        {
+          "sender": "me",
+          "text": "Also, I'm taking Tyler's sister tomorrow. She's my best friend, and she just found your StubHub listing."
+        },
+        {
+          "sender": "them",
+          "text": "What StubHub listing? I have no idea what you're talking about."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "The one selling my exact section, row, and seat numbers for $2,600 using my Instagram screenshot."
+        },
+        {
+          "sender": "them",
+          "text": "Okay fine! I was just checking what they're worth! Please don't tell Tyler!"
+        },
+        {
+          "sender": "me",
+          "text": "You weren't even taking him. You were going to scalp my tickets and pocket the cash."
+        },
+        {
+          "sender": "them",
+          "text": "I'm deleting it right now! If Tyler finds out I lied about his gift he'll dump me."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Too late. His sister already sent him the StubHub link and these texts."
+        },
+        {
+          "sender": "them",
+          "text": "He's calling me right now! And why did StubHub just email me about a fraud ban?!"
+        },
+        {
+          "sender": "me",
+          "text": "Because I reported the stolen seat numbers with my receipt. Your payout account is frozen too."
+        },
+        {
+          "sender": "them",
+          "text": "Maya please undo it, I have $900 in credits stuck in there!"
+        },
+        {
+          "sender": "me",
+          "text": "Sounds like a you problem. Enjoy the livestream tomorrow."
+        }
+      ]
+    }
+  ],
+  "id": "texts_21_cousins_vip_concert_ticket_hijack",
+  "date_iso": "2026-12-12"
+}

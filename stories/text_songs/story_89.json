@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Calculated our carpool mileage for the last six months. Sent a Venmo request for $340."
+      "text": "Calculated our carpool mileage for the last six months. Sent a Venmo request for $340.",
+      "anchors": [
+        "calculated",
+        "carpool",
+        "mileage",
+        "last",
+        "months",
+        "sent"
+      ]
     },
     {
       "sender": "me",
-      "text": "Dave we drive each other's cars alternating every single week?! We take turns driving!"
+      "text": "Dave we drive each other's cars alternating every single week?! We take turns driving!",
+      "anchors": [
+        "dave",
+        "drive",
+        "each",
+        "other",
+        "cars",
+        "alternating"
+      ]
     },
     {
       "sender": "them",
-      "text": "My Ford Explorer gets fourteen miles per gallon while your Civic gets thirty-five. My fuel cost was higher."
+      "text": "My Ford Explorer gets fourteen miles per gallon while your Civic gets thirty-five. My fuel cost was higher.",
+      "anchors": [
+        "ford",
+        "explorer",
+        "gets",
+        "fourteen",
+        "miles",
+        "gallon"
+      ]
     },
     {
       "sender": "me",
-      "text": "You chose to drive an eight-cylinder full-size SUV into downtown rush hour traffic Dave!"
+      "text": "You chose to drive an eight-cylinder full-size SUV into downtown rush hour traffic Dave!",
+      "anchors": [
+        "chose",
+        "drive",
+        "eight",
+        "cylinder",
+        "full",
+        "size"
+      ]
     },
     {
       "sender": "them",
-      "text": "Fuel equity dictates equalizing petroleum dollar burn rates across all vehicle platform participants."
+      "text": "Fuel equity dictates equalizing petroleum dollar burn rates across all vehicle platform participants.",
+      "anchors": [
+        "fuel",
+        "equity",
+        "dictates",
+        "equalizing",
+        "petroleum",
+        "dollar"
+      ]
     },
     {
       "sender": "me",
-      "text": "You also insisted on driving sixty miles an hour in third gear with the air conditioning on full blast!"
+      "text": "You also insisted on driving sixty miles an hour in third gear with the air conditioning on full blast!",
+      "anchors": [
+        "also",
+        "insisted",
+        "driving",
+        "sixty",
+        "miles",
+        "hour"
+      ]
     },
     {
       "sender": "them",
-      "text": "Pay the three-forty or I will decline to provide automotive transport starting Monday morning."
+      "text": "Pay the three-forty or I will decline to provide automotive transport starting Monday morning.",
+      "anchors": [
+        "three",
+        "forty",
+        "will",
+        "decline",
+        "provide",
+        "automotive"
+      ]
     },
     {
       "sender": "me",
-      "text": "I already bought my light rail train pass Dave. Enjoy burning forty dollars in gas alone on Monday :)"
+      "text": "I already bought my light rail train pass Dave. Enjoy burning forty dollars in gas alone on Monday :)",
+      "anchors": [
+        "already",
+        "bought",
+        "light",
+        "rail",
+        "train",
+        "pass"
+      ]
     }
-  ]
+  ],
+  "hook": "When A Coworker Bills You For 6 Months Of Free Carpools",
+  "cover_title": "THE CARPOOL GAS MONEY 6-MONTH RETROACTIVE AUDIT",
+  "contact_name": "Drama Contact",
+  "style_prompt": "driving 2000s skate-punk, aggressive bassline, energetic male vocals, 152 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_89_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_89_video.mp4"
 }

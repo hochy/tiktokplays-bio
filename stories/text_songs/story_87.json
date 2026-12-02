@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Hey man can you switch seats with my husband so our family can sit together across the aisle?"
+      "text": "Hey man can you switch seats with my husband so our family can sit together across the aisle?",
+      "anchors": [
+        "switch",
+        "seats",
+        "with",
+        "husband",
+        "family",
+        "together"
+      ]
     },
     {
       "sender": "me",
-      "text": "I paid eighty dollars extra for this row 12 exit row aisle seat. Where is your husband sitting?"
+      "text": "I paid eighty dollars extra for this row 12 exit row aisle seat. Where is your husband sitting?",
+      "anchors": [
+        "paid",
+        "eighty",
+        "dollars",
+        "extra",
+        "this",
+        "exit"
+      ]
     },
     {
       "sender": "them",
-      "text": "He has seat 38B. It's the middle seat right next to the rear lavatory, but it's basically the same flight!"
+      "text": "He has seat 38B. It's the middle seat right next to the rear lavatory, but it's basically the same flight!",
+      "anchors": [
+        "seat",
+        "middle",
+        "seat",
+        "right",
+        "next",
+        "rear"
+      ]
     },
     {
       "sender": "me",
-      "text": "You want me to give up thirty-six inches of exit row legroom for a non-reclining toilet middle seat?!"
+      "text": "You want me to give up thirty-six inches of exit row legroom for a non-reclining toilet middle seat?!",
+      "anchors": [
+        "want",
+        "give",
+        "thirty",
+        "inches",
+        "exit",
+        "legroom"
+      ]
     },
     {
       "sender": "them",
-      "text": "Family unity during cross-country holiday travel should matter more than selfish leg space comfort."
+      "text": "Family unity during cross-country holiday travel should matter more than selfish leg space comfort.",
+      "anchors": [
+        "family",
+        "unity",
+        "during",
+        "cross",
+        "country",
+        "holiday"
+      ]
     },
     {
       "sender": "me",
-      "text": "Then why didn't your husband pay the eighty dollars to book row 12 when you bought the tickets?"
+      "text": "Then why didn't your husband pay the eighty dollars to book row 12 when you bought the tickets?",
+      "anchors": [
+        "then",
+        "didn",
+        "your",
+        "husband",
+        "eighty",
+        "dollars"
+      ]
     },
     {
       "sender": "them",
-      "text": "You are making our six-year-old child cry by refusing to cooperate with family seating!"
+      "text": "You are making our six-year-old child cry by refusing to cooperate with family seating!",
+      "anchors": [
+        "making",
+        "year",
+        "child",
+        "refusing",
+        "cooperate",
+        "with"
+      ]
     },
     {
       "sender": "me",
-      "text": "Flight attendant just handed me noise-canceling headphones. Enjoy row 38 with your husband :)"
+      "text": "Flight attendant just handed me noise-canceling headphones. Enjoy row 38 with your husband :)",
+      "anchors": [
+        "flight",
+        "attendant",
+        "just",
+        "handed",
+        "noise",
+        "canceling"
+      ]
     }
-  ]
+  ],
+  "hook": "When An Economy Passenger Demands Your Extra-Legroom Seat",
+  "cover_title": "THE FLIGHT SEAT SWAP FOR THE ROW 38 MIDDLE SEAT",
+  "contact_name": "Drama Contact",
+  "style_prompt": "driving pop-punk, crunchy chords, snarky male vocals, fast drums, 150 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_87_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_87_video.mp4"
 }

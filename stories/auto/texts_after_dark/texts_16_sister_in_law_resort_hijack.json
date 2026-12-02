@@ -1,0 +1,129 @@
+{
+  "title": "The Sister-in-Law's $914 Resort Tab Hijack",
+  "slug": "sister_in_law_resort_hijack",
+  "contact": {
+    "name": "Brittany (Sister-in-Law)",
+    "initials": "B",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Marcus",
+    "voice": "en-US-ChristopherNeural"
+  },
+  "timestamp_header": "Thursday 10:18 PM",
+  "tiktok_caption": "Would you have called resort security on your own sister-in-law? \ud83d\udc80 #texts #textstory #drama #storytime #entitledfamily #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Why did the resort app kick me out? I'm booking our 7 AM Lightning Lanes."
+        },
+        {
+          "sender": "me",
+          "text": "Because I changed my password, Brittany. Why were you in my account?"
+        },
+        {
+          "sender": "them",
+          "text": "Your brother gave me the login to link our wristbands. Text me the new password."
+        },
+        {
+          "sender": "me",
+          "text": "You didn't just link wristbands. You charged $914 in meals and VIP passes to my card."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "It's a family vacation, not an audit. You're single with no kids, you can afford it."
+        },
+        {
+          "sender": "me",
+          "text": "I didn't invite you. You booked my hotel after Mom shared my dates."
+        },
+        {
+          "sender": "them",
+          "text": "My girls wanted to see their uncle! Don't ruin their trip over pocket change."
+        },
+        {
+          "sender": "me",
+          "text": "Venmo me $914 tonight or I'm reporting every wristband charge as fraud."
+        },
+        {
+          "sender": "them",
+          "text": "I'm not paying you back for making memories. Send the login before midnight."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Don't worry about midnight. I already called resort security at 9:45."
+        },
+        {
+          "sender": "them",
+          "text": "You're bluffing. You wouldn't call security on your own sister-in-law."
+        },
+        {
+          "sender": "me",
+          "text": "I didn't name you. I just reported five unauthorized wristbands charging my room."
+        },
+        {
+          "sender": "me",
+          "text": "They pulled the timestamps and froze every ticket linked to my reservation."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait. Our park passes are frozen?!"
+        },
+        {
+          "sender": "me",
+          "text": "Yep. Linking for free early entry merged your tickets under my billing profile."
+        },
+        {
+          "sender": "them",
+          "text": "All five tickets say SUSPENDED! We have princess breakfast at 8 AM!"
+        },
+        {
+          "sender": "me",
+          "text": "Not anymore. Fraud prevention cancelled every reservation until the balance is settled in person."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Fine! I'll Venmo you right now! Call them and say it was a mistake!"
+        },
+        {
+          "sender": "me",
+          "text": "Too late. Security requires the flagged wristband holders to clear it at the front desk."
+        },
+        {
+          "sender": "them",
+          "text": "With my husband?! He thinks I paid for the VIP passes!"
+        },
+        {
+          "sender": "me",
+          "text": "Sounds like a fun 7 AM lobby chat. Tell him I said hi."
+        }
+      ]
+    }
+  ],
+  "id": "texts_16_sister_in_law_resort_hijack",
+  "date_iso": "2026-12-07"
+}

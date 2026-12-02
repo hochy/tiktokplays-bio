@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Why did you complain to front desk staff about my progressive overload training program?"
+      "text": "Why did you complain to front desk staff about my progressive overload training program?",
+      "anchors": [
+        "complain",
+        "front",
+        "desk",
+        "staff",
+        "about",
+        "progressive"
+      ]
     },
     {
       "sender": "me",
-      "text": "Brad you have been sitting on the bench press for forty-five minutes watching TikTok clips!"
+      "text": "Brad you have been sitting on the bench press for forty-five minutes watching TikTok clips!",
+      "anchors": [
+        "brad",
+        "have",
+        "been",
+        "sitting",
+        "bench",
+        "press"
+      ]
     },
     {
       "sender": "them",
-      "text": "Central nervous system recovery between max effort working sets requires seven minutes minimum."
+      "text": "Central nervous system recovery between max effort working sets requires seven minutes minimum.",
+      "anchors": [
+        "central",
+        "nervous",
+        "system",
+        "recovery",
+        "between",
+        "effort"
+      ]
     },
     {
       "sender": "me",
-      "text": "You haven't loaded a single weight plate on the barbell! You are using the rack as an armchair!"
+      "text": "You haven't loaded a single weight plate on the barbell! You are using the rack as an armchair!",
+      "anchors": [
+        "haven",
+        "loaded",
+        "single",
+        "weight",
+        "plate",
+        "barbell"
+      ]
     },
     {
       "sender": "them",
-      "text": "Mind-muscle visualization and respiratory downregulation are foundational hypertrophy principles."
+      "text": "Mind-muscle visualization and respiratory downregulation are foundational hypertrophy principles.",
+      "anchors": [
+        "mind",
+        "muscle",
+        "visualization",
+        "respiratory",
+        "downregulation",
+        "foundational"
+      ]
     },
     {
       "sender": "me",
-      "text": "There are six people waiting in line behind you with gym towels while you watch video game streams!"
+      "text": "There are six people waiting in line behind you with gym towels while you watch video game streams!",
+      "anchors": [
+        "there",
+        "people",
+        "waiting",
+        "line",
+        "behind",
+        "with"
+      ]
     },
     {
       "sender": "them",
-      "text": "Ask to work in if you want to share equipment instead of snitching to minimum wage front desk teens."
+      "text": "Ask to work in if you want to share equipment instead of snitching to minimum wage front desk teens.",
+      "anchors": [
+        "work",
+        "want",
+        "share",
+        "equipment",
+        "instead",
+        "snitching"
+      ]
     },
     {
       "sender": "me",
-      "text": "I did ask to work in Gary! You told me my working weight would ruin your barbell knurling. Rack is mine now :)"
+      "text": "I did ask to work in Gary! You told me my working weight would ruin your barbell knurling. Rack is mine now :)",
+      "anchors": [
+        "work",
+        "gary",
+        "told",
+        "working",
+        "weight",
+        "would"
+      ]
     }
-  ]
+  ],
+  "hook": "When A Gym Bro Camps On The Only Squat Rack To Scroll TikTok",
+  "cover_title": "THE GYM BRO'S 45-MINUTE SQUAT RACK PHONE SCROLL",
+  "contact_name": "Drama Contact",
+  "style_prompt": "heavy energetic skate-punk, aggressive driving guitars, male vocals, rapid 155 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_85_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_85_video.mp4"
 }

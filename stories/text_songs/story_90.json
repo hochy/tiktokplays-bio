@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "HR compliance flagged the coffee mug you gifted to Brenda in the department Secret Santa exchange."
+      "text": "HR compliance flagged the coffee mug you gifted to Brenda in the department Secret Santa exchange.",
+      "anchors": [
+        "compliance",
+        "flagged",
+        "coffee",
+        "gifted",
+        "brenda",
+        "department"
+      ]
     },
     {
       "sender": "me",
-      "text": "Gary it was a brand new ceramic mug with a witty cat illustration wrapped in holiday cellophane?!"
+      "text": "Gary it was a brand new ceramic mug with a witty cat illustration wrapped in holiday cellophane?!",
+      "anchors": [
+        "gary",
+        "brand",
+        "ceramic",
+        "with",
+        "witty",
+        "illustration"
+      ]
     },
     {
       "sender": "them",
-      "text": "Brenda discovered a ninety-nine-cent clearance sticker underneath the cardboard base price label."
+      "text": "Brenda discovered a ninety-nine-cent clearance sticker underneath the cardboard base price label.",
+      "anchors": [
+        "brenda",
+        "discovered",
+        "ninety",
+        "nine",
+        "cent",
+        "clearance"
+      ]
     },
     {
       "sender": "me",
-      "text": "The price limit was strictly set at twenty dollars maximum! There was no mandatory minimum spend!"
+      "text": "The price limit was strictly set at twenty dollars maximum! There was no mandatory minimum spend!",
+      "anchors": [
+        "price",
+        "limit",
+        "strictly",
+        "twenty",
+        "dollars",
+        "maximum"
+      ]
     },
     {
       "sender": "them",
-      "text": "Gifting clearance inventory violates the spirit of generous holiday team synergy and goodwill."
+      "text": "Gifting clearance inventory violates the spirit of generous holiday team synergy and goodwill.",
+      "anchors": [
+        "gifting",
+        "clearance",
+        "inventory",
+        "violates",
+        "spirit",
+        "generous"
+      ]
     },
     {
       "sender": "me",
-      "text": "Brenda gifted me a promotional branded mousepad from an insurance conference she attended in 2021!"
+      "text": "Brenda gifted me a promotional branded mousepad from an insurance conference she attended in 2021!",
+      "anchors": [
+        "brenda",
+        "gifted",
+        "promotional",
+        "branded",
+        "mousepad",
+        "from"
+      ]
     },
     {
       "sender": "them",
-      "text": "Executive promotional items carry corporate brand equity. A ninety-nine cent cat mug does not."
+      "text": "Executive promotional items carry corporate brand equity. A ninety-nine cent cat mug does not.",
+      "anchors": [
+        "executive",
+        "promotional",
+        "items",
+        "carry",
+        "corporate",
+        "brand"
+      ]
     },
     {
       "sender": "me",
-      "text": "I took the mug back and gave Brenda an empty cardboard box. Merry Christmas Gary :)"
+      "text": "I took the mug back and gave Brenda an empty cardboard box. Merry Christmas Gary :)",
+      "anchors": [
+        "took",
+        "back",
+        "gave",
+        "brenda",
+        "empty",
+        "cardboard"
+      ]
     }
-  ]
+  ],
+  "hook": "When The Office Manager Investigates Your Secret Santa Gift Price",
+  "cover_title": "THE SECRET SANTA $2 RE-GIFTED MUG AUDIT",
+  "contact_name": "Drama Contact",
+  "style_prompt": "catchy upbeat pop punk, bouncy rhythm, male vocals, fast drums, 148 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_90_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_90_video.mp4"
 }

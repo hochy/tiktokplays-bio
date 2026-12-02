@@ -9,35 +9,105 @@
   "messages": [
     {
       "sender": "them",
-      "text": "Violation citation issued for holiday light illuminations active past 8:00 PM curfew."
+      "text": "Violation citation issued for holiday light illuminations active past 8:00 PM curfew.",
+      "anchors": [
+        "violation",
+        "citation",
+        "issued",
+        "holiday",
+        "light",
+        "illuminations"
+      ]
     },
     {
       "sender": "me",
-      "text": "Brenda it is December 1st and my digital timer switched off at exactly 8:01 PM!"
+      "text": "Brenda it is December 1st and my digital timer switched off at exactly 8:01 PM!",
+      "anchors": [
+        "brenda",
+        "december",
+        "digital",
+        "timer",
+        "switched",
+        "exactly"
+      ]
     },
     {
       "sender": "them",
-      "text": "One minute of unpermitted lumen pollution degrades nighttime neighborhood ambient luxury standards."
+      "text": "One minute of unpermitted lumen pollution degrades nighttime neighborhood ambient luxury standards.",
+      "anchors": [
+        "minute",
+        "unpermitted",
+        "lumen",
+        "pollution",
+        "degrades",
+        "nighttime"
+      ]
     },
     {
       "sender": "me",
-      "text": "They are warm white LED twinkle lights on two small boxwood shrubs in my private flowerbed!"
+      "text": "They are warm white LED twinkle lights on two small boxwood shrubs in my private flowerbed!",
+      "anchors": [
+        "they",
+        "warm",
+        "white",
+        "twinkle",
+        "lights",
+        "small"
+      ]
     },
     {
       "sender": "them",
-      "text": "Two hundred dollar citation payable by Friday or a lien will be filed against property deed."
+      "text": "Two hundred dollar citation payable by Friday or a lien will be filed against property deed.",
+      "anchors": [
+        "hundred",
+        "dollar",
+        "citation",
+        "payable",
+        "friday",
+        "lien"
+      ]
     },
     {
       "sender": "me",
-      "text": "Brenda you have a fifteen-foot inflatable mechanized Grinch playing techno music in your front yard right now!"
+      "text": "Brenda you have a fifteen-foot inflatable mechanized Grinch playing techno music in your front yard right now!",
+      "anchors": [
+        "brenda",
+        "have",
+        "fifteen",
+        "foot",
+        "inflatable",
+        "mechanized"
+      ]
     },
     {
       "sender": "them",
-      "text": "The executive committee granted architectural variance for artistic lawn prestige installations."
+      "text": "The executive committee granted architectural variance for artistic lawn prestige installations.",
+      "anchors": [
+        "executive",
+        "committee",
+        "granted",
+        "architectural",
+        "variance",
+        "artistic"
+      ]
     },
     {
       "sender": "me",
-      "text": "City zoning inspector just notified your Grinch violates noise decibel limits. Timer set for 8:00 :)"
+      "text": "City zoning inspector just notified your Grinch violates noise decibel limits. Timer set for 8:00 :)",
+      "anchors": [
+        "city",
+        "zoning",
+        "inspector",
+        "just",
+        "notified",
+        "your"
+      ]
     }
-  ]
+  ],
+  "hook": "When The HOA President Fines You For Christmas Lights At 8:01 PM",
+  "cover_title": "THE HOA 8:01 PM CHRISTMAS LIGHT CURFEW FINE",
+  "contact_name": "Drama Contact",
+  "style_prompt": "energetic skate punk, driving rhythm guitar, snarky male vocals, punchy drums, 154 BPM, immediate vocals no intro",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_81_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_81_video.mp4"
 }
