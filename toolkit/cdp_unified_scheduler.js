@@ -814,6 +814,7 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
       }
       try {
         console.log(`\n▶️ Uploading YT Short: ${item.id} (${item.yt_date} @ ${item.yt_time})`);
+        await cdp.evaluate("window.onbeforeunload = null").catch(() => {});
         await cdp.send("Page.navigate", { url: `https://studio.youtube.com/channel/${EXPECTED_YT_CHANNEL}/videos/short` });
         await sleep(4500);
 
@@ -833,9 +834,14 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
         const evalRes = await cdp.send("Runtime.evaluate", {
           expression: 'document.querySelector("ytcp-uploads-file-picker input[type=file], input[type=file]")'
         });
+        if (!evalRes?.result?.objectId) throw new Error("YouTube upload picker did not open (daily limit or verification required)");
         const { nodeId } = await cdp.send("DOM.requestNode", { objectId: evalRes.result.objectId });
         await cdp.send("DOM.setFileInputFiles", { nodeId, files: [item.file_path] });
         await sleep(8000);
+
+        // Verify details form actually opened
+        const hasTitleBox = await cdp.evaluate(`!!document.querySelector("#title-textarea #textbox")`);
+        if (!hasTitleBox) throw new Error("YouTube upload form did not open (daily upload limit reached or verification required)");
 
         // Fill title & description
         await cdp.evaluate(`
@@ -858,8 +864,15 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
           await sleep(1500);
         }
 
-        // Click Schedule radio
-        await cdp.evaluate(`document.querySelector("#schedule-radio-button, tp-yt-paper-radio-button[name='SCHEDULE']")?.click()`);
+        // Click Schedule radio / accordion
+        await cdp.evaluate(`
+          (() => {
+            const radio = document.querySelector("#schedule-radio-button, tp-yt-paper-radio-button[name='SCHEDULE']");
+            if (radio) { radio.click(); return; }
+            const el = Array.from(document.querySelectorAll("ytcp-uploads-dialog *")).find(e => e.children.length === 0 && (e.innerText || "").trim() === "Schedule");
+            if (el) { el.scrollIntoView({ block: "center" }); el.click(); }
+          })()
+        `);
         await sleep(1500);
 
         // Set Date
@@ -891,9 +904,7 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
         `);
         await sleep(1000);
 
-        // Click Done / Schedule
-        await cdp.evaluate(`document.querySelector("#done-button")?.click()`);
-        await sleep(4500);
+        await finalizeYouTubeUploadDialog(cdp);
 
         console.log(`✅ [${item.id}] Scheduled on YouTube Studio!`);
         results[item.id] = { ok: true };
@@ -905,6 +916,62 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
     }
   } finally {
     cdp.close();
+  }
+}
+
+async function finalizeYouTubeUploadDialog(cdp) {
+  const doneState = await cdp.evaluate(`
+    (() => {
+      const btn = document.querySelector("#done-button");
+      if (!btn) return { ok: false, reason: "no #done-button" };
+      if (btn.disabled || btn.getAttribute("aria-disabled") === "true" || btn.hasAttribute("disabled")) {
+        return { ok: false, reason: "#done-button is disabled (visibility/date/checks incomplete)" };
+      }
+      btn.click();
+      return { ok: true };
+    })()
+  `);
+  if (!doneState?.ok) throw new Error(doneState?.reason || "Failed to click #done-button");
+
+  // Handle post-submit popups ("We're still checking your content" -> Schedule anyway / Publish anyway, then Share -> Close)
+  for (let round = 0; round < 6; round++) {
+    await sleep(2500);
+    const action = await cdp.evaluate(`
+      (() => {
+        const uploadsDlg = document.querySelector("ytcp-uploads-dialog");
+        const visibleBtns = Array.from(document.querySelectorAll("ytcp-confirmation-dialog button, ytcp-confirmation-dialog ytcp-button, tp-yt-paper-dialog button, tp-yt-paper-dialog ytcp-button, #close-button"))
+          .filter(b => b.offsetParent !== null && !b.disabled && b.getAttribute("aria-disabled") !== "true");
+
+        const priorityLabels = [
+          "schedule anyway", "publish anyway", "save anyway",
+          "schedule", "publish", "got it", "close"
+        ];
+        for (const targetLabel of priorityLabels) {
+          const match = visibleBtns.find(b => {
+            if (b.id === "done-button") return false;
+            const txt = (b.innerText || b.textContent || "").trim().toLowerCase();
+            return txt === targetLabel;
+          });
+          if (match) {
+            match.click();
+            return { clicked: (match.innerText || match.textContent || "").trim(), stillOpen: !!uploadsDlg };
+          }
+        }
+        return { clicked: null, stillOpen: !!uploadsDlg };
+      })()
+    `);
+    if (action?.clicked) {
+      console.log("Handled YouTube post-submit popup button:", action.clicked);
+      continue;
+    }
+    if (!action?.stillOpen) {
+      return;
+    }
+  }
+
+  const stillOpen = await cdp.evaluate(`!!document.querySelector("ytcp-uploads-dialog")`);
+  if (stillOpen) {
+    throw new Error("YouTube upload dialog did not close after #done-button and confirmation checks");
   }
 }
 
@@ -922,6 +989,7 @@ async function scheduleYouTubeCompilation(itemJsonPath, resultJsonPath) {
   try {
     await cdp.send("DOM.enable");
     await cdp.send("Page.bringToFront");
+    await cdp.evaluate("window.onbeforeunload = null").catch(() => {});
     await cdp.send("Page.navigate", { url: `https://studio.youtube.com/channel/${EXPECTED_YT_CHANNEL}/videos/upload` });
     await sleep(4500);
 
@@ -934,9 +1002,13 @@ async function scheduleYouTubeCompilation(itemJsonPath, resultJsonPath) {
     const evalRes = await cdp.send("Runtime.evaluate", {
       expression: 'document.querySelector("ytcp-uploads-file-picker input[type=file], input[type=file]")'
     });
+    if (!evalRes?.result?.objectId) throw new Error("YouTube upload picker did not open");
     const { nodeId } = await cdp.send("DOM.requestNode", { objectId: evalRes.result.objectId });
     await cdp.send("DOM.setFileInputFiles", { nodeId, files: [item.file_path] });
     await sleep(10000);
+
+    const hasTitleBox = await cdp.evaluate(`!!document.querySelector("#title-textarea #textbox")`);
+    if (!hasTitleBox) throw new Error("YouTube upload form did not open");
 
     await cdp.evaluate(`
       ((t, d) => {
@@ -963,10 +1035,16 @@ async function scheduleYouTubeCompilation(itemJsonPath, resultJsonPath) {
       await cdp.evaluate(`document.querySelector("#next-button")?.click()`);
       await sleep(1500);
     }
-    await cdp.evaluate(`document.querySelector("tp-yt-paper-radio-button[name='PUBLIC']")?.click()`);
+    await cdp.evaluate(`
+      (() => {
+        const radio = document.querySelector("tp-yt-paper-radio-button[name='PUBLIC']");
+        if (radio) { radio.click(); return; }
+        const el = Array.from(document.querySelectorAll("ytcp-uploads-dialog *")).find(e => e.children.length === 0 && (e.innerText || "").trim() === "Public");
+        if (el) { el.scrollIntoView({ block: "center" }); el.click(); }
+      })()
+    `);
     await sleep(1000);
-    await cdp.evaluate(`document.querySelector("#done-button")?.click()`);
-    await sleep(6000);
+    await finalizeYouTubeUploadDialog(cdp);
 
     fs.writeFileSync(resultJsonPath, JSON.stringify({ ok: true }));
     console.log(`✅ Published YT Compilation: ${item.title}`);
