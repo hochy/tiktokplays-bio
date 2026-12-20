@@ -939,8 +939,15 @@ async function finalizeYouTubeUploadDialog(cdp) {
     const action = await cdp.evaluate(`
       (() => {
         const uploadsDlg = document.querySelector("ytcp-uploads-dialog");
-        const visibleBtns = Array.from(document.querySelectorAll("ytcp-confirmation-dialog button, ytcp-confirmation-dialog ytcp-button, tp-yt-paper-dialog button, tp-yt-paper-dialog ytcp-button, #close-button"))
-          .filter(b => b.offsetParent !== null && !b.disabled && b.getAttribute("aria-disabled") !== "true");
+        const popupSelectors = [
+          "ytcp-confirmation-dialog ytcp-button",
+          "ytcp-uploads-still-processing-dialog ytcp-button",
+          "ytcp-video-share-dialog #close-button",
+          "ytcp-video-share-dialog ytcp-button",
+          "#close-button"
+        ].join(", ");
+        const visibleBtns = Array.from(document.querySelectorAll(popupSelectors))
+          .filter(b => !b.closest("#done-button") && b.offsetParent !== null && !b.disabled && b.getAttribute("aria-disabled") !== "true");
 
         const priorityLabels = [
           "schedule anyway", "publish anyway", "save anyway",
@@ -948,7 +955,6 @@ async function finalizeYouTubeUploadDialog(cdp) {
         ];
         for (const targetLabel of priorityLabels) {
           const match = visibleBtns.find(b => {
-            if (b.id === "done-button") return false;
             const txt = (b.innerText || b.textContent || "").trim().toLowerCase();
             return txt === targetLabel;
           });
