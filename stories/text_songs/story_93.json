@@ -1,0 +1,111 @@
+{
+  "title": "My Neighbor's Entitled Free Wi-Fi Speed Meltdown",
+  "hook_sub": "He stole my Wi-Fi then demanded faster speeds.",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, rapid snare, sarcastic dual male vocals, 158 BPM, immediate vocals no intro",
+  "tiktok_caption": "Imagine stealing your neighbor's Wi-Fi and filing a speed complaint \ud83d\ude2d\ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey man, your Wi-Fi is lagging bad and my PlayStation update just froze at ninety percent!",
+      "anchors": [
+        "your",
+        "lagging",
+        "playstation",
+        "update",
+        "just",
+        "froze"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait a second, Dave, why are you even connected to my private home router right now?",
+      "anchors": [
+        "wait",
+        "second",
+        "dave",
+        "even",
+        "connected",
+        "private"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Your sister gave me the password last July, so quit being weird and reboot the modem!",
+      "anchors": [
+        "your",
+        "sister",
+        "gave",
+        "password",
+        "last",
+        "july"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "That was for one weekend while your cable was out, not a lifetime free fiber plan!",
+      "anchors": [
+        "that",
+        "weekend",
+        "while",
+        "your",
+        "cable",
+        "lifetime"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Relax dude, you pay for unlimited data anyway, just upgrade your tier before my raid starts!",
+      "anchors": [
+        "relax",
+        "dude",
+        "unlimited",
+        "data",
+        "anyway",
+        "just"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You want me to pay forty extra bucks a month so you can stream in 4K?",
+      "anchors": [
+        "want",
+        "forty",
+        "extra",
+        "bucks",
+        "month",
+        "stream"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Yeah, or I'm telling the landlord you run a noisy unlicensed server rack in your closet!",
+      "anchors": [
+        "yeah",
+        "telling",
+        "landlord",
+        "noisy",
+        "unlicensed",
+        "server"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Cute threat, Dave\u2014I just throttled your PlayStation to dial-up speed and renamed it PayYourOwnBills!",
+      "anchors": [
+        "cute",
+        "threat",
+        "dave",
+        "just",
+        "throttled",
+        "your"
+      ]
+    }
+  ],
+  "id": "story_93",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, rapid snare, sarcastic dual male vocals, 158 BPM, immediate vocals no intro",
+  "hook": "He stole my Wi-Fi then demanded faster speeds.",
+  "cover_title": "MY NEIGHBOR'S ENTITLED FREE WI-FI SPEED MELTDOWN",
+  "contact_name": "Neighbor",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_93_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_93_video.mp4"
+}

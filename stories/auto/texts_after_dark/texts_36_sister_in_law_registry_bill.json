@@ -1,0 +1,133 @@
+{
+  "title": "My Sister-in-Law's $550 Baby Shower Registry Bill",
+  "slug": "sister_in_law_registry_bill",
+  "contact": {
+    "name": "Chloe (Sister-in-Law)",
+    "initials": "C",
+    "avatar_bg": "#FF2D55",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Sunday 7:42 PM",
+  "tiktok_caption": "Would you pay a $550 fine for buying the wrong baby shower gift? \ud83d\udc80 #texts #textstory #drama #storytime #babyshower #entitledfamily",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey Maya, I just sent you a Venmo request for $550. Please settle it tonight."
+        },
+        {
+          "sender": "me",
+          "text": "Wait, what? Why on earth would I owe you $550?"
+        },
+        {
+          "sender": "them",
+          "text": "For the baby shower. The gift minimum for immediate family was $640, and you only bought the $90 diaper bag."
+        },
+        {
+          "sender": "me",
+          "text": "You're seriously billing me the difference on a baby shower gift?"
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "I assigned you the Uppababy stroller on my tier list. Going off-script was honestly really tacky."
+        },
+        {
+          "sender": "me",
+          "text": "I didn't even see a tier list, Chloe. I bought something off your actual registry."
+        },
+        {
+          "sender": "them",
+          "text": "The registry was for coworkers. Family was supposed to cover big-ticket items. Your brunch plate alone cost $110."
+        },
+        {
+          "sender": "me",
+          "text": "Are you charging me for the food at your own baby shower right now?"
+        },
+        {
+          "sender": "them",
+          "text": "I'm charging you for basic respect. Pay the $550 so you don't embarrass your brother."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Hold on. You're billing me $110 for a brunch plate at The Conservatory?"
+        },
+        {
+          "sender": "them",
+          "text": "Yes. Luxury venues aren't cheap, Maya. Look it up."
+        },
+        {
+          "sender": "me",
+          "text": "I don't need to. I'm staring at the $1,800 charge on my card from when I paid your venue deposit."
+        },
+        {
+          "sender": "me",
+          "text": "And I'm holding the $1,200 night-nurse gift card I was giving you tomorrow."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait what?? Mark told me his parents paid for The Conservatory!"
+        },
+        {
+          "sender": "me",
+          "text": "They offered, so I covered it myself as my real gift to you."
+        },
+        {
+          "sender": "them",
+          "text": "Oh my god, Maya, I had no idea. I'm cancelling the Venmo request right now."
+        },
+        {
+          "sender": "them",
+          "text": "I'm just hormonal and stressed about the nursery. Please don't tell Mark."
+        },
+        {
+          "sender": "me",
+          "text": "Too late. He's sitting right next to me reading your texts."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Maya please, I'm begging you. Are we still on for dinner tomorrow?"
+        },
+        {
+          "sender": "me",
+          "text": "Dinner's off. I just refunded the $1,200 night-nurse gift card."
+        },
+        {
+          "sender": "them",
+          "text": "Wait, you can't take back a gift! That's so cruel to a pregnant woman!"
+        },
+        {
+          "sender": "me",
+          "text": "Don't worry, you still have the $90 diaper bag. Consider us even."
+        }
+      ]
+    }
+  ],
+  "id": "texts_36_sister_in_law_registry_bill",
+  "date_iso": "2026-12-27"
+}

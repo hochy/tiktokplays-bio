@@ -1,0 +1,111 @@
+{
+  "title": "The Coworker's $85 Secret Santa Upgrade Bill",
+  "hook_sub": "She broke the $20 limit and invoiced me.",
+  "style": "driving 2000s skate-punk, crunchy power chords, punchy bass, sarcastic male and female duet vocals, fast 154 BPM, immediate vocals no intro",
+  "tiktok_caption": "She really tried to Venmo me for a Dyson hair dryer at a $20 office Secret Santa \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, I saw you got me a twenty dollar mug, so I sent an eighty-five dollar Venmo.",
+      "anchors": [
+        "twenty",
+        "dollar",
+        "sent",
+        "eighty",
+        "five",
+        "dollar"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, the office Secret Santa cap was literally twenty bucks, why are you billing me right now?",
+      "anchors": [
+        "wait",
+        "office",
+        "secret",
+        "santa",
+        "literally",
+        "twenty"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Because my wishlist clearly said the Dyson hair dryer, and twenty bucks is just my starter deposit!",
+      "anchors": [
+        "because",
+        "wishlist",
+        "clearly",
+        "said",
+        "dyson",
+        "hair"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Nobody is crowd-funding your blowouts, Brenda, especially after you gifted Dave a half-eaten box of gas-station mints!",
+      "anchors": [
+        "nobody",
+        "crowd",
+        "funding",
+        "your",
+        "blowouts",
+        "brenda"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Those were artisanal wintergreen pellets, and if you don't pay up, I'm reporting you for holiday hostility!",
+      "anchors": [
+        "those",
+        "were",
+        "artisanal",
+        "wintergreen",
+        "pellets",
+        "reporting"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead and email HR, I already forwarded your Venmo request to the whole accounting floor chat.",
+      "anchors": [
+        "ahead",
+        "email",
+        "already",
+        "forwarded",
+        "your",
+        "venmo"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Delete that right now, the VP just reacted with a crying laughing emoji and canceled my bonus!",
+      "anchors": [
+        "delete",
+        "that",
+        "right",
+        "just",
+        "reacted",
+        "with"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Merry Christmas, Brenda, I'll happily waive my twenty-dollar mug fee if you return Dave's stale gas-station mints!",
+      "anchors": [
+        "merry",
+        "christmas",
+        "brenda",
+        "happily",
+        "waive",
+        "twenty"
+      ]
+    }
+  ],
+  "id": "story_105",
+  "style_prompt": "driving 2000s skate-punk, crunchy power chords, punchy bass, sarcastic male and female duet vocals, fast 154 BPM, immediate vocals no intro",
+  "hook": "She broke the $20 limit and invoiced me.",
+  "cover_title": "THE COWORKER'S $85 SECRET SANTA UPGRADE BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_105_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_105_video.mp4"
+}

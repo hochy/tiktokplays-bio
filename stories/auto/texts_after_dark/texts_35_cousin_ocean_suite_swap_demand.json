@@ -1,0 +1,133 @@
+{
+  "title": "My Cousin's $640 Ocean-View Suite Swap Demand",
+  "slug": "cousin_ocean_suite_swap_demand",
+  "contact": {
+    "name": "Chloe (Cousin)",
+    "initials": "C",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Friday 9:42 PM",
+  "tiktok_caption": "Would you pay your cousin $640 just because she wanted your hotel room? #texts #textstory #drama #storytime #entitledfamily #vacationdrama",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey Maya, I sent you a Venmo request for $640. Pay it before checkout tomorrow."
+        },
+        {
+          "sender": "me",
+          "text": "Excuse me? What on earth would I owe you $640 for?"
+        },
+        {
+          "sender": "them",
+          "text": "The ocean-view upgrade I had to buy because you refused to switch rooms with me."
+        },
+        {
+          "sender": "me",
+          "text": "You booked a standard garden room on your own budget. Why is that my problem?"
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Because it's my thirtieth birthday trip and you're literally traveling alone!"
+        },
+        {
+          "sender": "them",
+          "text": "You don't need a corner balcony. I already promised my friends sunset photos there."
+        },
+        {
+          "sender": "me",
+          "text": "So you promised your friends my room without asking, and now you're billing me for it?"
+        },
+        {
+          "sender": "them",
+          "text": "Family supports family. Send the $640 or I'm telling Grandma you ruined my birthday."
+        },
+        {
+          "sender": "me",
+          "text": "Go ahead and call her. Just make sure you mention the front desk call I just got."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "What front desk call? What are you talking about?"
+        },
+        {
+          "sender": "me",
+          "text": "First, my firm comped this suite because I'm keynoting the summit here tomorrow."
+        },
+        {
+          "sender": "me",
+          "text": "Second, the manager just called to verify $480 in poolside champagne charged to my room number."
+        },
+        {
+          "sender": "me",
+          "text": "Funny thing is, I've been in conference rehearsals since noon."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Okay, don't freak out! The bartender must have misheard my room number."
+        },
+        {
+          "sender": "them",
+          "text": "It was loud by the pool. Just pay it and subtract it from the $640."
+        },
+        {
+          "sender": "me",
+          "text": "Nice try. The bartender remembers you giving my full name and signing 'Maya' on the tablet."
+        },
+        {
+          "sender": "them",
+          "text": "Wait, what? No, please don't make this a big deal, I was just trying to celebrate!"
+        },
+        {
+          "sender": "me",
+          "text": "Too late. Resort security already pulled the pool camera footage and matched your wristband."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Maya, stop! If they report that, my card will get flagged and I'll be humiliated!"
+        },
+        {
+          "sender": "me",
+          "text": "The manager moved the $480 tab plus a $250 fraud fee straight to your card."
+        },
+        {
+          "sender": "me",
+          "text": "Oh, and they deactivated your pool access for the rest of the weekend."
+        },
+        {
+          "sender": "me",
+          "text": "Happy thirtieth, Chloe. Enjoy the view of the parking garage."
+        }
+      ]
+    }
+  ],
+  "id": "texts_35_cousin_ocean_suite_swap_demand",
+  "date_iso": "2026-12-26"
+}

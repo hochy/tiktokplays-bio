@@ -1,0 +1,111 @@
+{
+  "title": "My Neighbor's $450 Stolen DoorDash Vet Bill",
+  "hook_sub": "Her dog ate my delivery and billed me.",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, driving bass, sarcastic male and female vocals, 158 BPM, immediate vocals no intro",
+  "tiktok_caption": "Imagine your dog stealing someone's spicy pad thai and sending THEM the vet bill \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey neighbor, I just Venmo requested four hundred fifty bucks for Barnaby's emergency vet visit tonight!",
+      "anchors": [
+        "neighbor",
+        "just",
+        "venmo",
+        "requested",
+        "four",
+        "hundred"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, why am I paying your dog's vet bill when I don't even own a golden doodle?",
+      "anchors": [
+        "wait",
+        "paying",
+        "your",
+        "bill",
+        "when",
+        "even"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Because your reckless spicy pad thai was sitting right on your porch where Barnaby could easily reach!",
+      "anchors": [
+        "because",
+        "your",
+        "reckless",
+        "spicy",
+        "thai",
+        "sitting"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your unleashed dog trespassed onto my fenced porch, ripped open my bag, and ate my whole dinner!",
+      "anchors": [
+        "your",
+        "unleashed",
+        "trespassed",
+        "onto",
+        "fenced",
+        "porch"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "He has a sensitive stomach and you clearly ordered extra chili oil just to trap my baby!",
+      "anchors": [
+        "sensitive",
+        "stomach",
+        "clearly",
+        "ordered",
+        "extra",
+        "chili"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I ordered dinner for myself, not a booby trap for your furry little porch pirate, Brenda!",
+      "anchors": [
+        "ordered",
+        "dinner",
+        "myself",
+        "booby",
+        "trap",
+        "your"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the Venmo by noon tomorrow or I'm reporting your toxic porch food to animal control!",
+      "anchors": [
+        "venmo",
+        "noon",
+        "tomorrow",
+        "reporting",
+        "your",
+        "toxic"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead, I already sent my Ring footage of Barnaby stealing my food straight to them!",
+      "anchors": [
+        "ahead",
+        "already",
+        "sent",
+        "ring",
+        "footage",
+        "barnaby"
+      ]
+    }
+  ],
+  "id": "story_99",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, driving bass, sarcastic male and female vocals, 158 BPM, immediate vocals no intro",
+  "hook": "Her dog ate my delivery and billed me.",
+  "cover_title": "MY NEIGHBOR'S $450 STOLEN DOORDASH VET BILL",
+  "contact_name": "Neighbor",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_99_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_99_video.mp4"
+}

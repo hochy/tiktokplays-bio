@@ -1,0 +1,111 @@
+{
+  "title": "My Ex's $480 Streaming Password Back-Pay Demand",
+  "hook_sub": "He billed me two years after we broke up",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, driving snare, sarcastic male and female vocals, 160 BPM, immediate vocals no intro",
+  "tiktok_caption": "Two years later and he really sent a Venmo invoice for Netflix \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, I audited my bank statements and you owe me four eighty for two years of Netflix.",
+      "anchors": [
+        "audited",
+        "bank",
+        "statements",
+        "four",
+        "eighty",
+        "years"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Bro, we broke up two years ago and I haven't touched your crusty account since that night.",
+      "anchors": [
+        "broke",
+        "years",
+        "haven",
+        "touched",
+        "your",
+        "crusty"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Don't lie, someone's been binging reality TV on my login every single weekend since last July.",
+      "anchors": [
+        "someone",
+        "been",
+        "binging",
+        "reality",
+        "login",
+        "every"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You're threatening me over twenty bucks a month when you still owe me for my couch?",
+      "anchors": [
+        "threatening",
+        "over",
+        "twenty",
+        "bucks",
+        "month",
+        "when"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the Venmo by five o'clock or I'm dragging you straight into small claims court tomorrow.",
+      "anchors": [
+        "venmo",
+        "five",
+        "clock",
+        "dragging",
+        "straight",
+        "into"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Funny, because that Netflix email is mine, and it's been charging your mom's card since college.",
+      "anchors": [
+        "funny",
+        "because",
+        "that",
+        "netflix",
+        "email",
+        "mine"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Wait, what? That's my mom's Amex?! Don't you dare tell her I was trying to\u2014",
+      "anchors": [
+        "wait",
+        "what",
+        "that",
+        "amex",
+        "dare",
+        "tell"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Too late, I just forwarded your invoice to your mom and she cancelled your phone plan.",
+      "anchors": [
+        "late",
+        "just",
+        "forwarded",
+        "your",
+        "invoice",
+        "your"
+      ]
+    }
+  ],
+  "id": "story_100",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, driving snare, sarcastic male and female vocals, 160 BPM, immediate vocals no intro",
+  "hook": "He billed me two years after we broke up",
+  "cover_title": "MY EX'S $480 STREAMING PASSWORD BACK-PAY DEMAND",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_100_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_100_video.mp4"
+}

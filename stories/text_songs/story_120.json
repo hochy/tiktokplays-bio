@@ -1,0 +1,111 @@
+{
+  "title": "The Little Free Library's $185 Late Fee",
+  "hook_sub": "She billed me $185 for a free sidewalk book",
+  "style": "fast 2000s pop-punk duet, crunchy power chords, driving bass, sarcastic dual vocals, 154 BPM, immediate vocals no intro",
+  "tiktok_caption": "She really tried to charge late fees on a free sidewalk book box \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, my doorbell cam caught you grabbing my paperback thriller nineteen days ago without a trade!",
+      "anchors": [
+        "doorbell",
+        "caught",
+        "grabbing",
+        "paperback",
+        "thriller",
+        "nineteen"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Brenda, your painted birdhouse literally says take a book, leave a book whenever you feel like it!",
+      "anchors": [
+        "brenda",
+        "your",
+        "painted",
+        "birdhouse",
+        "literally",
+        "says"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Wrong! I charge ten bucks a day past week one, plus fifteen for emotional book-club distress!",
+      "anchors": [
+        "wrong",
+        "charge",
+        "bucks",
+        "past",
+        "week",
+        "plus"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You just Venmo requested one eighty-five for a water-damaged beach novel missing the final chapter!",
+      "anchors": [
+        "just",
+        "venmo",
+        "requested",
+        "eighty",
+        "five",
+        "water"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay up by five or I'm blasting your ring-cam mugshot all over Nextdoor as a thief!",
+      "anchors": [
+        "five",
+        "blasting",
+        "your",
+        "ring",
+        "mugshot",
+        "over"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead and post it, Brenda, because I recognize that exact coffee stain on page twelve!",
+      "anchors": [
+        "ahead",
+        "post",
+        "brenda",
+        "because",
+        "recognize",
+        "that"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Nice try deflecting, buddy, that signed thriller is rare neighborhood property under my personal curation!",
+      "anchors": [
+        "nice",
+        "deflecting",
+        "buddy",
+        "that",
+        "signed",
+        "thriller"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I donated that whole box of books last Tuesday, and my name's printed inside every cover!",
+      "anchors": [
+        "donated",
+        "that",
+        "whole",
+        "books",
+        "last",
+        "tuesday"
+      ]
+    }
+  ],
+  "id": "story_120",
+  "style_prompt": "fast 2000s pop-punk duet, crunchy power chords, driving bass, sarcastic dual vocals, 154 BPM, immediate vocals no intro",
+  "hook": "She billed me $185 for a free sidewalk book",
+  "cover_title": "THE LITTLE FREE LIBRARY'S $185 LATE FEE",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_120_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_120_video.mp4"
+}

@@ -1,0 +1,111 @@
+{
+  "title": "The Friend's $220 Moving-Day Pizza Bill",
+  "hook_sub": "Begged for my truck, then billed me for pizza",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, driving bass, sarcastic male vocals, 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "Helped him move his giant couch for free and he really sent a Venmo request \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey bro, just Venmo'd you two-twenty for yesterday's pizza, cold beers, and my scuffed hallway.",
+      "anchors": [
+        "just",
+        "venmo",
+        "twenty",
+        "yesterday",
+        "pizza",
+        "cold"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, you begged for my pickup truck and promised free pizza for hauling your giant couch!",
+      "anchors": [
+        "wait",
+        "begged",
+        "pickup",
+        "truck",
+        "promised",
+        "free"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Yeah, free delivery, not free toppings, plus you ate four whole slices of my premium pepperoni!",
+      "anchors": [
+        "yeah",
+        "free",
+        "delivery",
+        "free",
+        "toppings",
+        "plus"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I carried your oak dresser up three narrow flights while you stood there holding a lamp!",
+      "anchors": [
+        "carried",
+        "your",
+        "dresser",
+        "three",
+        "narrow",
+        "flights"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Supervising takes real energy, and you scraped my drywall, so pay up before I charge interest!",
+      "anchors": [
+        "supervising",
+        "takes",
+        "real",
+        "energy",
+        "scraped",
+        "drywall"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You literally dropped your own mini-fridge on my foot and didn't even help unload the bed!",
+      "anchors": [
+        "literally",
+        "dropped",
+        "your",
+        "mini",
+        "fridge",
+        "foot"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Sounds like a personal problem, bro, just hit accept on Venmo or our friendship is over!",
+      "anchors": [
+        "sounds",
+        "like",
+        "personal",
+        "problem",
+        "just",
+        "accept"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Deal! Your couch legs and PlayStation are still in my truck, storage fee is five hundred!",
+      "anchors": [
+        "deal",
+        "your",
+        "couch",
+        "legs",
+        "playstation",
+        "still"
+      ]
+    }
+  ],
+  "id": "story_111",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, driving bass, sarcastic male vocals, 156 BPM, immediate vocals no intro",
+  "hook": "Begged for my truck, then billed me for pizza",
+  "cover_title": "THE FRIEND'S $220 MOVING-DAY PIZZA BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_111_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_111_video.mp4"
+}

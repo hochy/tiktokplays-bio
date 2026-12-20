@@ -1,0 +1,111 @@
+{
+  "title": "The Pickleball Partner's $240 Paddle Wear Bill",
+  "hook_sub": "He billed me for his own terrible backhand.",
+  "style": "driving 2000s skate-punk, crunchy power chords, punchy bass, sarcastic dual vocals, fast 155 BPM, immediate vocals no intro",
+  "tiktok_caption": "Imagine sending a $240 Venmo request because you rage-smashed your own paddle at rec pickleball \ud83d\udc80\ud83c\udfd3 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Venmo me two-forty right now, you ruined my carbon-fiber paddle during Tuesday's rec league.",
+      "anchors": [
+        "venmo",
+        "forty",
+        "right",
+        "ruined",
+        "carbon",
+        "fiber"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Dude, I never even touched your paddle, you literally slammed it on the concrete yourself!",
+      "anchors": [
+        "dude",
+        "never",
+        "even",
+        "touched",
+        "your",
+        "paddle"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Because you popped up a weak lob, so technically you caused my emotional paddle-slamming damages!",
+      "anchors": [
+        "because",
+        "popped",
+        "weak",
+        "technically",
+        "caused",
+        "emotional"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "We lost to two seventy-year-old retirees because you kept stepping straight into the kitchen!",
+      "anchors": [
+        "lost",
+        "seventy",
+        "year",
+        "retirees",
+        "because",
+        "kept"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That line judge was blind, and my pro-grade gear shouldn't suffer for your amateur footwork!",
+      "anchors": [
+        "that",
+        "line",
+        "judge",
+        "blind",
+        "grade",
+        "gear"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You bought that paddle off a guy in the parking lot for thirty-five bucks last week.",
+      "anchors": [
+        "bought",
+        "that",
+        "paddle",
+        "parking",
+        "thirty",
+        "five"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the invoice by Friday or I'm booting you from the whole Saturday morning group chat!",
+      "anchors": [
+        "invoice",
+        "friday",
+        "booting",
+        "from",
+        "whole",
+        "saturday"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Too late, I posted the security cam of your tantrum\u2014the retirees just made me captain!",
+      "anchors": [
+        "late",
+        "posted",
+        "security",
+        "your",
+        "tantrum",
+        "retirees"
+      ]
+    }
+  ],
+  "id": "story_114",
+  "style_prompt": "driving 2000s skate-punk, crunchy power chords, punchy bass, sarcastic dual vocals, fast 155 BPM, immediate vocals no intro",
+  "hook": "He billed me for his own terrible backhand.",
+  "cover_title": "THE PICKLEBALL PARTNER'S $240 PADDLE WEAR BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_114_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_114_video.mp4"
+}

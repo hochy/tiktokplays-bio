@@ -1,0 +1,133 @@
+{
+  "title": "The Mother-in-Law's $7,800 Baby Shower Hijack",
+  "slug": "mil_baby_shower_hijack",
+  "contact": {
+    "name": "Linda (Mother-in-Law)",
+    "initials": "L",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Chloe",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Thursday 9:42 PM",
+  "tiktok_caption": "Would you have warned her or let her pay the $7,800? \ud83d\udc40 #texts #textstory #drama #storytime #motherinlaw #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Quick heads up, I fixed your baby shower with the garden venue today. You can thank me later."
+        },
+        {
+          "sender": "me",
+          "text": "Fixed it? What are you talking about? Everything was already finalized."
+        },
+        {
+          "sender": "them",
+          "text": "Your little tea sandwich menu was embarrassing. I upgraded it to prime rib for ninety people."
+        },
+        {
+          "sender": "them",
+          "text": "Wire the extra $4,600 by 9 AM so they lock in the open bar."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Ninety people?! I only invited thirty-five. Who on earth did you add?"
+        },
+        {
+          "sender": "them",
+          "text": "My bridge club, my book group, and your husband's cousins. This is my first grandbaby, Chloe."
+        },
+        {
+          "sender": "me",
+          "text": "You had zero right to touch my event. Call them back and cancel your changes tonight."
+        },
+        {
+          "sender": "them",
+          "text": "I already mailed my invitations two weeks ago. Do not humiliate me in front of my friends."
+        },
+        {
+          "sender": "them",
+          "text": "You make good money, stop being cheap and pay the balance."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Actually, I already spoke to the venue manager at five o'clock. You didn't upgrade my contract."
+        },
+        {
+          "sender": "them",
+          "text": "Don't be ridiculous, I signed the paperwork in person this afternoon."
+        },
+        {
+          "sender": "me",
+          "text": "My contract is locked with a security PIN. You signed a brand new banquet agreement in your own name."
+        },
+        {
+          "sender": "me",
+          "text": "And they put your platinum card on file for the full $7,800."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait what?! The girl at the desk said she was linking it to the Miller shower!"
+        },
+        {
+          "sender": "me",
+          "text": "She linked the date, Linda. Not my wallet. And it's non-refundable within forty-eight hours."
+        },
+        {
+          "sender": "them",
+          "text": "That's a scam! I'm calling them to move your $3,200 deposit to my room."
+        },
+        {
+          "sender": "me",
+          "text": "You can't. I moved my actual shower to the botanical conservatory last Tuesday."
+        },
+        {
+          "sender": "them",
+          "text": "You did WHAT?! Then why are ninety people coming to the garden terrace on Saturday?!"
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Because you wanted to throw yourself a prime rib party. Enjoy hosting your bridge club."
+        },
+        {
+          "sender": "them",
+          "text": "Chloe please, I can't afford $7,800! Tell your husband to fix this!"
+        },
+        {
+          "sender": "me",
+          "text": "He's sitting right next to me laughing. He said save him a dinner roll."
+        },
+        {
+          "sender": "me",
+          "text": "Have fun at the baby shower with no baby. Goodnight, Linda."
+        }
+      ]
+    }
+  ],
+  "id": "texts_24_mil_baby_shower_hijack",
+  "date_iso": "2026-12-15"
+}

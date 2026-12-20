@@ -1,0 +1,111 @@
+{
+  "title": "The Uncle's $280 Thanksgiving Leftovers Invoice",
+  "hook_sub": "He billed me for turkey and missing plastic tubs",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, driving bass, sarcastic nasal male vocals, 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "He really sent an itemized invoice for Thanksgiving turkey and Tupperware \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey champ, I just sent a Venmo for two eighty covering turkey, stuffing, and my missing Tupperware.",
+      "anchors": [
+        "champ",
+        "just",
+        "sent",
+        "venmo",
+        "eighty",
+        "covering"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Uncle Gary, you literally shoved three foil trays into my trunk and begged me to take them.",
+      "anchors": [
+        "uncle",
+        "gary",
+        "literally",
+        "shoved",
+        "three",
+        "foil"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That was a hospitality loan, not a charity buffet, and those snap-lid containers cost forty bucks apiece.",
+      "anchors": [
+        "that",
+        "hospitality",
+        "loan",
+        "charity",
+        "buffet",
+        "those"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "They were recycled Country Crock butter tubs with your name Sharpied across the lid in giant letters.",
+      "anchors": [
+        "they",
+        "were",
+        "recycled",
+        "country",
+        "crock",
+        "butter"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay by Friday or I'm telling Grandma you raided the pantry and skipped out on dish duty.",
+      "anchors": [
+        "friday",
+        "telling",
+        "grandma",
+        "raided",
+        "pantry",
+        "skipped"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Weird threat, considering Grandma saw you hiding the good bourbon in your garage before dinner even started.",
+      "anchors": [
+        "weird",
+        "threat",
+        "considering",
+        "grandma",
+        "hiding",
+        "good"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Don't drag your grandmother into this, just send the cash and drop my vintage tubs on my porch.",
+      "anchors": [
+        "drag",
+        "your",
+        "grandmother",
+        "into",
+        "this",
+        "just"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Done! I left your butter tubs on your porch and Venmo-requested three hundred for fixing your Wi-Fi.",
+      "anchors": [
+        "done",
+        "left",
+        "your",
+        "butter",
+        "tubs",
+        "your"
+      ]
+    }
+  ],
+  "id": "story_101",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, driving bass, sarcastic nasal male vocals, 156 BPM, immediate vocals no intro",
+  "hook": "He billed me for turkey and missing plastic tubs",
+  "cover_title": "THE UNCLE'S $280 THANKSGIVING LEFTOVERS INVOICE",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_101_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_101_video.mp4"
+}

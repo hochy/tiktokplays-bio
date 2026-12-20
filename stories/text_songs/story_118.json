@@ -1,0 +1,111 @@
+{
+  "title": "The Neighbor's $340 Driveway Turnaround Toll",
+  "hook_sub": "He billed me per tire for a three-point turn",
+  "style": "fast 2000s skate-punk, crunchy palm-muted guitars, frantic snare, snarky male duet vocals, 158 BPM, immediate vocals no intro",
+  "tiktok_caption": "He really installed a Ring camera just to calculate my tire depreciation \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Just sent a Venmo for three forty, stop using my concrete apron to turn around.",
+      "anchors": [
+        "just",
+        "sent",
+        "venmo",
+        "three",
+        "forty",
+        "stop"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, you are charging me three hundred bucks because my bumper crossed your driveway edge?",
+      "anchors": [
+        "wait",
+        "charging",
+        "three",
+        "hundred",
+        "bucks",
+        "because"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I checked my Ring cam, seventeen three-point turns this month at twenty dollars a pop!",
+      "anchors": [
+        "checked",
+        "ring",
+        "seventeen",
+        "three",
+        "point",
+        "turns"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It is a dead-end street, Greg, literally every single delivery truck turns around right there!",
+      "anchors": [
+        "dead",
+        "street",
+        "greg",
+        "literally",
+        "every",
+        "single"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My driveway is custom stamped concrete, your Honda Civic tires are causing severe micro-fractures!",
+      "anchors": [
+        "driveway",
+        "custom",
+        "stamped",
+        "concrete",
+        "your",
+        "honda"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "First, it is regular gray cement, and second, the bottom six feet is city easement.",
+      "anchors": [
+        "first",
+        "regular",
+        "gray",
+        "cement",
+        "second",
+        "bottom"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the invoice by Friday night or I am billing you for emotional driveway distress!",
+      "anchors": [
+        "invoice",
+        "friday",
+        "night",
+        "billing",
+        "emotional",
+        "driveway"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Cool, I just called the city\u2014your unpermitted driveway extension is getting jackhammered Monday morning!",
+      "anchors": [
+        "cool",
+        "just",
+        "called",
+        "city",
+        "your",
+        "unpermitted"
+      ]
+    }
+  ],
+  "id": "story_118",
+  "style_prompt": "fast 2000s skate-punk, crunchy palm-muted guitars, frantic snare, snarky male duet vocals, 158 BPM, immediate vocals no intro",
+  "hook": "He billed me per tire for a three-point turn",
+  "cover_title": "THE NEIGHBOR'S $340 DRIVEWAY TURNAROUND TOLL",
+  "contact_name": "Neighbor",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_118_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_118_video.mp4"
+}

@@ -1,0 +1,59 @@
+{
+  "title": "The Mandatory Home Office Webcam Cover Ban",
+  "tiktok_caption": "A VP tried to ban webcam covers for random remote 'presence checks' until a security engineer replied-all with the compliance receipts. Drop a follow for daily drama at 3 PM #workplacedrama #corporatelife #corporateemails #remotework #maliciouscompliance",
+  "slides": [
+    {
+      "category": "WORKPLACE DRAMA \u2022 SURVEILLANCE",
+      "slide_num": "1 / 3",
+      "initials": "DV",
+      "avatar_bg1": "#FF3B30",
+      "avatar_bg2": "#FF9500",
+      "sender_name": "Derek Vance",
+      "timestamp": "Friday at 9:14 AM",
+      "recipient": "All Remote Staff <remote@vanguardops.com>",
+      "cc": "None",
+      "subject": "MANDATORY: Removal of All Laptop Webcam Covers",
+      "body": "Team,\n\nEffective Monday, all physical webcam covers and tape must be permanently removed from laptops used for remote work. Our new engagement software requires unobstructed lens access for random presence checks during business hours.\n\nIf a check flags a blocked lens, that day will be docked as unpaid leave. Transparency is non-negotiable if you want to keep working from home.\n\nBest,\nDerek Vance\nVP of Operations",
+      "swipe_text": "SWIPE TO SEE SECURITY'S REPLY-ALL",
+      "voice": "en-US-GuyNeural",
+      "speech_text": "At nine fourteen Friday morning, VP of Operations Derek Vance emailed all remote staff with a creepy new mandate. Team, effective Monday, all physical webcam covers and tape must be permanently removed from laptops used for remote work. Our new engagement software requires unobstructed lens access for random presence checks during business hours. If a check flags a blocked lens, that day will be docked as unpaid leave. Transparency is non-negotiable if you want to keep working from home. Best, Derek Vance."
+    },
+    {
+      "category": "WORKPLACE DRAMA \u2022 RECEIPTS",
+      "slide_num": "2 / 3",
+      "initials": "ML",
+      "avatar_bg1": "#007AFF",
+      "avatar_bg2": "#5856D6",
+      "sender_name": "Maya Lin",
+      "timestamp": "Friday at 9:34 AM",
+      "recipient": "Derek Vance <dvance@vanguardops.com>, All Remote Staff <remote@vanguardops.com>",
+      "cc": "Legal <legal@vanguardops.com>, InfoSec <infosec@vanguardops.com>, Elena Rostova <ceo@vanguardops.com>",
+      "subject": "Re: MANDATORY: Removal of All Laptop Webcam Covers",
+      "body": "Hi Derek,\n\nLooping in Legal, InfoSec, and Elena. Section 4.2 of our ISO-27001 handbook actually mandates physical webcam shutters on all endpoints, and our enterprise clients audit us on it.\n\nAdditionally, unauthorized remote camera activation inside private residences violates state wiretapping laws, and docking salaried exempt pay is illegal under the FLSA. Did Legal approve this vendor?\n\nThanks,\nMaya Lin",
+      "swipe_text": "SWIPE TO SEE THE CEO'S RESPONSE",
+      "voice": "en-US-AriaNeural",
+      "speech_text": "Twenty minutes later, Senior Security Engineer Maya Lin hit reply-all and looped in Legal, InfoSec, and the CEO. Hi Derek, looping in Legal, InfoSec, and Elena. Section 4.2 of our ISO-27001 handbook actually mandates physical webcam shutters on all endpoints, and our enterprise clients audit us on it. Additionally, unauthorized remote camera activation inside private residences violates state wiretapping laws, and docking salaried exempt pay is illegal under the FLSA. Did Legal approve this vendor? Thanks, Maya Lin."
+    },
+    {
+      "category": "WORKPLACE DRAMA \u2022 KARMA",
+      "slide_num": "3 / 3",
+      "initials": "ER",
+      "avatar_bg1": "#34C759",
+      "avatar_bg2": "#30B0C7",
+      "sender_name": "Elena Rostova",
+      "timestamp": "Friday at 11:52 AM",
+      "recipient": "All Remote Staff <remote@vanguardops.com>",
+      "cc": "Derek Vance <dvance@vanguardops.com>, Legal <legal@vanguardops.com>, HR <hr@vanguardops.com>",
+      "subject": "Re: MANDATORY: Removal of All Laptop Webcam Covers",
+      "body": "Team,\n\nDisregard Derek's email immediately. Neither Legal nor InfoSec approved this software, and no one will ever be monitored without consent or have pay docked.\n\nPlease keep your webcam shutters closed whenever you are not actively on a call. Derek's vendor contract has been terminated, and he is meeting with HR and General Counsel at 1 PM to discuss unauthorized surveillance policies.\n\nBest,\nElena Rostova\nCEO",
+      "swipe_text": "FOLLOW FOR DAILY WORKPLACE DRAMA",
+      "voice": "en-US-ChristopherNeural",
+      "speech_text": "Just before noon, CEO Elena Rostova stepped in and shut the whole thing down. Team, disregard Derek's email immediately. Neither Legal nor InfoSec approved this software, and no one will ever be monitored without consent or have pay docked. Please keep your webcam shutters closed whenever you are not actively on a call. Derek's vendor contract has been terminated, and he is meeting with HR and General Counsel at 1 PM to discuss unauthorized surveillance policies. Best, Elena Rostova."
+    }
+  ],
+  "id": "email_46",
+  "hour": "15",
+  "min": "00",
+  "day": 18,
+  "date_iso": "2026-12-18"
+}

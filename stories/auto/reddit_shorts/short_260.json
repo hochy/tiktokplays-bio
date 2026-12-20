@@ -1,0 +1,31 @@
+{
+  "id": "short_260",
+  "subreddit": "r/pettyrevenge",
+  "author": "u/PivotTablePhantom",
+  "time_str": "4 hr. ago",
+  "upvotes": "51.7k",
+  "comments": "3.1k",
+  "voice": "en-US-GuyNeural",
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "title": "A smug coworker kept deleting my name from my monthly reports to claim credit, until I hid a surprise inside the spreadsheet.",
+  "body": "For six months, a senior analyst on my team named Derek kept asking me to email him my raw monthly revenue spreadsheets every Thursday afternoon so he could double-check them. Every Friday morning, he would present my exact charts to the regional director with his own name plastered on the cover slide. Whenever I mentioned it, he laughed and said junior staff should be grateful for the mentorship. So last Thursday, I built a clean summary tab that looked completely normal, except I linked the main header to a hidden cell using a simple clock formula. Before nine in the morning on Friday, it displayed the normal title. At nine-fifteen, right in the middle of his presentation, the giant bold banner automatically switched to read, Prepared exclusively by Maya, ask Derek how this formula works. The entire conference room froze. The regional director squinted at the screen and asked Derek to explain the calculation. Derek stammered for thirty agonizing seconds before closing his laptop. I got promoted to senior analyst the following Monday.",
+  "tags": [
+    "#shorts",
+    "#reddit",
+    "#pettyrevenge",
+    "#officedrama",
+    "#karma"
+  ],
+  "schedule": {
+    "date_iso": "2026-12-26",
+    "yt_date": "Dec 26, 2026",
+    "yt_time": "4:00 PM",
+    "day": 26,
+    "vol": "Vol. 26",
+    "related_vol": 26,
+    "tt_day": 26,
+    "tt_hour": "16",
+    "tt_min": "00"
+  },
+  "related_vol": 26
+}

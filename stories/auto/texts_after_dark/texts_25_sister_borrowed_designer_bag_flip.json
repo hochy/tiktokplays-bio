@@ -1,0 +1,133 @@
+{
+  "title": "My Sister's $950 'Borrowed' Designer Bag Flip",
+  "slug": "sister_borrowed_designer_bag_flip",
+  "contact": {
+    "name": "Chloe (Sister)",
+    "initials": "C",
+    "avatar_bg": "#AF52DE",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Friday 9:42 PM",
+  "tiktok_caption": "Would you have called the police on your own sister for this? #texts #textstory #drama #storytime #entitledsister #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey don't freak out, but your vintage Gucci bag got stolen off my chair at the rooftop bar tonight."
+        },
+        {
+          "sender": "me",
+          "text": "What?? You told me you were only borrowing it for a two-hour work dinner."
+        },
+        {
+          "sender": "them",
+          "text": "Plans changed! Anyway, you need to file a renter's insurance claim tomorrow and say it was stolen from your car."
+        },
+        {
+          "sender": "them",
+          "text": "Also can you Venmo me $150? My whole night was ruined looking for it and I had to stress-order Uber Eats."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "You want me to commit insurance fraud AND pay you $150 because you lost my $2,400 bag?"
+        },
+        {
+          "sender": "them",
+          "text": "Stop being so dramatic and materialistic. You literally never even wear it, it just sits in your closet."
+        },
+        {
+          "sender": "them",
+          "text": "If you file the claim, insurance cuts you a check for two grand and we can split it. Everybody wins."
+        },
+        {
+          "sender": "me",
+          "text": "That bag was Grandma's. I'm not committing a felony so you can pocket a thousand dollars."
+        },
+        {
+          "sender": "them",
+          "text": "Wow, choosing a purse over your own sister. You're actually pathetic, Maya."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Relax, I don't need to file a claim. I already know exactly where the bag is."
+        },
+        {
+          "sender": "them",
+          "text": "Wait what? Did the bar call you? I gave them my number."
+        },
+        {
+          "sender": "me",
+          "text": "No, the AirTag I sewed inside the lining pinged at Luxe Consignment on 4th Street at 3:15 PM today."
+        },
+        {
+          "sender": "me",
+          "text": "I just got off the phone with the manager. He sent me a copy of the seller's ID and the $950 cash receipt. Nice photo, Chloe."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Maya please stop. Don't do anything crazy, I can explain."
+        },
+        {
+          "sender": "them",
+          "text": "My credit card got declined for my Miami trip next week and I panicked! I was gonna buy it back next month!"
+        },
+        {
+          "sender": "me",
+          "text": "You were literally just telling me to fake a police report ten seconds ago."
+        },
+        {
+          "sender": "them",
+          "text": "I'm begging you, do NOT tell Mom and Dad. I'll go back to the shop first thing in the morning and return the cash."
+        },
+        {
+          "sender": "them",
+          "text": "Please pick up the phone, I'm shaking right now."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Save the gas. I already met an officer at the shop an hour ago and picked up Grandma's bag."
+        },
+        {
+          "sender": "me",
+          "text": "The store owner is pressing charges for selling stolen property so he can get his $950 back."
+        },
+        {
+          "sender": "them",
+          "text": "ARE YOU SERIOUS?! You're ruining my life over a purse!!"
+        },
+        {
+          "sender": "me",
+          "text": "Oh, and I dropped the receipt in the family group chat right before Mom wired you $1,000 for your 'car repair.' Enjoy Miami."
+        }
+      ]
+    }
+  ],
+  "id": "texts_25_sister_borrowed_designer_bag_flip",
+  "date_iso": "2026-12-16"
+}

@@ -1,0 +1,111 @@
+{
+  "title": "The Carpool Coworker's Starbucks Detour Meltdown",
+  "hook_sub": "He never paid gas and demanded daily Starbucks detours",
+  "style": "driving 2000s pop-punk, crunchy power chords, punchy bassline, sarcastic dual male vocals, fast 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "Bro really thought free rides came with a personal Starbucks chauffeur \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Dude you drove right past my driveway! I was standing there holding my tuna melt!",
+      "anchors": [
+        "dude",
+        "drove",
+        "right",
+        "past",
+        "driveway",
+        "standing"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You haven't paid gas money since March and my backseat smells like hot canned fish!",
+      "anchors": [
+        "haven",
+        "paid",
+        "money",
+        "since",
+        "march",
+        "backseat"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I give you great morning conversation! Plus I need my iced caramel oat latte first!",
+      "anchors": [
+        "give",
+        "great",
+        "morning",
+        "conversation",
+        "plus",
+        "need"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your twenty-minute Starbucks detour made me late three times while you venmoed me zero!",
+      "anchors": [
+        "your",
+        "twenty",
+        "minute",
+        "starbucks",
+        "detour",
+        "made"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Turn around right now or I'm telling HR you stranded a coworker in the rain!",
+      "anchors": [
+        "turn",
+        "around",
+        "right",
+        "telling",
+        "stranded",
+        "coworker"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead and email HR, I already forwarded them your texts about clocking in late!",
+      "anchors": [
+        "ahead",
+        "email",
+        "already",
+        "forwarded",
+        "them",
+        "your"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Wait what?! You wouldn't dare! Fine, I'll buy you a small black coffee tomorrow!",
+      "anchors": [
+        "wait",
+        "what",
+        "wouldn",
+        "dare",
+        "fine",
+        "small"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Save your two bucks for an Uber, I just moved to remote work this morning!",
+      "anchors": [
+        "save",
+        "your",
+        "bucks",
+        "uber",
+        "just",
+        "moved"
+      ]
+    }
+  ],
+  "id": "story_94",
+  "style_prompt": "driving 2000s pop-punk, crunchy power chords, punchy bassline, sarcastic dual male vocals, fast 156 BPM, immediate vocals no intro",
+  "hook": "He never paid gas and demanded daily Starbucks detours",
+  "cover_title": "THE CARPOOL COWORKER'S STARBUCKS DETOUR MELTDOWN",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_94_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_94_video.mp4"
+}

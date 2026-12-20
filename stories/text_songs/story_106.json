@@ -1,0 +1,111 @@
+{
+  "title": "The Neighbor's $260 BBQ Smoke Cleaning Bill",
+  "hook_sub": "She billed me $260 for backyard barbecue smoke.",
+  "style": "fast 2000s skate-punk, crunchy palm-muted guitars, punchy bass, sarcastic dual vocals, 158 BPM, immediate vocals no intro",
+  "tiktok_caption": "She really sent a dry-cleaning invoice over backyard ribs \ud83d\udc80\ud83d\udd25 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, I just Venmo requested two-sixty because your Sunday barbecue smoke ruined all my patio cushions!",
+      "anchors": [
+        "just",
+        "venmo",
+        "requested",
+        "sixty",
+        "because",
+        "your"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, you are billing me two hundred sixty bucks because the wind blew hickory across your fence?",
+      "anchors": [
+        "wait",
+        "billing",
+        "hundred",
+        "sixty",
+        "bucks",
+        "because"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It is a nuisance violation! My linen pillows smell like mesquite and my outdoor rug is practically ruined!",
+      "anchors": [
+        "nuisance",
+        "violation",
+        "linen",
+        "pillows",
+        "smell",
+        "like"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "First of all, I used applewood, not mesquite, and second, your cushions are literally waterproof patio plastic!",
+      "anchors": [
+        "first",
+        "used",
+        "applewood",
+        "mesquite",
+        "second",
+        "your"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Do not get smart with me! Pay the dry-cleaning bill tonight or I am reporting you to HOA!",
+      "anchors": [
+        "smart",
+        "with",
+        "cleaning",
+        "bill",
+        "tonight",
+        "reporting"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead and call them, just make sure you mention the two full plates your husband grabbed!",
+      "anchors": [
+        "ahead",
+        "call",
+        "them",
+        "just",
+        "make",
+        "sure"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Excuse me?! Greg was mowing the back lawn all afternoon, he never even stepped foot in your yard!",
+      "anchors": [
+        "excuse",
+        "greg",
+        "mowing",
+        "back",
+        "lawn",
+        "afternoon"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Check your fridge for my blue Tupperware, Greg traded your HOA complaint for half a rack of ribs!",
+      "anchors": [
+        "check",
+        "your",
+        "fridge",
+        "blue",
+        "tupperware",
+        "greg"
+      ]
+    }
+  ],
+  "id": "story_106",
+  "style_prompt": "fast 2000s skate-punk, crunchy palm-muted guitars, punchy bass, sarcastic dual vocals, 158 BPM, immediate vocals no intro",
+  "hook": "She billed me $260 for backyard barbecue smoke.",
+  "cover_title": "THE NEIGHBOR'S $260 BBQ SMOKE CLEANING BILL",
+  "contact_name": "Neighbor",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_106_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_106_video.mp4"
+}

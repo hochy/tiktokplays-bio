@@ -1,0 +1,111 @@
+{
+  "title": "The Potluck Host's $175 Tupperware Rental Bill",
+  "hook_sub": "She billed me $175 for a margarine tub",
+  "style": "driving 2000s pop-punk, crunchy power chords, punchy bassline, sarcastic male vocals, fast 154 BPM, immediate vocals no intro",
+  "tiktok_caption": "Imagine charging $175 rent for a Country Crock tub you threw away yourself \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, you took home my plastic bowl last Sunday, so you owe one seventy-five in rental fees.",
+      "anchors": [
+        "took",
+        "home",
+        "plastic",
+        "bowl",
+        "last",
+        "sunday"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "It was a faded Country Crock tub full of lukewarm coleslaw you begged me to take.",
+      "anchors": [
+        "faded",
+        "country",
+        "crock",
+        "full",
+        "lukewarm",
+        "coleslaw"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That container is a vintage heirloom and my hourly dish-tracking rate is twenty-five bucks a day.",
+      "anchors": [
+        "that",
+        "container",
+        "vintage",
+        "heirloom",
+        "hourly",
+        "dish"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You literally wrote 'do not return' on the lid in thick black Sharpie before I left.",
+      "anchors": [
+        "literally",
+        "wrote",
+        "return",
+        "thick",
+        "black",
+        "sharpie"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That was sarcastic, obviously, and now my meal-prep rotation is completely ruined until you pay up.",
+      "anchors": [
+        "that",
+        "sarcastic",
+        "obviously",
+        "meal",
+        "prep",
+        "rotation"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I washed it, stacked it, and left it on your porch Tuesday morning at seven sharp.",
+      "anchors": [
+        "washed",
+        "stacked",
+        "left",
+        "your",
+        "porch",
+        "tuesday"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Well, I threw it away thinking it was trash, so now you owe a replacement fee!",
+      "anchors": [
+        "well",
+        "threw",
+        "away",
+        "thinking",
+        "trash",
+        "replacement"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Great, I just Venmo-requested three bucks for the butter tub\u2014pay up or I'm billing for coleslaw!",
+      "anchors": [
+        "great",
+        "just",
+        "venmo",
+        "requested",
+        "three",
+        "bucks"
+      ]
+    }
+  ],
+  "id": "story_112",
+  "style_prompt": "driving 2000s pop-punk, crunchy power chords, punchy bassline, sarcastic male vocals, fast 154 BPM, immediate vocals no intro",
+  "hook": "She billed me $175 for a margarine tub",
+  "cover_title": "THE POTLUCK HOST'S $175 TUPPERWARE RENTAL BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_112_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_112_video.mp4"
+}

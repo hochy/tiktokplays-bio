@@ -1,0 +1,59 @@
+{
+  "title": "The Mandatory Restroom Badge Tap Timer Policy",
+  "tiktok_caption": "This VP tried to put a four-minute timer on the office bathroom and dock PTO for going over. He forgot Compliance was on the email thread. Drop a follow for daily drama at 3 PM #workplacedrama #corporatelife #corporateemails #toxicboss #hrnightmare",
+  "slides": [
+    {
+      "category": "WORKPLACE DRAMA \u2022 MICROMANAGEMENT",
+      "slide_num": "1 / 3",
+      "initials": "MV",
+      "avatar_bg1": "#FF3B30",
+      "avatar_bg2": "#FF9500",
+      "sender_name": "Marcus Vance",
+      "timestamp": "Tuesday at 8:42 AM",
+      "recipient": "All Staff <all-staff@veridianlogistics.com>",
+      "cc": "None",
+      "subject": "MANDATORY: New Restroom Badge-Out Protocol",
+      "body": "Team,\n\nStarting tomorrow at 8:00 AM, every employee must tap their badge on the new hallway scanners before entering any restroom.\n\nTrips exceeding four minutes will automatically deduct fifteen minutes of PTO in fifteen-minute increments. Productivity is a shared responsibility, and unlogged hallway loitering stops today.\n\nFailure to badge out will result in an immediate formal write-up. No exceptions.\n\nMarcus Vance\nVP of Operations",
+      "swipe_text": "SWIPE FOR THE REPLY-ALL DESTRUCTION \u2192",
+      "voice": "en-US-GuyNeural",
+      "speech_text": "Tuesday morning, the VP of Operations sent this outrageous email to the entire company. Team, starting tomorrow at 8:00 AM, every employee must tap their badge on the new hallway scanners before entering any restroom. Trips exceeding four minutes will automatically deduct fifteen minutes of PTO in fifteen-minute increments. Productivity is a shared responsibility, and unlogged hallway loitering stops today. Failure to badge out will result in an immediate formal write-up. No exceptions. Marcus Vance, VP of Operations."
+    },
+    {
+      "category": "WORKPLACE DRAMA \u2022 REPLY ALL",
+      "slide_num": "2 / 3",
+      "initials": "ER",
+      "avatar_bg1": "#007AFF",
+      "avatar_bg2": "#5856D6",
+      "sender_name": "Elena Rostova",
+      "timestamp": "Tuesday at 9:18 AM",
+      "recipient": "Marcus Vance <m.vance@veridianlogistics.com>; All Staff <all-staff@veridianlogistics.com>",
+      "cc": "Legal Counsel <legal@veridianlogistics.com>; Human Resources <hr@veridianlogistics.com>; David Chen <d.chen@veridianlogistics.com>",
+      "subject": "Re: MANDATORY: New Restroom Badge-Out Protocol",
+      "body": "Hi Marcus,\n\nQuick compliance check before tomorrow's rollout. Under OSHA Standard 1910.141, employers cannot impose unreasonable restrictions on restroom access, and the FLSA requires short breaks under twenty minutes to be paid.\n\nDeducting PTO for a five-minute bathroom trip is a federal wage violation. I have attached the Department of Labor fact sheet and looped in Legal so they can review the penalties before you activate those scanners.\n\nBest,\nElena",
+      "swipe_text": "SWIPE FOR THE CEO'S RESPONSE \u2192",
+      "voice": "en-US-AriaNeural",
+      "speech_text": "Thirty-six minutes later, a senior compliance analyst hit reply-all and copied Legal, HR, and the CEO. Hi Marcus, quick compliance check before tomorrow's rollout. Under OSHA Standard 1910.141, employers cannot impose unreasonable restrictions on restroom access, and the FLSA requires short breaks under twenty minutes to be paid. Deducting PTO for a five-minute bathroom trip is a federal wage violation. I have attached the Department of Labor fact sheet and looped in Legal so they can review the penalties before you activate those scanners. Best, Elena."
+    },
+    {
+      "category": "WORKPLACE DRAMA \u2022 CEO INTERVENES",
+      "slide_num": "3 / 3",
+      "initials": "DC",
+      "avatar_bg1": "#34C759",
+      "avatar_bg2": "#30B0C7",
+      "sender_name": "David Chen",
+      "timestamp": "Tuesday at 10:05 AM",
+      "recipient": "All Staff <all-staff@veridianlogistics.com>",
+      "cc": "Legal Counsel <legal@veridianlogistics.com>; Human Resources <hr@veridianlogistics.com>",
+      "subject": "Re: MANDATORY: New Restroom Badge-Out Protocol",
+      "body": "Team,\n\nPlease disregard Marcus's email entirely. No restroom scanners are being activated, and no PTO will ever be deducted for using the bathroom.\n\nThis policy was never approved by Legal, HR, or executive leadership. Facilities is removing the hallway hardware this afternoon. Marcus will be stepping back from operations policy while he completes mandatory labor law training with HR.\n\nThank you, Elena, for flagging this immediately.\n\nDavid Chen\nChief Executive Officer",
+      "swipe_text": "FOLLOW FOR DAILY WORKPLACE DRAMA",
+      "voice": "en-US-ChristopherNeural",
+      "speech_text": "Less than an hour later, the CEO stepped in and ended the policy on the spot. Team, please disregard Marcus's email entirely. No restroom scanners are being activated, and no PTO will ever be deducted for using the bathroom. This policy was never approved by Legal, HR, or executive leadership. Facilities is removing the hallway hardware this afternoon. Marcus will be stepping back from operations policy while he completes mandatory labor law training with HR. Thank you, Elena, for flagging this immediately. David Chen, Chief Executive Officer."
+    }
+  ],
+  "id": "email_50",
+  "hour": "15",
+  "min": "00",
+  "day": 22,
+  "date_iso": "2026-12-22"
+}

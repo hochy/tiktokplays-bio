@@ -1,0 +1,111 @@
+{
+  "title": "The Gym Bro's $250 B-Roll Venmo Request",
+  "hook_sub": "He blocked three racks then billed me for lighting",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, punchy bass, sarcastic male vocals, 158 BPM, immediate vocals no intro",
+  "tiktok_caption": "He really thought he owned the whole weight room until the security footage dropped \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey bro, you walked right through my squat set and totally ruined my tripod lighting.",
+      "anchors": [
+        "walked",
+        "right",
+        "through",
+        "squat",
+        "totally",
+        "ruined"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You stretched caution tape across three public racks just to film yourself lifting ninety pounds.",
+      "anchors": [
+        "stretched",
+        "caution",
+        "tape",
+        "across",
+        "three",
+        "public"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I have forty thousand followers, so I just sent a two-fifty Venmo for lost content.",
+      "anchors": [
+        "have",
+        "forty",
+        "thousand",
+        "followers",
+        "just",
+        "sent"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You billed me two hundred fifty bucks because I grabbed a twenty-five pound plate nearby?",
+      "anchors": [
+        "billed",
+        "hundred",
+        "fifty",
+        "bucks",
+        "because",
+        "grabbed"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay it by five or I'm blasting your face to my whole fitness community tonight.",
+      "anchors": [
+        "five",
+        "blasting",
+        "your",
+        "face",
+        "whole",
+        "fitness"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead and post the raw clip where you dropped the bar on your tripod.",
+      "anchors": [
+        "ahead",
+        "post",
+        "clip",
+        "where",
+        "dropped",
+        "your"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Wait, you weren't even filming me, how the hell would you have that angle bro?",
+      "anchors": [
+        "wait",
+        "weren",
+        "even",
+        "filming",
+        "hell",
+        "would"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I'm the gym manager reviewing the security cam, and your membership was just permanently revoked.",
+      "anchors": [
+        "manager",
+        "reviewing",
+        "security",
+        "your",
+        "membership",
+        "just"
+      ]
+    }
+  ],
+  "id": "story_95",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, punchy bass, sarcastic male vocals, 158 BPM, immediate vocals no intro",
+  "hook": "He blocked three racks then billed me for lighting",
+  "cover_title": "THE GYM BRO'S $250 B-ROLL VENMO REQUEST",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_95_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_95_video.mp4"
+}

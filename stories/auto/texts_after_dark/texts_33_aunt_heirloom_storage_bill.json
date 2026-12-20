@@ -1,0 +1,129 @@
+{
+  "title": "The Aunt's $740 Family Heirloom Storage Bill",
+  "slug": "aunt_heirloom_storage_bill",
+  "contact": {
+    "name": "Aunt Linda (Relative)",
+    "initials": "AL",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Sunday 7:42 PM",
+  "tiktok_caption": "Would you pay your aunt $740 to pick up your own inheritance? \ud83d\udc80 #texts #textstory #drama #storytime #entitledfamily #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Maya, I just sent a Venmo request for $740. Please pay it tonight."
+        },
+        {
+          "sender": "me",
+          "text": "$740 for what? I just picked up Grandma's china cabinet yesterday."
+        },
+        {
+          "sender": "them",
+          "text": "Twenty-four months of storage at $30 a month, plus a $20 driveway fee."
+        },
+        {
+          "sender": "me",
+          "text": "You're billing me for Grandma's cabinet? You begged to keep it in your dining room!"
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Storage units cost twice that. I'm giving you the family discount."
+        },
+        {
+          "sender": "me",
+          "text": "It held your holiday plates for two years! You never mentioned a fee."
+        },
+        {
+          "sender": "them",
+          "text": "I redecorated and moved it to the garage. Pay up or I tell the family you stole it."
+        },
+        {
+          "sender": "me",
+          "text": "You really want the whole family auditing Grandma's estate right now?"
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Don't threaten me. I'm the only one who cared for Grandma's things."
+        },
+        {
+          "sender": "me",
+          "text": "Really? Because I found the original estate appraisal taped under the bottom drawer."
+        },
+        {
+          "sender": "me",
+          "text": "It lists six solid sterling silver candlesticks locked inside the top shelf."
+        },
+        {
+          "sender": "me",
+          "text": "All I found were six cheap knockoffs with the discount store sticker still on them."
+        },
+        {
+          "sender": "me",
+          "text": "The price tag is dated last October. Grandma passed away three years ago."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait. Hold on. I took the real ones out to get them polished!"
+        },
+        {
+          "sender": "them",
+          "text": "I completely forgot to put them back before you came over."
+        },
+        {
+          "sender": "them",
+          "text": "Just ignore the $740 Venmo, okay? I'll bring the silver by tomorrow."
+        },
+        {
+          "sender": "me",
+          "text": "Too late. I already sent the photos and your Venmo demand to Uncle Mark."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "You sent that to Mark?! He's the estate executor, Maya, delete it!"
+        },
+        {
+          "sender": "me",
+          "text": "Can't. He already called the family lawyer and screenshot your $740 storage bill."
+        },
+        {
+          "sender": "me",
+          "text": "He's pulling into your driveway in ten minutes to collect the real silver."
+        },
+        {
+          "sender": "me",
+          "text": "And he's deducting $740 from your share of the estate for the knockoff swap. Enjoy the discount."
+        }
+      ]
+    }
+  ],
+  "id": "texts_33_aunt_heirloom_storage_bill",
+  "date_iso": "2026-12-24"
+}

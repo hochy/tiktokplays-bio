@@ -1,0 +1,111 @@
+{
+  "title": "The $340 Birthday Dinner Even-Split Venmo Ambush",
+  "hook_sub": "She ordered wagyu and tequila, I had a salad",
+  "style": "fast 2000s pop-punk duet, crunchy power chords, punchy bassline, sarcastic male and female vocals, 154 BPM, immediate vocals no intro",
+  "tiktok_caption": "She really thought I was funding her lobster tower on a Tuesday night \ud83d\ude2d\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey babe, I just sent your three-forty Venmo request for my birthday dinner split tonight!",
+      "anchors": [
+        "babe",
+        "just",
+        "sent",
+        "your",
+        "three",
+        "forty"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Three hundred forty bucks? I literally ordered one fourteen-dollar Caesar salad and a tap water.",
+      "anchors": [
+        "three",
+        "hundred",
+        "forty",
+        "bucks",
+        "literally",
+        "ordered"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "We agreed on an even split for the table, stop making my special night awkward!",
+      "anchors": [
+        "agreed",
+        "even",
+        "split",
+        "table",
+        "stop",
+        "making"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You ordered three lobster tails, wagyu steak, and six shots of Patron for your boyfriend!",
+      "anchors": [
+        "ordered",
+        "three",
+        "lobster",
+        "tails",
+        "wagyu",
+        "steak"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It was my twenty-sixth birthday, real friends don't nickel-and-dime over a few tiny appetizers!",
+      "anchors": [
+        "twenty",
+        "sixth",
+        "birthday",
+        "real",
+        "friends",
+        "nickel"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your tiny appetizers cost more than my car payment, and you invited twelve total strangers.",
+      "anchors": [
+        "your",
+        "tiny",
+        "appetizers",
+        "cost",
+        "more",
+        "than"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the Venmo by midnight or I am blasting you on my Instagram story tomorrow!",
+      "anchors": [
+        "venmo",
+        "midnight",
+        "blasting",
+        "instagram",
+        "story",
+        "tomorrow"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead, I already posted the itemized receipt and tagged your boyfriend's actual fianc\u00e9e!",
+      "anchors": [
+        "ahead",
+        "already",
+        "posted",
+        "itemized",
+        "receipt",
+        "tagged"
+      ]
+    }
+  ],
+  "id": "story_97",
+  "style_prompt": "fast 2000s pop-punk duet, crunchy power chords, punchy bassline, sarcastic male and female vocals, 154 BPM, immediate vocals no intro",
+  "hook": "She ordered wagyu and tequila, I had a salad",
+  "cover_title": "THE $340 BIRTHDAY DINNER EVEN-SPLIT VENMO AMBUSH",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_97_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_97_video.mp4"
+}

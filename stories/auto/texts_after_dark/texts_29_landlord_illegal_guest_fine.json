@@ -1,0 +1,129 @@
+{
+  "title": "The Landlord's $1,900 Illegal Guest Fine",
+  "slug": "landlord_illegal_guest_fine",
+  "contact": {
+    "name": "Greg (Landlord)",
+    "initials": "G",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Tuesday 9:42 PM",
+  "tiktok_caption": "Wait until you find out who her 'secret boyfriend' actually is \ud83d\udc80 #texts #textstory #drama #storytime #landlord #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Just emailed you an invoice for $1,900. Pay it by Friday or I start eviction."
+        },
+        {
+          "sender": "me",
+          "text": "Excuse me? My rent is already paid for the month. What is $1,900 for?"
+        },
+        {
+          "sender": "them",
+          "text": "Unauthorized guest fee. I saw your boyfriend coming into your unit three times this week."
+        },
+        {
+          "sender": "me",
+          "text": "I don't even have a boyfriend. And how are you tracking who walks to my door?"
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Don't play dumb, Maya. The guy in the navy polo with the clipboard."
+        },
+        {
+          "sender": "them",
+          "text": "I put a hidden motion camera in the hallway vent last month to protect my investment."
+        },
+        {
+          "sender": "me",
+          "text": "You put a secret camera outside my apartment door without telling any of the tenants?"
+        },
+        {
+          "sender": "them",
+          "text": "My building, my rules. Clause 8 bans unregistered guests, so pay the $1,900 by Friday."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Greg, you might want to zoom in on that navy polo before you send another threat."
+        },
+        {
+          "sender": "them",
+          "text": "I don't care where he works. He's not on the lease, so you owe me."
+        },
+        {
+          "sender": "me",
+          "text": "That logo on his shirt says City Code Enforcement. He's the housing inspector I called."
+        },
+        {
+          "sender": "me",
+          "text": "Remember the black mold and broken radiator you ignored for two months? He took forty photos."
+        },
+        {
+          "sender": "me",
+          "text": "He also noticed your unpermitted basement studio on his way out and tagged the door."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait. You let a city inspector into my building without giving me 24 hours notice?!"
+        },
+        {
+          "sender": "me",
+          "text": "I invited him into my own apartment. The hallway and basement were his bonus discoveries."
+        },
+        {
+          "sender": "them",
+          "text": "Maya, please call him back and tell him I'm fixing the radiator tomorrow morning."
+        },
+        {
+          "sender": "them",
+          "text": "Forget the $1,900 fine. I'll even comp your next month of rent if you drop this."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Too late. I just forwarded screenshots of your texts to the inspector and the tenant board."
+        },
+        {
+          "sender": "them",
+          "text": "Why would you do that?! I literally just offered you a free month of rent!"
+        },
+        {
+          "sender": "me",
+          "text": "Because admitting to a hidden hallway camera and a retaliatory fine in writing is pure gold."
+        },
+        {
+          "sender": "me",
+          "text": "Oh, and the city just issued a $12,000 stop-work order on your basement. Have a great night."
+        }
+      ]
+    }
+  ],
+  "id": "texts_29_landlord_illegal_guest_fine",
+  "date_iso": "2026-12-20"
+}

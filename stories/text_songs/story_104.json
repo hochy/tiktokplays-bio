@@ -1,0 +1,111 @@
+{
+  "title": "The Dog-Park Karen's $320 Mud Grooming Bill",
+  "hook_sub": "Her purebred doodle belly-flopped, so she billed my rescue",
+  "style": "fast 2000s skate-punk, crunchy power chords, punchy bassline, sarcastic male and female duet vocals, 158 BPM, immediate vocals no intro",
+  "tiktok_caption": "She tried to Venmo me $320 for her own dog's puddle dive and forgot about the 4K park cam \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Your mutt splashed mud on my purebred doodle, so I'm Venmoing you three-twenty for emergency grooming.",
+      "anchors": [
+        "your",
+        "mutt",
+        "splashed",
+        "purebred",
+        "doodle",
+        "venmoing"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Ma'am, it rained all morning and your doodle dove headfirst into the puddle chasing a tennis ball.",
+      "anchors": [
+        "rained",
+        "morning",
+        "your",
+        "doodle",
+        "dove",
+        "headfirst"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Barnaby is a show-line Bernedoodle with trauma, and your rescue mutt clearly instigated that reckless puddle splash!",
+      "anchors": [
+        "barnaby",
+        "show",
+        "line",
+        "bernedoodle",
+        "with",
+        "trauma"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "My rescue mutt was literally leashed by the bench while Barnaby did three belly-flops like an otter.",
+      "anchors": [
+        "rescue",
+        "mutt",
+        "literally",
+        "leashed",
+        "bench",
+        "while"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the spa invoice by five o'clock or I'm posting your face on Nextdoor as a menace!",
+      "anchors": [
+        "invoice",
+        "five",
+        "clock",
+        "posting",
+        "your",
+        "face"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead and post it, because the dog park security cam caught Barnaby launching himself in 4K.",
+      "anchors": [
+        "ahead",
+        "post",
+        "because",
+        "park",
+        "security",
+        "caught"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You wouldn't dare embarrass a neighborhood board member over one tiny puddle and a blow-dry!",
+      "anchors": [
+        "wouldn",
+        "dare",
+        "embarrass",
+        "neighborhood",
+        "board",
+        "member"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Already posted the slow-mo video on Nextdoor, and the groomer just commented she only charged you sixty!",
+      "anchors": [
+        "already",
+        "posted",
+        "slow",
+        "video",
+        "nextdoor",
+        "groomer"
+      ]
+    }
+  ],
+  "id": "story_104",
+  "style_prompt": "fast 2000s skate-punk, crunchy power chords, punchy bassline, sarcastic male and female duet vocals, 158 BPM, immediate vocals no intro",
+  "hook": "Her purebred doodle belly-flopped, so she billed my rescue",
+  "cover_title": "THE DOG-PARK KAREN'S $320 MUD GROOMING BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_104_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_104_video.mp4"
+}

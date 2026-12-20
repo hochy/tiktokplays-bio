@@ -1,0 +1,129 @@
+{
+  "title": "My Boss's Midnight Vacation Recall Meltdown",
+  "slug": "boss_midnight_vacation_recall",
+  "contact": {
+    "name": "Derek (VP of Sales)",
+    "initials": "D",
+    "avatar_bg": "#FF3B30",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Hannah",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Thursday 11:42 PM",
+  "tiktok_caption": "Would you have forwarded the screenshots to the client? \ud83d\udc40 #texts #textstory #drama #storytime #toxicboss #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hannah, get on the 6 AM flight back from Rome. The Henderson pitch moved to 9 AM and nobody else knows the deck."
+        },
+        {
+          "sender": "me",
+          "text": "Derek, it's midnight and I'm in Italy for my anniversary. My PTO was approved four months ago."
+        },
+        {
+          "sender": "them",
+          "text": "I'm revoking it. Be in the boardroom by 8:30 AM or don't bother coming back Monday."
+        },
+        {
+          "sender": "me",
+          "text": "A last-minute one-way flight from Rome right now is $2,400."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "That's on you for booking an international trip during Q4. We're not reimbursing poor planning."
+        },
+        {
+          "sender": "me",
+          "text": "You literally approved my vacation in July and told me to unplug."
+        },
+        {
+          "sender": "them",
+          "text": "Things change. If you cared about your career here, you'd be at the airport already."
+        },
+        {
+          "sender": "them",
+          "text": "Send your flight confirmation in 15 minutes or I'm putting you on a PIP tomorrow."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Before you write that PIP, check the email I sent you and HR at 4:55 PM."
+        },
+        {
+          "sender": "them",
+          "text": "I don't read emails after 5. Stop stalling and book the ticket."
+        },
+        {
+          "sender": "me",
+          "text": "Today was the final day of my two-week notice. HR already signed off."
+        },
+        {
+          "sender": "me",
+          "text": "Also, Mark Henderson is my husband's uncle."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait, WHAT?! Since when are you related to the Hendersons?!"
+        },
+        {
+          "sender": "them",
+          "text": "And who is supposed to run the pitch tomorrow if you quit?!"
+        },
+        {
+          "sender": "me",
+          "text": "You are. Maybe you'd know if you actually read your inbox."
+        },
+        {
+          "sender": "me",
+          "text": "Oh, and I just sent screenshots of your PTO and PIP threats to Uncle Mark."
+        },
+        {
+          "sender": "them",
+          "text": "ARE YOU INSANE?! Delete that right now! I was just stressed, I didn't mean it!"
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Too late. Mark just pulled the $400,000 retainer. He doesn't work with toxic managers."
+        },
+        {
+          "sender": "them",
+          "text": "Hannah please!! Call him! I'll give you a $15k raise and pay for Rome if you fix this!"
+        },
+        {
+          "sender": "me",
+          "text": "No thanks. Mark already hired me as his new Director of Operations."
+        },
+        {
+          "sender": "me",
+          "text": "Enjoy the 9 AM meeting alone. I'm going back to my wine. \ud83c\udf77\ud83c\uddee\ud83c\uddf9"
+        }
+      ]
+    }
+  ],
+  "id": "texts_26_boss_midnight_vacation_recall",
+  "date_iso": "2026-12-17"
+}

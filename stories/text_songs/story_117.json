@@ -1,0 +1,111 @@
+{
+  "title": "The Carpool Coworker's $165 Passenger Seat Bill",
+  "hook_sub": "He Venmo'd me for sitting in his Honda Civic.",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, snapping snare, sarcastic male vocals, 158 BPM, immediate vocals no intro",
+  "tiktok_caption": "Bro really itemized my butt print in his 2014 Civic \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, I just sent a Venmo for one-sixty-five to cover your passenger seat wear this month.",
+      "anchors": [
+        "just",
+        "sent",
+        "venmo",
+        "sixty",
+        "five",
+        "cover"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, I already pay half your gas, why am I renting the cloth in your Civic?",
+      "anchors": [
+        "wait",
+        "already",
+        "half",
+        "your",
+        "renting",
+        "cloth"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You slouch every morning, flatten my lumbar foam, and your backpack scratched my glovebox door twice!",
+      "anchors": [
+        "slouch",
+        "every",
+        "morning",
+        "flatten",
+        "lumbar",
+        "foam"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Bro, your check-engine light is older than me, and your backseat is literally a fast-food landfill!",
+      "anchors": [
+        "your",
+        "check",
+        "engine",
+        "light",
+        "older",
+        "than"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Don't disrespect my ride! Pay the invoice by Friday or you're taking the bus in pouring rain!",
+      "anchors": [
+        "disrespect",
+        "ride",
+        "invoice",
+        "friday",
+        "taking",
+        "pouring"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Cool, I'll decline the charge, buy a bus pass, and stop letting you use my garage badge.",
+      "anchors": [
+        "cool",
+        "decline",
+        "charge",
+        "pass",
+        "stop",
+        "letting"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Hold up, downtown parking costs three hundred a month, you can't just revoke my spot like that!",
+      "anchors": [
+        "hold",
+        "downtown",
+        "parking",
+        "costs",
+        "three",
+        "hundred"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Just deactivated your pass\u2014enjoy paying street meters while your precious lumbar foam rides solo to work!",
+      "anchors": [
+        "just",
+        "deactivated",
+        "your",
+        "pass",
+        "enjoy",
+        "paying"
+      ]
+    }
+  ],
+  "id": "story_117",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, snapping snare, sarcastic male vocals, 158 BPM, immediate vocals no intro",
+  "hook": "He Venmo'd me for sitting in his Honda Civic.",
+  "cover_title": "THE CARPOOL COWORKER'S $165 PASSENGER SEAT BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_117_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_117_video.mp4"
+}

@@ -1,0 +1,111 @@
+{
+  "title": "The Tailgate Host's $195 Cooler Ice Bill",
+  "hook_sub": "He billed me for ice at my own tailgate",
+  "style": "fast 2000s skate-punk, crunchy power chords, punchy bassline, sarcastic dual male vocals, 158 BPM, immediate vocals no intro",
+  "tiktok_caption": "Bro really tried to Venmo me for folding chair depreciation \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey bro, just sent a Venmo for one-ninety-five, pay up for today's epic tailgate.",
+      "anchors": [
+        "just",
+        "sent",
+        "venmo",
+        "ninety",
+        "five",
+        "today"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "One-ninety-five for what? I brought the grill, the propane, and forty bucks of brats!",
+      "anchors": [
+        "ninety",
+        "five",
+        "what",
+        "brought",
+        "grill",
+        "propane"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Yeah, well, my cooler ice melted fast, plus you sat in my premium folding chair!",
+      "anchors": [
+        "yeah",
+        "well",
+        "cooler",
+        "melted",
+        "fast",
+        "plus"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You're charging me rent for a ten-dollar Walmart chair and half a bag of ice?",
+      "anchors": [
+        "charging",
+        "rent",
+        "dollar",
+        "walmart",
+        "chair",
+        "half"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Don't forget the Bluetooth speaker vibes, my playlist carried the whole parking lot all afternoon!",
+      "anchors": [
+        "forget",
+        "bluetooth",
+        "speaker",
+        "vibes",
+        "playlist",
+        "carried"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You played one Creed album on repeat while eating six of my cheddar jalape\u00f1o brats!",
+      "anchors": [
+        "played",
+        "creed",
+        "album",
+        "repeat",
+        "while",
+        "eating"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the tab by kickoff or you're officially banned from my prime stadium parking spot!",
+      "anchors": [
+        "kickoff",
+        "officially",
+        "banned",
+        "from",
+        "prime",
+        "stadium"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Funny, that prime parking pass is under my name\u2014security's towing your truck right now!",
+      "anchors": [
+        "funny",
+        "that",
+        "prime",
+        "parking",
+        "pass",
+        "under"
+      ]
+    }
+  ],
+  "id": "story_109",
+  "style_prompt": "fast 2000s skate-punk, crunchy power chords, punchy bassline, sarcastic dual male vocals, 158 BPM, immediate vocals no intro",
+  "hook": "He billed me for ice at my own tailgate",
+  "cover_title": "THE TAILGATE HOST'S $195 COOLER ICE BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_109_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_109_video.mp4"
+}

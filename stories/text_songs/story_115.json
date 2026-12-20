@@ -1,0 +1,111 @@
+{
+  "title": "The Airbnb Host's $315 Dishwasher Loading Fine",
+  "hook_sub": "He fined me $315 for loading forks upside down.",
+  "style": "fast 2000s skate-punk, crunchy palm-muted guitars, punchy bass, sarcastic male duet vocals, 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "Paid a $200 cleaning fee just to get graded on my fork geometry \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, I just invoiced you three fifteen for violating my sacred dishwasher loading diagram before checkout!",
+      "anchors": [
+        "just",
+        "invoiced",
+        "three",
+        "fifteen",
+        "violating",
+        "sacred"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, I already paid your two hundred dollar cleaning fee, why am I running your appliances?!",
+      "anchors": [
+        "wait",
+        "already",
+        "paid",
+        "your",
+        "hundred",
+        "dollar"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "The cleaning fee only covers spiritual vibes, guests must stack every fork facing strictly true north!",
+      "anchors": [
+        "cleaning",
+        "only",
+        "covers",
+        "spiritual",
+        "vibes",
+        "guests"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Bro, I scrubbed your sink, stripped the beds, and folded your towels like a nervous butler!",
+      "anchors": [
+        "scrubbed",
+        "your",
+        "sink",
+        "stripped",
+        "beds",
+        "folded"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You placed a soup bowl on the top rack, now my whole kitchen energy is ruined!",
+      "anchors": [
+        "placed",
+        "soup",
+        "bowl",
+        "rack",
+        "whole",
+        "kitchen"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Are you seriously charging three hundred fifteen bucks because a cereal bowl offended your stainless steel?!",
+      "anchors": [
+        "seriously",
+        "charging",
+        "three",
+        "hundred",
+        "fifteen",
+        "bucks"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the fine by noon or I'm leaving a one-star review calling you a feral raccoon!",
+      "anchors": [
+        "fine",
+        "noon",
+        "leaving",
+        "star",
+        "review",
+        "calling"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead, I already uploaded your twenty-page chore binder to Airbnb support and got refunded completely!",
+      "anchors": [
+        "ahead",
+        "already",
+        "uploaded",
+        "your",
+        "twenty",
+        "page"
+      ]
+    }
+  ],
+  "id": "story_115",
+  "style_prompt": "fast 2000s skate-punk, crunchy palm-muted guitars, punchy bass, sarcastic male duet vocals, 156 BPM, immediate vocals no intro",
+  "hook": "He fined me $315 for loading forks upside down.",
+  "cover_title": "THE AIRBNB HOST'S $315 DISHWASHER LOADING FINE",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_115_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_115_video.mp4"
+}

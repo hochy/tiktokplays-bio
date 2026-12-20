@@ -1,0 +1,125 @@
+{
+  "title": "My Uncle's $650 'Free' Birthday Boat Bill",
+  "slug": "uncles_birthday_boat_bill",
+  "contact": {
+    "name": "Gary (Uncle)",
+    "initials": "G",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Sunday 9:18 PM",
+  "tiktok_caption": "Would you pay $650 for a 'free' birthday gift? #texts #textstory #drama #storytime #entitledfamily #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey Maya, I just sent you a Venmo request for $650. Please clear it before noon tomorrow."
+        },
+        {
+          "sender": "me",
+          "text": "Wait, $650 for what? Did you send that to the wrong person?"
+        },
+        {
+          "sender": "them",
+          "text": "No, that's your share of Saturday's boat day. Marine fuel, launch pass, cooler ice, and wear and tear."
+        },
+        {
+          "sender": "me",
+          "text": "You invited me out for a 'free' birthday lake day. Nobody mentioned splitting costs."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "You're twenty-six, not a toddler. Nothing in this world is actually free."
+        },
+        {
+          "sender": "them",
+          "text": "You drank three of my seltzers and sat in the shade the whole time. That's a luxury charter."
+        },
+        {
+          "sender": "me",
+          "text": "We were out for forty minutes before your motor died and we drifted into a buoy."
+        },
+        {
+          "sender": "them",
+          "text": "Doesn't matter. Pay the $650 or I'm telling your mom you're a freeloader."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Funny you mention my mom, because I just called her."
+        },
+        {
+          "sender": "me",
+          "text": "She sent me the Zelle screenshot showing she already paid you $400 on Friday to cover the whole boat day."
+        },
+        {
+          "sender": "me",
+          "text": "And since we're sending bills, I'm still waiting on the $220 I paid for the lake tow."
+        },
+        {
+          "sender": "them",
+          "text": "Wait. Why did you call your mom over a simple Venmo?"
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "That $400 was for spring maintenance, not Saturday's gas. You're twisting everything."
+        },
+        {
+          "sender": "me",
+          "text": "Her memo literally says 'Maya's birthday boat day - all covered.' Want the screenshot?"
+        },
+        {
+          "sender": "them",
+          "text": "Okay, relax, I'll cancel the Venmo. Just don't make this a big family thing."
+        },
+        {
+          "sender": "them",
+          "text": "And the engine only stalled because you were sitting too far back on the bench."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Too late, Gary. I already dropped your $650 request and my $220 tow receipt in the family chat."
+        },
+        {
+          "sender": "them",
+          "text": "Maya, delete that right now. Your dad is already blowing up my phone."
+        },
+        {
+          "sender": "me",
+          "text": "He's taking my $220 out of the check he owes you for the garage shelving."
+        },
+        {
+          "sender": "me",
+          "text": "Oh, and Mom uninvited you from Thanksgiving. Hope those three seltzers were worth it."
+        }
+      ]
+    }
+  ],
+  "id": "texts_28_uncles_birthday_boat_bill",
+  "date_iso": "2026-12-19"
+}

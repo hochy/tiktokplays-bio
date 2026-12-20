@@ -1,0 +1,111 @@
+{
+  "title": "The Neighbor's $320 Squirrel Gutter Bill",
+  "hook_sub": "He Venmoed me $320 for 'radicalized' backyard squirrels",
+  "style": "driving 2000s pop-punk, crunchy power chords, punchy bassline, sarcastic male vocals, fast 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "He really tried to bill me $320 for backyard squirrels until I exposed his own Ring camera \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "You owe me three hundred twenty bucks for the squirrels you're feeding on your porch!",
+      "anchors": [
+        "three",
+        "hundred",
+        "twenty",
+        "bucks",
+        "squirrels",
+        "feeding"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Dude, I put out one bird feeder, I'm not running an underground rodent cartel here.",
+      "anchors": [
+        "dude",
+        "bird",
+        "feeder",
+        "running",
+        "underground",
+        "rodent"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "They're fat from your peanuts and now they're chewing through my brand-new copper gutters!",
+      "anchors": [
+        "they",
+        "from",
+        "your",
+        "peanuts",
+        "they",
+        "chewing"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Those are plastic gutters from Home Depot, and you haven't cleaned them since twenty-twelve.",
+      "anchors": [
+        "those",
+        "plastic",
+        "gutters",
+        "from",
+        "home",
+        "depot"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I already sent the Venmo request, pay by Friday or I'm calling animal control on you.",
+      "anchors": [
+        "already",
+        "sent",
+        "venmo",
+        "request",
+        "friday",
+        "calling"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead and call them, tell them my peanuts radicalized the local wildlife against your roof.",
+      "anchors": [
+        "ahead",
+        "call",
+        "them",
+        "tell",
+        "them",
+        "peanuts"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Laugh all you want, I've got security footage of your little furry thugs trespassing all morning!",
+      "anchors": [
+        "laugh",
+        "want",
+        "security",
+        "footage",
+        "your",
+        "little"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Check your own Ring camera, bro\u2014that's your wife tossing them stale bagels every single Tuesday.",
+      "anchors": [
+        "check",
+        "your",
+        "ring",
+        "camera",
+        "that",
+        "your"
+      ]
+    }
+  ],
+  "id": "story_113",
+  "style_prompt": "driving 2000s pop-punk, crunchy power chords, punchy bassline, sarcastic male vocals, fast 156 BPM, immediate vocals no intro",
+  "hook": "He Venmoed me $320 for 'radicalized' backyard squirrels",
+  "cover_title": "THE NEIGHBOR'S $320 SQUIRREL GUTTER BILL",
+  "contact_name": "Neighbor",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_113_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_113_video.mp4"
+}

@@ -1,0 +1,129 @@
+{
+  "title": "My Brother-in-Law's First-Class Seat Hijack",
+  "slug": "first_class_seat_hijack",
+  "contact": {
+    "name": "Brad (Brother-in-Law)",
+    "initials": "B",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Friday 9:42 PM",
+  "tiktok_caption": "He really thought he could steal her first-class seat at boarding \ud83d\udc80\u2708\ufe0f #texts #textstory #drama #storytime #entitledfamily #airlinedrama",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Heads up, I told the crew you're giving Jess your first-class seat. You're in 34B."
+        },
+        {
+          "sender": "me",
+          "text": "Excuse me? I booked 2A months ago. I'm not taking a middle seat by the bathroom."
+        },
+        {
+          "sender": "them",
+          "text": "Don't be selfish. You're flying solo and Jess already put her bag in your bin."
+        },
+        {
+          "sender": "me",
+          "text": "She can take it right back out. I paid for 2A."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "You make six figures, Maya. Stop acting like a brat over a chair."
+        },
+        {
+          "sender": "me",
+          "text": "If it's just a chair, you and Jess will be fine in row 34."
+        },
+        {
+          "sender": "them",
+          "text": "I already got upgraded, so it's only Jess stuck in coach. Don't ruin our vacation."
+        },
+        {
+          "sender": "me",
+          "text": "You didn't pay for that upgrade, Brad. You're both flying on my companion pass."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Which you gifted us! You can't hold a gift over our heads."
+        },
+        {
+          "sender": "me",
+          "text": "The pass is linked to my executive account. I'm still the primary holder on your booking."
+        },
+        {
+          "sender": "them",
+          "text": "Whatever. Boarding is closing, so just sit in 34B and drop it."
+        },
+        {
+          "sender": "me",
+          "text": "No need. I just called the platinum desk from the lounge."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait, what did you do? Why is the gate agent walking straight toward us?"
+        },
+        {
+          "sender": "me",
+          "text": "Probably to explain your new boarding passes."
+        },
+        {
+          "sender": "them",
+          "text": "She just said our companion tickets were revoked?! She's making us grab our bags!"
+        },
+        {
+          "sender": "them",
+          "text": "Maya, everyone is staring at us. Call them back right now, they're kicking us off the plane!"
+        },
+        {
+          "sender": "me",
+          "text": "Relax, Brad. You aren't kicked off the airline, just off my free pass."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "We have to pay $1,800 last minute or wait until tomorrow's 6 AM layover! Mom is gonna be furious!"
+        },
+        {
+          "sender": "me",
+          "text": "Tell Mom I'll save her a drink at the resort."
+        },
+        {
+          "sender": "them",
+          "text": "You are seriously going to leave us stranded at the gate over one seat?!"
+        },
+        {
+          "sender": "me",
+          "text": "No, I'm leaving you at the gate over the audacity. Boarding now\u2014enjoy the airport floor. \ud83e\udd42"
+        }
+      ]
+    }
+  ],
+  "id": "texts_23_first_class_seat_hijack",
+  "date_iso": "2026-12-14"
+}

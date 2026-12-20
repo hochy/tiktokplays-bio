@@ -1,0 +1,59 @@
+{
+  "title": "The Mandatory Sunday Night Inbox Zero Audit",
+  "tiktok_caption": "A VP demanded mandatory weekend email read receipts, completely forgetting IT logs show when he actually wrote them. Drop a follow for daily drama at 3 PM #workplacedrama #corporatelife #corporateemails #maliciouscompliance #badboss",
+  "slides": [
+    {
+      "category": "WORKPLACE DRAMA \u2022 MICROMANAGEMENT",
+      "slide_num": "1 / 3",
+      "initials": "BV",
+      "avatar_bg1": "#FF3B30",
+      "avatar_bg2": "#FF9500",
+      "sender_name": "Bradford Vance (VP of Operations)",
+      "timestamp": "Monday at 8:05 AM",
+      "recipient": "All Staff <staff@vanguardops.com>",
+      "cc": "None",
+      "subject": "MANDATORY: Weekend Email Read Receipts & Inbox Zero",
+      "body": "Team,\n\nEffective immediately, all salaried and hourly staff must enable email read receipts and open every leadership message within two hours on weekends. Unopened Sunday emails kill our Monday morning momentum and show a lack of dedication.\n\nIf you cannot spare five minutes on Sunday night to achieve inbox zero, you may not belong on this team. Anyone with unread weekend messages by Monday at 8:00 AM will receive a formal HR write-up.\n\nBradford",
+      "swipe_text": "SWIPE FOR COMPLIANCE'S REPLY-ALL WITH SERVER LOGS",
+      "voice": "en-US-GuyNeural",
+      "speech_text": "Monday at 8:05 AM, VP of Operations Bradford Vance sent this arrogant email to the entire company. Team, effective immediately, all salaried and hourly staff must enable email read receipts and open every leadership message within two hours on weekends. Unopened Sunday emails kill our Monday morning momentum and show a lack of dedication. If you cannot spare five minutes on Sunday night to achieve inbox zero, you may not belong on this team. Anyone with unread weekend messages by Monday at 8:00 AM will receive a formal HR write-up. Bradford."
+    },
+    {
+      "category": "WORKPLACE DRAMA \u2022 RECEIPTS DROPPED",
+      "slide_num": "2 / 3",
+      "initials": "ER",
+      "avatar_bg1": "#007AFF",
+      "avatar_bg2": "#5856D6",
+      "sender_name": "Elena Rostova (Compliance Specialist)",
+      "timestamp": "Monday at 8:26 AM",
+      "recipient": "Bradford Vance <bvance@vanguardops.com>, All Staff <staff@vanguardops.com>",
+      "cc": "General Counsel <legal@vanguardops.com>, HR Director <hr@vanguardops.com>, Marcus Sterling <ceo@vanguardops.com>",
+      "subject": "RE: MANDATORY: Weekend Email Read Receipts & Inbox Zero",
+      "body": "Hi Bradford,\n\nPer the Fair Labor Standards Act, requiring hourly staff to monitor emails off the clock triggers mandatory overtime pay and federal wage penalties. This also violates Employee Handbook Section 4.3.\n\nAdditionally, I pulled the email server logs for compliance. Every single one of your Sunday evening emails this quarter was actually scheduled in advance on Friday at 2:00 PM.\n\nI have CC'd Legal and the CEO so we can budget for this weekend overtime.\n\nElena",
+      "swipe_text": "SWIPE FOR THE CEO'S NUCLEAR RESPONSE",
+      "voice": "en-US-AriaNeural",
+      "speech_text": "Twenty minutes later, Compliance Specialist Elena Rostova hit reply-all and CC'd Legal and the CEO. Hi Bradford, per the Fair Labor Standards Act, requiring hourly staff to monitor emails off the clock triggers mandatory overtime pay and federal wage penalties. This also violates Employee Handbook Section 4.3. Additionally, I pulled the email server logs for compliance. Every single one of your Sunday evening emails this quarter was actually scheduled in advance on Friday at 2:00 PM. I have CC'd Legal and the CEO so we can budget for this weekend overtime. Elena."
+    },
+    {
+      "category": "WORKPLACE DRAMA \u2022 INSTANT KARMA",
+      "slide_num": "3 / 3",
+      "initials": "MS",
+      "avatar_bg1": "#34C759",
+      "avatar_bg2": "#30B0C7",
+      "sender_name": "Marcus Sterling (CEO)",
+      "timestamp": "Monday at 9:32 AM",
+      "recipient": "All Staff <staff@vanguardops.com>",
+      "cc": "General Counsel <legal@vanguardops.com>, HR Director <hr@vanguardops.com>, Bradford Vance <bvance@vanguardops.com>",
+      "subject": "RE: MANDATORY: Weekend Email Read Receipts & Inbox Zero",
+      "body": "All,\n\nPlease disregard Bradford's email. This policy was never approved by Executive Leadership, HR, or Legal, and is permanently retracted. Nobody is expected to read or answer emails outside working hours, and read receipts remain disabled.\n\nThank you, Elena, for catching this compliance risk immediately.\n\nBradford, please report to my office with General Counsel at 10:30 AM to discuss unauthorized labor policies and your Friday afternoon schedule.\n\nMarcus Sterling\nCEO",
+      "swipe_text": "FOLLOW FOR DAILY WORKPLACE DRAMA",
+      "voice": "en-US-ChristopherNeural",
+      "speech_text": "One hour later, CEO Marcus Sterling replied to the entire company and ended Bradford's morning. All, please disregard Bradford's email. This policy was never approved by Executive Leadership, HR, or Legal, and is permanently retracted. Nobody is expected to read or answer emails outside working hours, and read receipts remain disabled. Thank you, Elena, for catching this compliance risk immediately. Bradford, please report to my office with General Counsel at 10:30 AM to discuss unauthorized labor policies and your Friday afternoon schedule. Marcus Sterling, CEO."
+    }
+  ],
+  "id": "email_49",
+  "hour": "15",
+  "min": "00",
+  "day": 21,
+  "date_iso": "2026-12-21"
+}

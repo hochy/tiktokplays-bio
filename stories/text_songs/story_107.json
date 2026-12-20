@@ -1,0 +1,111 @@
+{
+  "title": "The Book Club Host's $190 Corkage Fee",
+  "hook_sub": "She charged me $190 for bringing free wine",
+  "style": "fast 2000s pop-punk duet, crunchy power chords, driving bass, sarcastic vocals, 154 BPM, explosive chorus, immediate vocals no intro",
+  "tiktok_caption": "She drank half my $12 Pinot and then sent me a $190 Venmo request for 'ambiance' \ud83d\udc80\ud83c\udf77 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, you owe me a hundred ninety bucks for bringing your own Pinot to book club.",
+      "anchors": [
+        "hundred",
+        "ninety",
+        "bucks",
+        "bringing",
+        "your",
+        "pinot"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, you literally asked everyone to bring a bottle, why are you charging me a fee?",
+      "anchors": [
+        "wait",
+        "literally",
+        "asked",
+        "everyone",
+        "bring",
+        "bottle"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "I curated a luxury charcuterie vibe and your twelve-dollar screw-top bottle ruined my entire aesthetic.",
+      "anchors": [
+        "curated",
+        "luxury",
+        "charcuterie",
+        "vibe",
+        "your",
+        "twelve"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You drank three full glasses of my screw-top Pinot while bragging about your refined sommelier palate!",
+      "anchors": [
+        "drank",
+        "three",
+        "full",
+        "glasses",
+        "screw",
+        "pinot"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That was quality control! Plus my corkage policy covers stemware, ambiance, and hosting your loud opinions.",
+      "anchors": [
+        "that",
+        "quality",
+        "control",
+        "plus",
+        "corkage",
+        "policy"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Nobody even read the book, we just sat in your living room listening to you brag.",
+      "anchors": [
+        "nobody",
+        "even",
+        "read",
+        "book",
+        "just",
+        "your"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the Venmo by Friday or I am officially banning you from next month's literary brunch.",
+      "anchors": [
+        "venmo",
+        "friday",
+        "officially",
+        "banning",
+        "from",
+        "next"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Keep the brunch, I started a new club and everyone else already left your group chat!",
+      "anchors": [
+        "keep",
+        "brunch",
+        "started",
+        "club",
+        "everyone",
+        "else"
+      ]
+    }
+  ],
+  "id": "story_107",
+  "style_prompt": "fast 2000s pop-punk duet, crunchy power chords, driving bass, sarcastic vocals, 154 BPM, explosive chorus, immediate vocals no intro",
+  "hook": "She charged me $190 for bringing free wine",
+  "cover_title": "THE BOOK CLUB HOST'S $190 CORKAGE FEE",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_107_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_107_video.mp4"
+}

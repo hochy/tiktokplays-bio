@@ -1,0 +1,125 @@
+{
+  "title": "The Bride's $900 Bridesmaid Hair Dye Bill",
+  "slug": "bridesmaid_hair_dye_bill",
+  "contact": {
+    "name": "Chloe (Bride)",
+    "initials": "C",
+    "avatar_bg": "#FF2D55",
+    "voice": "en-US-EmmaNeural"
+  },
+  "protagonist": {
+    "name": "Hannah",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Sunday 9:42 PM",
+  "tiktok_caption": "Would you bleach your hair for a bride's aesthetic? #texts #textstory #drama #storytime #bridezilla #weddingdrama",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey Hannah, I booked your salon appointment for Thursday at 2 PM. You owe me $900 for the deposit."
+        },
+        {
+          "sender": "me",
+          "text": "Wait, $900 for an updo? You said hair and makeup was $150."
+        },
+        {
+          "sender": "them",
+          "text": "It's a full platinum bleach and tone so all my bridesmaids match in the photos."
+        },
+        {
+          "sender": "me",
+          "text": "My hair is dark brown. I'm not bleaching it platinum or paying $900."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Stop being dramatic. It's my wedding day and dark hair will ruin the pastel aesthetic."
+        },
+        {
+          "sender": "me",
+          "text": "You knew my hair color when you asked me to be a bridesmaid eight months ago."
+        },
+        {
+          "sender": "them",
+          "text": "I assumed you'd make a tiny sacrifice for me. Venmo me tonight or you're out of the wedding."
+        },
+        {
+          "sender": "me",
+          "text": "You spent $900 without asking and now you're kicking me out over hair?"
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Yes. Be a good friend and send the money. Everyone else already agreed."
+        },
+        {
+          "sender": "me",
+          "text": "Funny, I just texted Megan and Priya. Nobody is bleaching their hair, and the salon doesn't charge $900."
+        },
+        {
+          "sender": "them",
+          "text": "Why are you calling my salon?! Mind your own business."
+        },
+        {
+          "sender": "me",
+          "text": "I called to cancel my slot. The stylist said that $900 deposit is for YOUR bridal extensions and color package."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "She clearly mixed up the invoices! Don't tell the other girls, you're stressing me out."
+        },
+        {
+          "sender": "me",
+          "text": "She read me the itemized receipt, Chloe. My name wasn't even on it. You tried to make me pay your salon bill."
+        },
+        {
+          "sender": "them",
+          "text": "I'm over budget! My parents cut me off after the florist and I panicked."
+        },
+        {
+          "sender": "me",
+          "text": "So you tried to scam me out of $900?"
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Please don't tell the bridesmaid group chat. Forget the $900, just come with your normal hair!"
+        },
+        {
+          "sender": "me",
+          "text": "Too late. I sent the screenshots to the group chat, and I'm stepping down."
+        },
+        {
+          "sender": "them",
+          "text": "Are you serious?! Megan and Priya just left the chat! You're ruining my wedding!"
+        },
+        {
+          "sender": "me",
+          "text": "No, you ruined it for $900. Good luck with your aesthetic."
+        }
+      ]
+    }
+  ],
+  "id": "texts_27_bridesmaid_hair_dye_bill",
+  "date_iso": "2026-12-18"
+}

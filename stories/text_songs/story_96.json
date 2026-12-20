@@ -1,0 +1,111 @@
+{
+  "title": "The Neighbor's $300 Maple Tree Shadow Bill",
+  "hook_sub": "He billed me $300 for my tree's afternoon shade",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, snappy drums, sarcastic alternating male vocals, 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "My neighbor really sent a Venmo request for my tree blocking his sun \ud83d\ude02 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, your giant maple tree blocked my solar panels today, so I sent a three-hundred-dollar Venmo.",
+      "anchors": [
+        "your",
+        "giant",
+        "maple",
+        "tree",
+        "blocked",
+        "solar"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, you are seriously billing me three hundred bucks because the sun moved across the sky?",
+      "anchors": [
+        "wait",
+        "seriously",
+        "billing",
+        "three",
+        "hundred",
+        "bucks"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "My app shows a twelve-percent power dip at four PM, and your leafy menace is to blame!",
+      "anchors": [
+        "shows",
+        "twelve",
+        "percent",
+        "power",
+        "four",
+        "your"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "That tree is forty years old, Todd, maybe you should try yelling at the clouds next!",
+      "anchors": [
+        "that",
+        "tree",
+        "forty",
+        "years",
+        "todd",
+        "maybe"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Laugh all you want, buddy, pay up by Friday or I'm calling the city arborist on you!",
+      "anchors": [
+        "laugh",
+        "want",
+        "buddy",
+        "friday",
+        "calling",
+        "city"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Go ahead and call them, I just had the county surveyor stake our property line this morning.",
+      "anchors": [
+        "ahead",
+        "call",
+        "them",
+        "just",
+        "county",
+        "surveyor"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Wait, why did you hire a surveyor? What does the property line have to do with this?",
+      "anchors": [
+        "wait",
+        "hire",
+        "surveyor",
+        "what",
+        "does",
+        "property"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your shiny new solar shed is four feet on my land, so thanks for powering my garage!",
+      "anchors": [
+        "your",
+        "shiny",
+        "solar",
+        "shed",
+        "four",
+        "feet"
+      ]
+    }
+  ],
+  "id": "story_96",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, snappy drums, sarcastic alternating male vocals, 156 BPM, immediate vocals no intro",
+  "hook": "He billed me $300 for my tree's afternoon shade",
+  "cover_title": "THE NEIGHBOR'S $300 MAPLE TREE SHADOW BILL",
+  "contact_name": "Neighbor",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_96_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_96_video.mp4"
+}

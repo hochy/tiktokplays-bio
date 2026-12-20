@@ -1,0 +1,111 @@
+{
+  "title": "The Pool Host's $160 Chlorine Splash Bill",
+  "hook_sub": "He invited me to swim, then billed me for splashes.",
+  "style": "fast 2000s skate-punk, crunchy palm-muted power chords, punchy bass, sarcastic dual male vocals, 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "He really billed me $160 for doing two cannonballs at his cookout \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey bro, just sent a Venmo for $160 to cover my pool chlorine and lost water.",
+      "anchors": [
+        "just",
+        "sent",
+        "venmo",
+        "cover",
+        "pool",
+        "chlorine"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You literally invited me to your cookout, why am I paying a toll to get wet?",
+      "anchors": [
+        "literally",
+        "invited",
+        "your",
+        "cookout",
+        "paying",
+        "toll"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Your cannonballs displaced forty gallons of water and wrecked my perfectly balanced pH levels all week!",
+      "anchors": [
+        "your",
+        "cannonballs",
+        "displaced",
+        "forty",
+        "gallons",
+        "water"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I jumped in twice and brought fifty bucks of burgers that you ate while grilling shirtless!",
+      "anchors": [
+        "jumped",
+        "twice",
+        "brought",
+        "fifty",
+        "bucks",
+        "burgers"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Food is a standard guest tax, bro, but my saltwater filter is working overtime right now.",
+      "anchors": [
+        "food",
+        "standard",
+        "guest",
+        "saltwater",
+        "filter",
+        "working"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You also charged me thirty dollars for towel laundry when I dried off with my hoodie.",
+      "anchors": [
+        "also",
+        "charged",
+        "thirty",
+        "dollars",
+        "towel",
+        "laundry"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay the invoice by Friday or you are permanently banned from my backyard oasis this summer!",
+      "anchors": [
+        "invoice",
+        "friday",
+        "permanently",
+        "banned",
+        "from",
+        "backyard"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Keep your puddle, I just billed you $450 for wiring your pool pump for free last May.",
+      "anchors": [
+        "keep",
+        "your",
+        "puddle",
+        "just",
+        "billed",
+        "wiring"
+      ]
+    }
+  ],
+  "id": "story_110",
+  "style_prompt": "fast 2000s skate-punk, crunchy palm-muted power chords, punchy bass, sarcastic dual male vocals, 156 BPM, immediate vocals no intro",
+  "hook": "He invited me to swim, then billed me for splashes.",
+  "cover_title": "THE POOL HOST'S $160 CHLORINE SPLASH BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_110_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_110_video.mp4"
+}

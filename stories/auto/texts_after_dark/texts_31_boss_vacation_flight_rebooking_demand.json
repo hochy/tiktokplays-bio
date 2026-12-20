@@ -1,0 +1,129 @@
+{
+  "title": "My Boss's $1,400 Vacation Flight Rebooking Demand",
+  "slug": "boss_vacation_flight_rebooking_demand",
+  "contact": {
+    "name": "Derek (VP of Sales)",
+    "initials": "D",
+    "avatar_bg": "#FF3B30",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Claire",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Friday 9:42 PM",
+  "tiktok_caption": "Would you pay $1,400 to fly home early for your boss? \ud83d\udc80 #texts #textstory #drama #storytime #toxicboss #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Claire, cancel your return flight. Book the 6 AM out of Rome tomorrow."
+        },
+        {
+          "sender": "me",
+          "text": "Derek, I'm on approved PTO until Thursday. You signed off three months ago."
+        },
+        {
+          "sender": "them",
+          "text": "The Henderson pitch moved to Monday. I need you here Sunday noon to rebuild the deck."
+        },
+        {
+          "sender": "me",
+          "text": "A last-minute flight out of Rome is $1,400. You're putting that on the corporate card?"
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Obviously not. You chose Europe during Q3. That's a personal expense."
+        },
+        {
+          "sender": "me",
+          "text": "You want me to pay $1,400 to cut my vacation short for a pitch I'm not leading?"
+        },
+        {
+          "sender": "them",
+          "text": "Be a team player. If you aren't at your desk Sunday, don't bother coming in Monday."
+        },
+        {
+          "sender": "me",
+          "text": "So you're firing me if I don't pay $1,400 to cancel approved PTO?"
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Not firing. Documenting job abandonment. Big difference. Book the flight."
+        },
+        {
+          "sender": "me",
+          "text": "Quick question first. Did you ever check who actually brought in the Henderson account?"
+        },
+        {
+          "sender": "them",
+          "text": "I'm the VP of Sales. I own that relationship."
+        },
+        {
+          "sender": "me",
+          "text": "Actually, Mark Henderson is my uncle. And I'm sitting across from him in Tuscany right now."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Wait. Mark Henderson is your UNCLE??"
+        },
+        {
+          "sender": "me",
+          "text": "My mom's brother. That's why he called our agency in the first place."
+        },
+        {
+          "sender": "them",
+          "text": "Claire, please tell me you didn't show him these texts. I was just stressed."
+        },
+        {
+          "sender": "me",
+          "text": "I didn't have to. He saw my face drop at dinner and asked what was wrong."
+        },
+        {
+          "sender": "them",
+          "text": "Put him on the phone! Stay in Italy, I'll handle the deck myself!"
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Too late. He just emailed our CEO to pull the $800K contract."
+        },
+        {
+          "sender": "them",
+          "text": "Claire, please, HR will crucify me. Tell him it was a misunderstanding."
+        },
+        {
+          "sender": "me",
+          "text": "He also forwarded your 'job abandonment' screenshots to HR and the board."
+        },
+        {
+          "sender": "me",
+          "text": "Enjoy Monday morning, Derek. I'm ordering another bottle of Chianti."
+        }
+      ]
+    }
+  ],
+  "id": "texts_31_boss_vacation_flight_rebooking_demand",
+  "date_iso": "2026-12-22"
+}

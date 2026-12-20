@@ -1,0 +1,133 @@
+{
+  "title": "The Landlord's $2,200 Fake Carpet Scam",
+  "slug": "landlord_fake_carpet_scam",
+  "contact": {
+    "name": "Derek (Landlord)",
+    "initials": "D",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Tuesday 9:18 PM",
+  "tiktok_caption": "Would you take the $1,800 back or sue for triple? \ud83d\udc40 #texts #textstory #drama #storytime #landlord #karma",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Maya, I finished the 4B inspection. I'm keeping your $1,800 deposit, and you owe $400 more by Friday."
+        },
+        {
+          "sender": "me",
+          "text": "What? I scrubbed that place for six hours and have a full walkthrough video."
+        },
+        {
+          "sender": "them",
+          "text": "Video doesn't show smell. Pet stains ruined the living room carpet. Emergency replacement cost $2,200."
+        },
+        {
+          "sender": "me",
+          "text": "Derek, I don't even own a pet. I'm severely allergic."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Must've been a guest's dog. The new tenant moved in yesterday and almost walked out."
+        },
+        {
+          "sender": "them",
+          "text": "I emailed you the stain photo and the $2,200 Apex Flooring invoice. Pay the $400 or I'll send you to collections."
+        },
+        {
+          "sender": "me",
+          "text": "So you ripped out the living room carpet and replaced it before she moved in?"
+        },
+        {
+          "sender": "them",
+          "text": "Yes, paid rush pricing too. Venmo me by Friday at 5."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Funny thing, Derek. The new tenant in 4B is my coworker Hannah."
+        },
+        {
+          "sender": "them",
+          "text": "What? That's none of your business."
+        },
+        {
+          "sender": "me",
+          "text": "She just FaceTimed me from the living room. The exact same spotless gray carpet is still there."
+        },
+        {
+          "sender": "me",
+          "text": "Also, your stain photo shows beige carpet. 4B has never had beige carpet."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hold on, my contractor must've sent the wrong unit's photos."
+        },
+        {
+          "sender": "me",
+          "text": "Don't bother calling him. I looked up Apex Flooring on the state registry."
+        },
+        {
+          "sender": "me",
+          "text": "It's registered to your wife's maiden name, and the business address is your house."
+        },
+        {
+          "sender": "them",
+          "text": "Maya, please don't overreact. Clearly there was a clerical mix-up."
+        },
+        {
+          "sender": "them",
+          "text": "Forget the $400. I'll Venmo your full $1,800 back right now if we drop this."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "me",
+          "text": "Too late, Derek. Under state law, bad-faith deposit withholding is automatic triple damages."
+        },
+        {
+          "sender": "them",
+          "text": "Triple? I'm literally offering to pay you right now!"
+        },
+        {
+          "sender": "me",
+          "text": "I already filed in small claims court for $5,400 plus fees, with Hannah's video attached."
+        },
+        {
+          "sender": "me",
+          "text": "And I forwarded your fake Apex Flooring invoice to the Attorney General's fraud division."
+        },
+        {
+          "sender": "me",
+          "text": "See you in court next month. Bring the beige carpet."
+        }
+      ]
+    }
+  ],
+  "id": "texts_34_landlord_fake_carpet_scam",
+  "date_iso": "2026-12-25"
+}

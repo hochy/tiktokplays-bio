@@ -1,0 +1,111 @@
+{
+  "title": "The Gym Bro's $275 Tripod Photobomb Bill",
+  "hook_sub": "He billed me for walking past his gym tripod",
+  "style": "fast 2000s skate-punk, crunchy guitars, snappy snare, sarcastic duet vocals, 156 BPM, high energy, immediate vocals no intro",
+  "tiktok_caption": "He really Venmo'd me $275 for ruining his squat rack TikTok \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Bro you walked right through my squat set and ruined my viral fitness reel, Venmo me two-seventy-five!",
+      "anchors": [
+        "walked",
+        "right",
+        "through",
+        "squat",
+        "ruined",
+        "viral"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You set a ring light in front of the water fountain, I just wanted a sip, dude!",
+      "anchors": [
+        "ring",
+        "light",
+        "front",
+        "water",
+        "fountain",
+        "just"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That was my peak lighting window and my protein sponsor expects cinema, pay up for reshoots now!",
+      "anchors": [
+        "that",
+        "peak",
+        "lighting",
+        "window",
+        "protein",
+        "sponsor"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You have twelve followers and half of them are bots, nobody is paying you for shaky squats!",
+      "anchors": [
+        "have",
+        "twelve",
+        "followers",
+        "half",
+        "them",
+        "bots"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Disrespecting a creator's workspace is basically theft, I already told the front desk to freeze your pass!",
+      "anchors": [
+        "disrespecting",
+        "creator",
+        "workspace",
+        "basically",
+        "theft",
+        "already"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Funny, because the giant sign behind your tripod literally says no filming allowed in the weight room!",
+      "anchors": [
+        "funny",
+        "because",
+        "giant",
+        "sign",
+        "behind",
+        "your"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That rule is only for amateurs, the manager loves my free promo, so pay my invoice tonight!",
+      "anchors": [
+        "that",
+        "rule",
+        "only",
+        "amateurs",
+        "manager",
+        "loves"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "I am the gym manager, your membership is canceled, and I just posted your failed lift bloopers!",
+      "anchors": [
+        "manager",
+        "your",
+        "membership",
+        "canceled",
+        "just",
+        "posted"
+      ]
+    }
+  ],
+  "id": "story_119",
+  "style_prompt": "fast 2000s skate-punk, crunchy guitars, snappy snare, sarcastic duet vocals, 156 BPM, high energy, immediate vocals no intro",
+  "hook": "He billed me for walking past his gym tripod",
+  "cover_title": "THE GYM BRO'S $275 TRIPOD PHOTOBOMB BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_119_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_119_video.mp4"
+}

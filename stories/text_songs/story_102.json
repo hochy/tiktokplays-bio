@@ -1,0 +1,111 @@
+{
+  "title": "The Roommate's $200 Thermostat Lockbox Ransom",
+  "hook_sub": "He locked the thermostat so I froze his Wi-Fi",
+  "style": "fast 2000s skate-punk, crunchy power chords, driving bassline, snarky male duet vocals, 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "He really thought a plastic thermostat lockbox would beat me \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey I just sent a Venmo for two hundred bucks for your thermostat crimes.",
+      "anchors": [
+        "just",
+        "sent",
+        "venmo",
+        "hundred",
+        "bucks",
+        "your"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You keep the apartment at fifty-four degrees, I can literally see my own breath.",
+      "anchors": [
+        "keep",
+        "apartment",
+        "fifty",
+        "four",
+        "degrees",
+        "literally"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Put on three hoodies like a normal adult, I am not funding your tropical sauna.",
+      "anchors": [
+        "three",
+        "hoodies",
+        "like",
+        "normal",
+        "adult",
+        "funding"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Sixty-eight degrees is not Cancun, Kevin, my olive oil froze solid on the counter.",
+      "anchors": [
+        "sixty",
+        "eight",
+        "degrees",
+        "cancun",
+        "kevin",
+        "olive"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Sounds like a personal problem, pay the two hundred or I lock the thermostat box.",
+      "anchors": [
+        "sounds",
+        "like",
+        "personal",
+        "problem",
+        "hundred",
+        "lock"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "You already bought a plastic lockbox on Amazon, I saw it on the porch.",
+      "anchors": [
+        "already",
+        "bought",
+        "plastic",
+        "lockbox",
+        "amazon",
+        "porch"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Yeah and I hold the only key, so enjoy your brand new indoor winter wonderland.",
+      "anchors": [
+        "yeah",
+        "hold",
+        "only",
+        "enjoy",
+        "your",
+        "brand"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Cute lockbox, too bad the Wi-Fi router is in my bedroom and I changed the password.",
+      "anchors": [
+        "cute",
+        "lockbox",
+        "router",
+        "bedroom",
+        "changed",
+        "password"
+      ]
+    }
+  ],
+  "id": "story_102",
+  "style_prompt": "fast 2000s skate-punk, crunchy power chords, driving bassline, snarky male duet vocals, 156 BPM, immediate vocals no intro",
+  "hook": "He locked the thermostat so I froze his Wi-Fi",
+  "cover_title": "THE ROOMMATE'S $200 THERMOSTAT LOCKBOX RANSOM",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_102_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_102_video.mp4"
+}

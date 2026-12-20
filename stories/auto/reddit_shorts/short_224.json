@@ -1,0 +1,31 @@
+{
+  "id": "short_224",
+  "subreddit": "r/maliciouscompliance",
+  "author": "u/TicketQueueHero",
+  "time_str": "6 hr. ago",
+  "upvotes": "38.4k",
+  "comments": "1.9k",
+  "voice": "en-US-GuyNeural",
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "title": "Our new vice president banned priority IT tickets and demanded strict chronological order, right before his laptop locked during a board meeting.",
+  "body": "I work as a senior systems administrator at a mid-sized logistics firm. Last month, we hired a new vice president of operations who loved micromanaging every department. During his first week, he noticed our help desk triaging urgent outages ahead of minor requests and lost his mind. He sent a company-wide email banning all priority overrides. From that moment on, every ticket had to be resolved in strict chronological order, no exceptions, even if the building was on fire. I replied asking him to confirm that applied to executive leadership too, and he wrote back in all caps telling me to follow the queue or find a new job. Two days later, ten minutes before his big quarterly board presentation, his laptop locked him out after too many failed password attempts. He sprinted to my desk demanding an instant reset. I smiled, pulled up the dashboard, and showed him he was ticket number forty-seven, right behind forty-six routine printer toner and mouse battery requests. He sat in the boardroom presenting from his phone while I slowly swapped every toner cartridge.",
+  "tags": [
+    "#shorts",
+    "#reddit",
+    "#maliciouscompliance",
+    "#instantkarma",
+    "#workplacedrama"
+  ],
+  "schedule": {
+    "date_iso": "2026-12-14",
+    "yt_date": "Dec 14, 2026",
+    "yt_time": "9:00 AM",
+    "day": 14,
+    "vol": "Vol. 23",
+    "related_vol": 23,
+    "tt_day": 14,
+    "tt_hour": "09",
+    "tt_min": "00"
+  },
+  "related_vol": 23
+}

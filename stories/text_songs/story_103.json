@@ -1,0 +1,111 @@
+{
+  "title": "The Office Lunch Thief's $120 Antacid Bill",
+  "hook_sub": "He stole my spicy lunch and billed me",
+  "style": "fast 2000s skate-punk duet, crunchy power chords, punchy bass, sarcastic male and female vocals, 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "Bro ate my clearly labeled ghost pepper pasta and sent a Venmo request \ud83d\udc80\ud83d\udd25 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey man, you owe me one twenty for urgent care after your pasta wrecked my stomach.",
+      "anchors": [
+        "twenty",
+        "urgent",
+        "care",
+        "after",
+        "your",
+        "pasta"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Wait, you mean the clearly labeled ghost pepper noodles you stole from my lunch bag?",
+      "anchors": [
+        "wait",
+        "mean",
+        "clearly",
+        "labeled",
+        "ghost",
+        "pepper"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "It was sitting in the breakroom fridge, so technically that makes it community food, bro.",
+      "anchors": [
+        "sitting",
+        "breakroom",
+        "fridge",
+        "technically",
+        "that",
+        "makes"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "My name was written in thick black Sharpie across the lid three separate times, Chad.",
+      "anchors": [
+        "name",
+        "written",
+        "thick",
+        "black",
+        "sharpie",
+        "across"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Whatever, you should have put a biohazard sticker on it before I ruined my shirt.",
+      "anchors": [
+        "whatever",
+        "should",
+        "have",
+        "biohazard",
+        "sticker",
+        "before"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Why would I warn a grown man not to eat someone else's sealed Tupperware?",
+      "anchors": [
+        "would",
+        "warn",
+        "grown",
+        "someone",
+        "else",
+        "sealed"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Pay my Venmo right now or I am reporting your toxic food straight to HR.",
+      "anchors": [
+        "venmo",
+        "right",
+        "reporting",
+        "your",
+        "toxic",
+        "food"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Please do, because security already emailed HR the fridge camera footage of you stealing it.",
+      "anchors": [
+        "please",
+        "because",
+        "security",
+        "already",
+        "emailed",
+        "fridge"
+      ]
+    }
+  ],
+  "id": "story_103",
+  "style_prompt": "fast 2000s skate-punk duet, crunchy power chords, punchy bass, sarcastic male and female vocals, 156 BPM, immediate vocals no intro",
+  "hook": "He stole my spicy lunch and billed me",
+  "cover_title": "THE OFFICE LUNCH THIEF'S $120 ANTACID BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_103_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_103_video.mp4"
+}

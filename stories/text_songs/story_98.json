@@ -1,0 +1,111 @@
+{
+  "title": "The Free Couch Buyer's $180 Gas Invoice",
+  "hook_sub": "She tried to fit a sectional in a Civic",
+  "style": "driving 2000s skate-punk, crunchy power chords, punchy bassline, sarcastic male vocals, fast 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "Listed a free 9-foot couch and got hit with a $180 Venmo invoice for 'wasted gas' \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey I drove forty minutes for your free sectional and it wouldn't fit in my Civic.",
+      "anchors": [
+        "drove",
+        "forty",
+        "minutes",
+        "your",
+        "free",
+        "sectional"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "The listing said nine-foot leather couch, bring a truck, not a compact car with a spoiler.",
+      "anchors": [
+        "listing",
+        "said",
+        "nine",
+        "foot",
+        "leather",
+        "couch"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "You wasted my whole Saturday, so I just sent you a Venmo request for one-eighty.",
+      "anchors": [
+        "wasted",
+        "whole",
+        "saturday",
+        "just",
+        "sent",
+        "venmo"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "One hundred eighty bucks because you skipped geometry class and forgot how tape measures work?",
+      "anchors": [
+        "hundred",
+        "eighty",
+        "bucks",
+        "because",
+        "skipped",
+        "geometry"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That's sixty for gas, forty for my time, plus eighty for ruining my toddler's birthday.",
+      "anchors": [
+        "that",
+        "sixty",
+        "forty",
+        "time",
+        "plus",
+        "eighty"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Your kid's birthday depended on a free Marketplace sofa you couldn't even load yourself?",
+      "anchors": [
+        "your",
+        "birthday",
+        "depended",
+        "free",
+        "marketplace",
+        "sofa"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Rent a U-Haul and deliver it tonight or I'm reporting your profile for false advertising.",
+      "anchors": [
+        "rent",
+        "haul",
+        "deliver",
+        "tonight",
+        "reporting",
+        "your"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Just declined your Venmo, billed you two hundred for comedy, and my neighbor already hauled it.",
+      "anchors": [
+        "just",
+        "declined",
+        "your",
+        "venmo",
+        "billed",
+        "hundred"
+      ]
+    }
+  ],
+  "id": "story_98",
+  "style_prompt": "driving 2000s skate-punk, crunchy power chords, punchy bassline, sarcastic male vocals, fast 156 BPM, immediate vocals no intro",
+  "hook": "She tried to fit a sectional in a Civic",
+  "cover_title": "THE FREE COUCH BUYER'S $180 GAS INVOICE",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_98_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_98_video.mp4"
+}

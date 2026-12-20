@@ -1,0 +1,111 @@
+{
+  "title": "The HOA President's $475 Unapproved Lawn Gnome Fine",
+  "hook_sub": "She fined my gnome until I read her bylaws",
+  "style": "fast 2000s skate-punk, crunchy power chords, driving bassline, snarky male-female duet vocals, 162 BPM, immediate vocals no intro",
+  "tiktok_caption": "She really thought she could fine Sir Reginald the lawn gnome \ud83d\udc80\ud83c\udfb8 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Per HOA rule fourteen, your ceramic lawn gnome violates neighborhood aesthetics, so pay four hundred seventy-five dollars!",
+      "anchors": [
+        "rule",
+        "fourteen",
+        "your",
+        "ceramic",
+        "lawn",
+        "gnome"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Barbara, he is eight inches tall, wearing a tiny hat, and literally hiding behind my hydrangea bush!",
+      "anchors": [
+        "barbara",
+        "eight",
+        "inches",
+        "tall",
+        "wearing",
+        "tiny"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Unapproved yard statues destroy our property values, and I already snapped six photos for the board meeting!",
+      "anchors": [
+        "unapproved",
+        "yard",
+        "statues",
+        "destroy",
+        "property",
+        "values"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Funny, because bylaw section nine only bans statues over twelve inches, and Sir Reginald is clearly eight!",
+      "anchors": [
+        "funny",
+        "because",
+        "bylaw",
+        "section",
+        "nine",
+        "only"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Well, his pointy red hat definitely pushes him over the limit, so my fine still stands today!",
+      "anchors": [
+        "well",
+        "pointy",
+        "definitely",
+        "pushes",
+        "over",
+        "limit"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "That is bold talk from someone whose inflatable twelve-foot Santa is still deflated on her front porch!",
+      "anchors": [
+        "that",
+        "bold",
+        "talk",
+        "from",
+        "someone",
+        "whose"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Holiday decor gets a seasonal grace period, sweetie, now Venmo the board before we place a lien!",
+      "anchors": [
+        "holiday",
+        "decor",
+        "gets",
+        "seasonal",
+        "grace",
+        "period"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Grace period ended January fifth, so I just emailed the city inspector about your unpermitted backyard deck!",
+      "anchors": [
+        "grace",
+        "period",
+        "ended",
+        "january",
+        "fifth",
+        "just"
+      ]
+    }
+  ],
+  "id": "story_116",
+  "style_prompt": "fast 2000s skate-punk, crunchy power chords, driving bassline, snarky male-female duet vocals, 162 BPM, immediate vocals no intro",
+  "hook": "She fined my gnome until I read her bylaws",
+  "cover_title": "THE HOA PRESIDENT'S $475 UNAPPROVED LAWN GNOME FINE",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_116_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_116_video.mp4"
+}

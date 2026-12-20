@@ -1,0 +1,111 @@
+{
+  "title": "The Soccer Mom's $380 Artisanal Snack Bill",
+  "hook_sub": "She banned my orange slices and sent a Venmo.",
+  "style": "fast 2000s pop-punk, crunchy power chords, punchy bassline, sarcastic duet vocals, 156 BPM, immediate vocals no intro",
+  "tiktok_caption": "She really tried to charge $380 for halftime snacks at an 8-year-old soccer game \ud83d\udc80 #poppunk #textsong #storytime #pettyrevenge #drama",
+  "messages": [
+    {
+      "sender": "them",
+      "text": "Hey, I sent you a $380 Venmo request for Saturday's halftime snack upgrade, please pay before kickoff!",
+      "anchors": [
+        "sent",
+        "venmo",
+        "request",
+        "saturday",
+        "halftime",
+        "snack"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Three eighty for halftime snacks?! Did you fly those orange slices in on a private jet?",
+      "anchors": [
+        "three",
+        "eighty",
+        "halftime",
+        "snacks",
+        "those",
+        "orange"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "Your grocery store fruit violated team nutrition standards, so I hired an organic cold-pressed caterer instead!",
+      "anchors": [
+        "your",
+        "grocery",
+        "store",
+        "fruit",
+        "violated",
+        "team"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "They're eight-year-olds who eat dirt on the field, Brenda, nobody asked for your artisanal kale smoothies!",
+      "anchors": [
+        "they",
+        "eight",
+        "year",
+        "olds",
+        "dirt",
+        "field"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "As Team Mom I have executive snack authority, pay up now or your kid rides the bench!",
+      "anchors": [
+        "team",
+        "have",
+        "executive",
+        "snack",
+        "authority",
+        "your"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Funny how you billed every parent $380 for a caterer dumping Costco berries into mason jars!",
+      "anchors": [
+        "funny",
+        "billed",
+        "every",
+        "parent",
+        "caterer",
+        "dumping"
+      ]
+    },
+    {
+      "sender": "them",
+      "text": "That's slander! My caterer is a certified business and I'm reporting you to the league board!",
+      "anchors": [
+        "that",
+        "slander",
+        "caterer",
+        "certified",
+        "business",
+        "reporting"
+      ]
+    },
+    {
+      "sender": "me",
+      "text": "Too late, Brenda! Your caterer is your husband's LLC, and the board just fired you!",
+      "anchors": [
+        "late",
+        "brenda",
+        "your",
+        "caterer",
+        "your",
+        "husband"
+      ]
+    }
+  ],
+  "id": "story_108",
+  "style_prompt": "fast 2000s pop-punk, crunchy power chords, punchy bassline, sarcastic duet vocals, 156 BPM, immediate vocals no intro",
+  "hook": "She banned my orange slices and sent a Venmo.",
+  "cover_title": "THE SOCCER MOM'S $380 ARTISANAL SNACK BILL",
+  "contact_name": "Drama Contact",
+  "audio_file": "/home/jeremy/PhoneShare/text_song_test/story_108_suno.mp3",
+  "output_file": "/home/jeremy/PhoneShare/text_song_test/story_108_video.mp4"
+}

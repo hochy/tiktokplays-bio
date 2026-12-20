@@ -1,0 +1,129 @@
+{
+  "title": "My Brother's $1,200 Family Cabin Split Scam",
+  "slug": "brothers_family_cabin_scam",
+  "contact": {
+    "name": "Derek (Brother)",
+    "initials": "D",
+    "avatar_bg": "#FF9500",
+    "voice": "en-US-GuyNeural"
+  },
+  "protagonist": {
+    "name": "Maya",
+    "voice": "en-US-AriaNeural"
+  },
+  "timestamp_header": "Sunday 9:42 PM",
+  "tiktok_caption": "Would you expose your own brother in the family group chat? \ud83d\udc80 #texts #textstory #drama #storytime #familydrama #entitledfamily",
+  "slides": [
+    {
+      "slide_num": 1,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Hey, just sent you a Venmo request for $1,200. Need it by tomorrow morning."
+        },
+        {
+          "sender": "me",
+          "text": "Excuse me? $1,200 for what?"
+        },
+        {
+          "sender": "them",
+          "text": "Your share of the mountain cabin and private chef for Dad's 60th birthday weekend."
+        },
+        {
+          "sender": "me",
+          "text": "You literally told everyone in the group chat that the cabin was already taken care of."
+        }
+      ]
+    },
+    {
+      "slide_num": 2,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "I meant I took care of booking it. Do you know how expensive a luxury cabin is?"
+        },
+        {
+          "sender": "me",
+          "text": "Nobody agreed to a $1,200 split, Derek. You didn't even show us a receipt."
+        },
+        {
+          "sender": "them",
+          "text": "Chloe and Matt already paid their $1,200 without whining. Stop being so cheap on Dad's birthday."
+        },
+        {
+          "sender": "me",
+          "text": "Wait. You charged Chloe and Matt $1,200 each too? That's $3,600 total."
+        }
+      ]
+    },
+    {
+      "slide_num": 3,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Yeah, because the weekend cost almost five grand. Pay up before I tell Dad you're stiffing me."
+        },
+        {
+          "sender": "me",
+          "text": "Funny you mention Dad. I'm looking at his travel card statement right now."
+        },
+        {
+          "sender": "me",
+          "text": "Remember how I help Mom and Dad manage their autopay? There's a $4,850 Airbnb charge from Tuesday."
+        },
+        {
+          "sender": "me",
+          "text": "And a $900 catering charge. Paid 100% by Mom and Dad. You didn't spend a single dime."
+        }
+      ]
+    },
+    {
+      "slide_num": 4,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Whoa, hold on. You're misunderstanding what happened."
+        },
+        {
+          "sender": "me",
+          "text": "Am I? Because it looks like you're pocketing $3,600 from your own siblings for a trip Dad paid for."
+        },
+        {
+          "sender": "them",
+          "text": "I spent hours organizing everything! That's basically a planning fee and gas reimbursement."
+        },
+        {
+          "sender": "them",
+          "text": "Please don't say anything to Mom or Chloe. I'll cancel your Venmo request right now."
+        },
+        {
+          "sender": "me",
+          "text": "Oh, you're about two minutes too late for that."
+        }
+      ]
+    },
+    {
+      "slide_num": 5,
+      "messages": [
+        {
+          "sender": "them",
+          "text": "Maya, what did you do?!"
+        },
+        {
+          "sender": "me",
+          "text": "I dropped your Venmo request and Dad's credit card statement into the family group chat."
+        },
+        {
+          "sender": "me",
+          "text": "Chloe and Matt want their $2,400 refunded by midnight, and Mom just froze your emergency card."
+        },
+        {
+          "sender": "me",
+          "text": "Next time you try to scam your siblings, check who does the family accounting first."
+        }
+      ]
+    }
+  ],
+  "id": "texts_32_brothers_family_cabin_scam",
+  "date_iso": "2026-12-23"
+}
