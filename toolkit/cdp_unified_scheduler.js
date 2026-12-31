@@ -1074,10 +1074,112 @@ async function scheduleYouTubeCompilation(itemJsonPath, resultJsonPath) {
   }
 }
 
+async function auditPlatforms() {
+  const report = {
+    timestamp: new Date().toISOString(),
+    youtube: { shorts: null, videos: null },
+    tiktok: {}
+  };
+
+  // 1. Audit YouTube Studio (@tiktokplaygames)
+  const tabs = await listPageTabs();
+  const ytTab = tabs.find(t => t.url && t.url.includes("studio.youtube.com") && !t.url.includes("accounts.google.com") && !t.url.includes("UC7QhDyqr4tAYe0QPvihmNvA"));
+  if (ytTab) {
+    const cdp = new CDPClient(ytTab.webSocketDebuggerUrl);
+    try {
+      await cdp.connect(6000);
+      await cdp.evaluate("window.onbeforeunload = null").catch(() => {});
+
+      async function scanYtPage(url) {
+        await cdp.send("Page.navigate", { url });
+        await sleep(4000);
+        for (let w = 0; w < 12; w++) {
+          const cnt = await cdp.evaluate(`document.querySelectorAll("ytcp-video-row").length`);
+          if (cnt > 0) break;
+          await sleep(1000);
+        }
+        return await cdp.evaluate(`(() => {
+          const rows = Array.from(document.querySelectorAll("ytcp-video-row"));
+          const counts = { public: 0, scheduled: 0, private: 0, draft: 0, failed: 0 };
+          let publicViewsTotal = 0;
+          const recentPublic = [];
+          for (const r of rows) {
+            const lines = (r.innerText || "").split("\\n").map(x => x.trim()).filter(Boolean);
+            const full = lines.join(" ");
+            if (full.includes("Video failed to upload") || full.includes("Processing abandoned")) {
+              counts.failed++;
+            } else if (lines.includes("Public")) {
+              counts.public++;
+              const viewsIdx = lines.indexOf("Published") + 1;
+              const v = parseInt((lines[viewsIdx] || "0").replace(/,/g, ""), 10) || 0;
+              publicViewsTotal += v;
+              if (recentPublic.length < 5) recentPublic.push({ title: (lines[1] || "").slice(0, 45), views: v });
+            } else if (lines.includes("Scheduled")) {
+              counts.scheduled++;
+            } else if (lines.includes("Private")) {
+              counts.private++;
+            } else if (lines.includes("Draft")) {
+              counts.draft++;
+            }
+          }
+          return { rowsScanned: rows.length, counts, publicViewsTotal, recentPublic };
+        })()`);
+      }
+
+      report.youtube.shorts = await scanYtPage(`https://studio.youtube.com/channel/${EXPECTED_YT_CHANNEL}/videos/short`);
+      report.youtube.videos = await scanYtPage(`https://studio.youtube.com/channel/${EXPECTED_YT_CHANNEL}/videos/upload`);
+    } catch (e) {
+      report.youtube.error = e.message;
+    } finally {
+      cdp.close();
+    }
+  } else {
+    report.youtube.error = "No YouTube Studio tab found";
+  }
+
+  // 2. Audit TikTok Studio accounts (@fourlights_main & @tiktokplaygames)
+  for (const acct of ["fourlights_main", "tiktokplaygames"]) {
+    const tab = await findVerifiedTikTokTab(acct);
+    if (!tab) {
+      report.tiktok[acct] = { error: "Not logged in" };
+      continue;
+    }
+    const cdp = new CDPClient(tab.webSocketDebuggerUrl);
+    try {
+      await cdp.connect(6000);
+      await cdp.evaluate("window.onbeforeunload = null").catch(() => {});
+      await cdp.send("Page.navigate", { url: "https://www.tiktok.com/tiktokstudio/content" });
+      await sleep(4500);
+      report.tiktok[acct] = await cdp.evaluate(`(() => {
+        const txt = document.body.innerText || "";
+        const postsMatch = txt.match(/Posts\\s+(\\d+)/i);
+        const draftsMatch = txt.match(/Drafts\\s+(\\d+)/i);
+        const scheduledCount = (txt.match(/\\(GMT-\\d+\\)/g) || []).length;
+        return {
+          posts: postsMatch ? parseInt(postsMatch[1], 10) : null,
+          drafts: draftsMatch ? parseInt(draftsMatch[1], 10) : null,
+          visibleScheduledRows: scheduledCount
+        };
+      })()`);
+    } catch (e) {
+      report.tiktok[acct] = { error: e.message };
+    } finally {
+      cdp.close();
+    }
+  }
+
+  try {
+    fs.writeFileSync("/home/jeremy/PhoneShare/latest_health_audit.json", JSON.stringify(report, null, 2));
+  } catch (e) {}
+  console.log(JSON.stringify(report));
+}
+
 async function main() {
   const [cmd, ...args] = process.argv.slice(2);
   if (cmd === "check-auth") {
     await checkAuth();
+  } else if (cmd === "audit-platforms") {
+    await auditPlatforms();
   } else if (cmd === "schedule-tiktok") {
     await scheduleTikTok(args[0], args[1], args[2]);
   } else if (cmd === "generate-suno") {
@@ -1087,7 +1189,7 @@ async function main() {
   } else if (cmd === "schedule-youtube-comp") {
     await scheduleYouTubeCompilation(args[0], args[1]);
   } else {
-    console.error("Usage: node cdp_unified_scheduler.js <check-auth|schedule-tiktok|generate-suno|schedule-youtube-shorts|schedule-youtube-comp>");
+    console.error("Usage: node cdp_unified_scheduler.js <check-auth|audit-platforms|schedule-tiktok|generate-suno|schedule-youtube-shorts|schedule-youtube-comp>");
     process.exit(1);
   }
 }

@@ -806,6 +806,44 @@ def print_summary(state: dict):
     log("===============================================================")
 
 
+def phase_audit_health():
+    """Verify live YouTube & TikTok Studio queues, draft counts, and recent views."""
+    log("🩺 Running post-schedule Platform Health & Analytics Audit...")
+    proc = subprocess.run(
+        ["node", str(TOOLKIT_DIR / "cdp_unified_scheduler.js"), "audit-platforms"],
+        capture_output=True, text=True, timeout=120
+    )
+    if proc.returncode != 0:
+        log(f"⚠️ Health audit command failed: {(proc.stderr or proc.stdout).strip()[-200:]}")
+        return
+    try:
+        rep = json.loads(proc.stdout.strip().splitlines()[-1])
+    except Exception as e:
+        log(f"⚠️ Could not parse health audit JSON: {e}")
+        return
+
+    yt_s = rep.get("youtube", {}).get("shorts") or {}
+    yt_v = rep.get("youtube", {}).get("videos") or {}
+    if yt_s:
+        sc = yt_s.get("counts", {})
+        log(f"  📺 YT Shorts: {sc.get('public',0)} public ({yt_s.get('publicViewsTotal',0)} views) | {sc.get('scheduled',0)} scheduled | {sc.get('draft',0)} drafts | {sc.get('failed',0)} failed")
+        if sc.get("draft", 0) > 0 or sc.get("failed", 0) > 0:
+            log(f"  🚨 ALERT: YT Shorts has {sc.get('draft',0)} drafts and {sc.get('failed',0)} failed uploads!")
+    if yt_v:
+        vc = yt_v.get("counts", {})
+        log(f"  🎬 YT Videos: {vc.get('public',0)} public ({yt_v.get('publicViewsTotal',0)} views) | {vc.get('scheduled',0)} scheduled | {vc.get('draft',0)} drafts | {vc.get('failed',0)} failed")
+        if vc.get("draft", 0) > 0 or vc.get("failed", 0) > 0:
+            log(f"  🚨 ALERT: YT Videos has {vc.get('draft',0)} drafts and {vc.get('failed',0)} failed uploads!")
+
+    for acct, info in (rep.get("tiktok") or {}).items():
+        if info.get("error"):
+            log(f"  ⚠️ TikTok @{acct}: {info['error']}")
+        else:
+            log(f"  🎵 TikTok @{acct}: {info.get('posts')} total posts | {info.get('drafts')} drafts | {info.get('visibleScheduledRows')} visible scheduled")
+            if (info.get("drafts") or 0) > 0:
+                log(f"  🚨 ALERT: TikTok @{acct} has {info.get('drafts')} leftover drafts!")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Unified Rolling Daily Content Autopilot")
     parser.add_argument("--horizon-date", help="Explicit target horizon date YYYY-MM-DD (default: today + 8 days)")
@@ -838,6 +876,7 @@ def main():
 
         if not args.render_only:
             phase_schedule(state)
+            phase_audit_health()
 
         print_summary(state)
         log("✅ DAILY CONTENT AUTOPILOT COMPLETE.")
