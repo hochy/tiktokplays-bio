@@ -172,8 +172,8 @@ async function checkAuth() {
   }
 
   // Check YouTube Studio tab for expected channel
-  const ytTab = tabs.find(t => t.url && t.url.includes("studio.youtube.com"));
-  if (ytTab && !ytTab.url.includes("accounts.google.com")) {
+  const ytTab = tabs.find(t => t.url && t.url.includes("studio.youtube.com") && !t.url.includes("accounts.google.com") && !t.url.includes("UC7QhDyqr4tAYe0QPvihmNvA"));
+  if (ytTab) {
     const cdp = new CDPClient(ytTab.webSocketDebuggerUrl);
     try {
       await cdp.connect(5000);
