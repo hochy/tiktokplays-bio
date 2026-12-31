@@ -875,16 +875,20 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
         `);
         await sleep(1500);
 
-        // Set Date
+        // Set Date (use native value setter so Polymer iron-input commits the date)
         await cdp.evaluate(`document.querySelector("#datepicker-trigger")?.click()`);
         await sleep(1000);
         await cdp.evaluate(`
           ((dateStr) => {
-            const inp = document.querySelector("ytcp-date-picker input, tp-yt-iron-input input");
+            const inp = document.querySelector("ytcp-date-picker input") || document.querySelector("tp-yt-iron-input input");
             if (inp) {
-              inp.value = dateStr;
+              inp.focus();
+              const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, "value").set;
+              setter.call(inp, dateStr);
               inp.dispatchEvent(new Event("input", { bubbles: true }));
-              inp.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", keyCode: 13, bubbles: true }));
+              inp.dispatchEvent(new Event("change", { bubbles: true }));
+              inp.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", code: "Enter", keyCode: 13, bubbles: true }));
+              inp.blur();
             }
           })(${JSON.stringify(item.yt_date)})
         `);
@@ -896,9 +900,12 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
             const inp = document.querySelector("#time-of-day-container input");
             if (inp) {
               inp.focus();
-              inp.value = timeStr;
+              const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, "value").set;
+              setter.call(inp, timeStr);
               inp.dispatchEvent(new Event("input", { bubbles: true }));
-              inp.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", keyCode: 13, bubbles: true }));
+              inp.dispatchEvent(new Event("change", { bubbles: true }));
+              inp.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", code: "Enter", keyCode: 13, bubbles: true }));
+              inp.blur();
             }
           })(${JSON.stringify(item.yt_time)})
         `);
@@ -938,13 +945,20 @@ async function finalizeYouTubeUploadDialog(cdp) {
     await sleep(2500);
     const action = await cdp.evaluate(`
       (() => {
+        const shareDlg = document.querySelector("ytcp-video-share-dialog");
+        const shareVisible = !!(shareDlg && shareDlg.offsetParent !== null);
+        if (shareVisible) {
+          const closeBtn = shareDlg.querySelector("#close-button") || Array.from(shareDlg.querySelectorAll("ytcp-button, button")).find(b => (b.innerText || "").trim().toLowerCase() === "close");
+          if (closeBtn) closeBtn.click();
+          return { completed: true, clicked: "Share Close", stillOpen: false };
+        }
+
         const uploadsDlg = document.querySelector("ytcp-uploads-dialog");
+        const uploadsVisible = !!(uploadsDlg && uploadsDlg.offsetParent !== null);
+
         const popupSelectors = [
           "ytcp-confirmation-dialog ytcp-button",
-          "ytcp-uploads-still-processing-dialog ytcp-button",
-          "ytcp-video-share-dialog #close-button",
-          "ytcp-video-share-dialog ytcp-button",
-          "#close-button"
+          "ytcp-uploads-still-processing-dialog ytcp-button"
         ].join(", ");
         const visibleBtns = Array.from(document.querySelectorAll(popupSelectors))
           .filter(b => !b.closest("#done-button") && b.offsetParent !== null && !b.disabled && b.getAttribute("aria-disabled") !== "true");
@@ -960,22 +974,21 @@ async function finalizeYouTubeUploadDialog(cdp) {
           });
           if (match) {
             match.click();
-            return { clicked: (match.innerText || match.textContent || "").trim(), stillOpen: !!uploadsDlg };
+            return { completed: false, clicked: (match.innerText || match.textContent || "").trim(), stillOpen: uploadsVisible };
           }
         }
-        return { clicked: null, stillOpen: !!uploadsDlg };
+        return { completed: false, clicked: null, stillOpen: uploadsVisible };
       })()
     `);
     if (action?.clicked) {
       console.log("Handled YouTube post-submit popup button:", action.clicked);
-      continue;
     }
-    if (!action?.stillOpen) {
+    if (action?.completed || !action?.stillOpen) {
       return;
     }
   }
 
-  const stillOpen = await cdp.evaluate(`!!document.querySelector("ytcp-uploads-dialog")`);
+  const stillOpen = await cdp.evaluate(`(() => { const d = document.querySelector("ytcp-uploads-dialog"); return !!(d && d.offsetParent !== null); })()`);
   if (stillOpen) {
     throw new Error("YouTube upload dialog did not close after #done-button and confirmation checks");
   }
