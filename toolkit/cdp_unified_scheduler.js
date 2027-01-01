@@ -591,17 +591,22 @@ async function generateSunoAudio(storyJsonPath) {
     await cdp.send("Page.bringToFront");
     if (!sunoTab.url.includes("/create")) {
       await cdp.send("Page.navigate", { url: "https://suno.com/create?wid=default" });
-      await sleep(4500);
-    } else {
-      await sleep(2000);
+      await sleep(5000);
     }
 
-    // Ensure Custom mode is visible / wait for lyrics editor
+    // Wait up to 15s for Suno React UI to hydrate
+    for (let w = 0; w < 15; w++) {
+      const hydrated = await cdp.evaluate(`document.querySelectorAll("button").length > 3`);
+      if (hydrated) break;
+      await sleep(1000);
+    }
+
+    // Ensure Custom / Advanced mode is visible
     const hasLyrics = await cdp.evaluate(`!!document.querySelector(".lyrics-editor-content, textarea[placeholder*='lyrics' i]")`);
     if (!hasLyrics) {
       await cdp.evaluate(`
         (() => {
-          const btn = Array.from(document.querySelectorAll("button")).find(b => b.innerText && b.innerText.trim() === "Custom");
+          const btn = Array.from(document.querySelectorAll("button")).find(b => b.innerText && ["Custom", "Advanced"].includes(b.innerText.trim()));
           if (btn) btn.click();
         })()
       `);
@@ -945,23 +950,23 @@ async function finalizeYouTubeUploadDialog(cdp) {
     await sleep(2500);
     const action = await cdp.evaluate(`
       (() => {
+        const isVis = (el) => !!(el && el.getBoundingClientRect().width > 0);
         const shareDlg = document.querySelector("ytcp-video-share-dialog");
-        const shareVisible = !!(shareDlg && shareDlg.offsetParent !== null);
-        if (shareVisible) {
+        if (isVis(shareDlg)) {
           const closeBtn = shareDlg.querySelector("#close-button") || Array.from(shareDlg.querySelectorAll("ytcp-button, button")).find(b => (b.innerText || "").trim().toLowerCase() === "close");
           if (closeBtn) closeBtn.click();
           return { completed: true, clicked: "Share Close", stillOpen: false };
         }
 
         const uploadsDlg = document.querySelector("ytcp-uploads-dialog");
-        const uploadsVisible = !!(uploadsDlg && uploadsDlg.offsetParent !== null);
+        const uploadsVisible = isVis(uploadsDlg);
 
         const popupSelectors = [
           "ytcp-confirmation-dialog ytcp-button",
           "ytcp-uploads-still-processing-dialog ytcp-button"
         ].join(", ");
         const visibleBtns = Array.from(document.querySelectorAll(popupSelectors))
-          .filter(b => !b.closest("#done-button") && b.offsetParent !== null && !b.disabled && b.getAttribute("aria-disabled") !== "true");
+          .filter(b => !b.closest("#done-button") && isVis(b) && !b.disabled && b.getAttribute("aria-disabled") !== "true");
 
         const priorityLabels = [
           "schedule anyway", "publish anyway", "save anyway",
@@ -988,7 +993,7 @@ async function finalizeYouTubeUploadDialog(cdp) {
     }
   }
 
-  const stillOpen = await cdp.evaluate(`(() => { const d = document.querySelector("ytcp-uploads-dialog"); return !!(d && d.offsetParent !== null); })()`);
+  const stillOpen = await cdp.evaluate(`(() => { const d = document.querySelector("ytcp-uploads-dialog"); return !!(d && d.getBoundingClientRect().width > 0); })()`);
   if (stillOpen) {
     throw new Error("YouTube upload dialog did not close after #done-button and confirmation checks");
   }
