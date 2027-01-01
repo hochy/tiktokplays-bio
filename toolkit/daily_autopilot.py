@@ -671,7 +671,7 @@ def phase_render_videos(state: dict, skip_suno: bool = False, max_suno_per_run: 
 # ==============================================================================
 # PHASE 3: MULTI-ACCOUNT, MULTI-PLATFORM SCHEDULING
 # ==============================================================================
-def phase_schedule(state: dict):
+def phase_schedule(state: dict, backlog_yt: int = 4):
     today = datetime.date.today()
     max_tt_date = today + datetime.timedelta(days=10)
 
@@ -751,6 +751,27 @@ def phase_schedule(state: dict):
         it for it in state["reddit_shorts"].values()
         if it.get("rendered") and not it.get("scheduled_yt") and datetime.date.fromisoformat(it["date_iso"]) >= today
     ]
+    if backlog_yt > 0:
+        backlog_candidates = sorted(
+            [
+                it for it in state["reddit_shorts"].values()
+                if it.get("rendered")
+                and not it.get("scheduled_yt")
+                and datetime.date.fromisoformat(it["date_iso"]) < today
+                and Path(it["file_path"]).exists()
+            ],
+            key=lambda x: x["id"],
+        )[:backlog_yt]
+        if backlog_candidates:
+            backlog_slots = ["12:00 PM", "3:00 PM", "6:00 PM", "9:00 PM"]
+            for idx, it in enumerate(backlog_candidates):
+                sched_day = today + datetime.timedelta(days=1 + (idx // len(backlog_slots)))
+                copy_it = dict(it)
+                copy_it["yt_date"] = sched_day.strftime("%b %-d, %Y")
+                copy_it["yt_time"] = backlog_slots[idx % len(backlog_slots)]
+                pending_yt_shorts.append(copy_it)
+            log(f"📦 Adding {len(backlog_candidates)} backlog YT Shorts ({backlog_candidates[0]['id']}..{backlog_candidates[-1]['id']})...")
+
     if pending_comps or pending_yt_shorts:
         if not auth.get("youtube_tiktokplays"):
             log(f"⚠️ YouTube Studio has {len(pending_comps)} compilations + {len(pending_yt_shorts)} shorts ready, but needs sign-in in port-9222 Default Chrome window.")
@@ -850,6 +871,7 @@ def main():
     parser.add_argument("--buffer-days", type=int, default=8, help="Rolling buffer days ahead when --horizon-date not given")
     parser.add_argument("--skip-suno", action="store_true", help="Skip Suno song generation")
     parser.add_argument("--max-suno", type=int, default=2, help="Max Suno songs to generate per run (default 2)")
+    parser.add_argument("--backlog-yt", type=int, default=4, help="Max older unposted YT Shorts to drip-schedule per run (default 4)")
     parser.add_argument("--render-only", action="store_true", help="Generate & render without scheduling")
     parser.add_argument("--schedule-only", action="store_true", help="Skip generation/rendering and only schedule ready videos")
     args = parser.parse_args()
@@ -875,7 +897,7 @@ def main():
             phase_render_videos(state, skip_suno=args.skip_suno, max_suno_per_run=args.max_suno)
 
         if not args.render_only:
-            phase_schedule(state)
+            phase_schedule(state, backlog_yt=args.backlog_yt)
             phase_audit_health()
 
         print_summary(state)
