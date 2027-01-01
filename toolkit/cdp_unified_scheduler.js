@@ -869,9 +869,13 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
           await sleep(1500);
         }
 
-        // Click Schedule radio / accordion
+        // Expand Schedule section (#second-container-expand-button) or click Schedule radio
         await cdp.evaluate(`
           (() => {
+            const dp = document.querySelector("#datepicker-trigger");
+            if (dp && dp.getBoundingClientRect().width > 0) return;
+            const expandBtn = document.querySelector("#second-container-expand-button");
+            if (expandBtn) { expandBtn.scrollIntoView({ block: "center" }); expandBtn.click(); return; }
             const radio = document.querySelector("#schedule-radio-button, tp-yt-paper-radio-button[name='SCHEDULE']");
             if (radio) { radio.click(); return; }
             const el = Array.from(document.querySelectorAll("ytcp-uploads-dialog *")).find(e => e.children.length === 0 && (e.innerText || "").trim() === "Schedule");
@@ -899,9 +903,17 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
         `);
         await sleep(1000);
 
-        // Set Time
+        // Set Time (click dropdown option normalizing U+202F narrow no-break space)
+        await cdp.evaluate(`document.querySelector("#time-of-day-container input")?.click()`);
+        await sleep(800);
         await cdp.evaluate(`
           ((timeStr) => {
+            const norm = s => (s || "").replace(/\\s+/g, " ").trim().toLowerCase();
+            const targetNorm = norm(timeStr);
+            const opts = Array.from(document.querySelectorAll("tp-yt-paper-item, ytcp-text-menu tp-yt-paper-item"))
+              .filter(el => el.getBoundingClientRect().width > 0);
+            const match = opts.find(o => norm(o.innerText) === targetNorm);
+            if (match) { match.click(); return; }
             const inp = document.querySelector("#time-of-day-container input");
             if (inp) {
               inp.focus();
@@ -945,7 +957,7 @@ async function finalizeYouTubeUploadDialog(cdp) {
   `);
   if (!doneState?.ok) throw new Error(doneState?.reason || "Failed to click #done-button");
 
-  // Handle post-submit popups ("We're still checking your content" -> Schedule anyway / Publish anyway, then Share -> Close)
+  // Handle post-submit popups ("We're still checking your content" -> Got it, confirmation -> Schedule anyway, then Share -> Close)
   for (let round = 0; round < 6; round++) {
     await sleep(2500);
     const action = await cdp.evaluate(`
@@ -962,6 +974,7 @@ async function finalizeYouTubeUploadDialog(cdp) {
         const uploadsVisible = isVis(uploadsDlg);
 
         const popupSelectors = [
+          "ytcp-prechecks-warning-dialog ytcp-button",
           "ytcp-confirmation-dialog ytcp-button",
           "ytcp-uploads-still-processing-dialog ytcp-button"
         ].join(", ");
