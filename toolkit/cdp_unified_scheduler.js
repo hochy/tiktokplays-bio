@@ -887,6 +887,9 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
         await cdp.evaluate(`document.querySelector("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']")?.click()`);
         await sleep(800);
 
+        // Link Related video (Vol. XX compilation) if available
+        await linkRelatedCompilation(cdp, item);
+
         // Click Next x3 to reach Visibility
         for (let step = 0; step < 3; step++) {
           await cdp.evaluate(`document.querySelector("#next-button")?.click()`);
@@ -964,6 +967,66 @@ async function scheduleYouTubeShorts(itemsJsonPath, resultJsonPath) {
     }
   } finally {
     cdp.close();
+  }
+}
+
+async function linkRelatedCompilation(cdp, item) {
+  try {
+    const descMatch = (item.yt_description || "").match(/Vol\.\s*\d+/i);
+    const idMatch = (item.id || "").match(/short_(\d+)/i);
+    const volQuery = item.related_video || (descMatch ? descMatch[0] : (idMatch ? `Vol. ${Math.ceil(parseInt(idMatch[1], 10) / 10)}` : null));
+    if (!volQuery) return;
+
+    const opened = await cdp.evaluate(`
+      (() => {
+        const isVis = el => !!(el && el.getBoundingClientRect().width > 0);
+        const trig = Array.from(document.querySelectorAll("ytcp-dropdown-trigger"))
+          .find(el => isVis(el) && (el.innerText || "").toLowerCase().includes("related video"));
+        if (!trig) return false;
+        trig.scrollIntoView({ block: "center" });
+        trig.click();
+        return true;
+      })()
+    `);
+    if (!opened) return;
+    await sleep(1500);
+
+    await cdp.evaluate(`
+      ((q) => {
+        const inp = document.querySelector("ytcp-video-pick-dialog #search-yours");
+        if (!inp) return;
+        inp.focus();
+        Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, "value").set.call(inp, q);
+        inp.dispatchEvent(new Event("input", { bubbles: true }));
+        inp.dispatchEvent(new Event("change", { bubbles: true }));
+        inp.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", code: "Enter", keyCode: 13, bubbles: true }));
+      })(${JSON.stringify(volQuery)})
+    `);
+    await sleep(2000);
+
+    const picked = await cdp.evaluate(`
+      ((q) => {
+        const isVis = el => !!(el && el.getBoundingClientRect().width > 0);
+        const qNorm = q.toLowerCase().replace(/\\s+/g, " ").trim();
+        const card = Array.from(document.querySelectorAll("ytcp-video-pick-dialog ytcp-entity-card"))
+          .find(c => isVis(c) && (c.innerText || "").toLowerCase().replace(/\\s+/g, " ").includes(qNorm));
+        if (card) {
+          card.click();
+          return (card.innerText || "").trim();
+        }
+        const closeBtn = document.querySelector("ytcp-video-pick-dialog #close-button");
+        if (closeBtn) closeBtn.click();
+        return null;
+      })(${JSON.stringify(volQuery)})
+    `);
+    if (picked) {
+      console.log(`🔗 Linked Related video (${volQuery}): ${picked.slice(0, 70)}`);
+    } else {
+      console.log(`ℹ️ Related video "${volQuery}" not found in picker; skipped.`);
+    }
+    await sleep(800);
+  } catch (e) {
+    console.log(`ℹ️ Related video link skipped (${e.message})`);
   }
 }
 
