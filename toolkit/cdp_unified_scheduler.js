@@ -21,6 +21,12 @@ const path = require("path");
 const { execSync } = require("child_process");
 
 const CDP_PORT = parseInt(process.env.CHROME_CDP_PORT || "9222", 10);
+const CDP_PORTS = Array.from(new Set(
+  (process.env.CHROME_CDP_PORTS || `${CDP_PORT},9223`)
+    .split(",")
+    .map(p => parseInt(p.trim(), 10))
+    .filter(Boolean)
+));
 const EXPECTED_YT_CHANNEL = "UCv4BlsOm9sXI2W4CzvXqoOw";
 const MONTHS = [
   "January", "February", "March", "April", "May", "June",
@@ -97,9 +103,26 @@ class CDPClient {
 }
 
 async function listPageTabs() {
-  const res = await fetch(`http://127.0.0.1:${CDP_PORT}/json/list`);
-  const tabs = await res.json();
-  return tabs.filter(t => t.type === "page");
+  const allTabs = [];
+  let anySuccess = false;
+  let lastErr = null;
+  for (const port of CDP_PORTS) {
+    try {
+      const res = await fetch(`http://127.0.0.1:${port}/json/list`);
+      const tabs = await res.json();
+      anySuccess = true;
+      for (const t of tabs) {
+        if (t.type === "page") {
+          t._cdpPort = port;
+          allTabs.push(t);
+        }
+      }
+    } catch (e) {
+      lastErr = e;
+    }
+  }
+  if (!anySuccess && lastErr) throw lastErr;
+  return allTabs;
 }
 
 async function getTikTokUsername(tab) {
@@ -691,7 +714,8 @@ async function generateSunoAudio(storyJsonPath) {
     await sleep(30000);
 
     // Capture audio using browser-level Target.createTarget with SourceBuffer hook
-    const ver = await (await fetch(`http://127.0.0.1:${CDP_PORT}/json/version`)).json();
+    const sunoPort = sunoTab._cdpPort || CDP_PORT;
+    const ver = await (await fetch(`http://127.0.0.1:${sunoPort}/json/version`)).json();
     const bws = new CDPClient(ver.webSocketDebuggerUrl);
     await bws.connect();
     let targetId = null;
