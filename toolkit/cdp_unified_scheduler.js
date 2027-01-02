@@ -129,12 +129,23 @@ async function getTikTokUsername(tab) {
   const cdp = new CDPClient(tab.webSocketDebuggerUrl);
   try {
     await cdp.connect(5000);
-    const user = await cdp.evaluate(`
+    if (tab.title && tab.title.startsWith("💤")) {
+      await cdp.send("Page.bringToFront").catch(() => {});
+      await cdp.send("Page.reload").catch(() => {});
+      await sleep(3500);
+    }
+    const evalUser = () => cdp.evaluate(`
       fetch("/passport/web/account/info/")
         .then(r => r.json())
         .then(d => d?.data?.username || null)
         .catch(() => null)
     `, null, 6000);
+    let user = await evalUser();
+    if (!user) {
+      await cdp.send("Page.bringToFront").catch(() => {});
+      await sleep(2000);
+      user = await evalUser();
+    }
     return user;
   } catch (e) {
     return null;
@@ -186,7 +197,12 @@ async function checkAuth() {
     try {
       await cdp.connect(5000);
       await cdp.send("Page.bringToFront");
-      await sleep(1500);
+      if (sunoTab.title && sunoTab.title.startsWith("💤")) {
+        await cdp.send("Page.reload").catch(() => {});
+        await sleep(5000);
+      } else {
+        await sleep(1500);
+      }
       const text = await cdp.evaluate("document.body.innerText.slice(0, 600)", null, 6000);
       if (text && (text.includes("My Songs") || text.includes("Create") || text.includes("sockdemon"))) {
         status.suno = true;
